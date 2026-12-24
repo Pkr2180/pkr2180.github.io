@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -40,7 +42,7 @@ jobs:
           git commit -m "Update publications $(date -u +%F)"
           git push
           gh api -X POST "repos/${{ github.repository }}/pages/builds"
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          if ! git diff --quiet HEAD~1 -- sitemap.xml; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
       - name: Tell Bing and other IndexNow search engines
         if: steps.publish.outputs.changed == 'true'
         run: |
