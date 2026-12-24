@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quantum graph embedding of transcription factor-gene networks reveals key modules in periodontal bone inflammation: Comparative analysis of GAE and GAN | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Introduction: Complex regulatory networks controlled by transcription factor (TF)-gene interactions are involved in inflammatory bone diseases, such as periodontitis. Understanding these networks is crucial for identifying master regulators and potential treatment targets. Curren">
+<link rel="canonical" href="https://pkr2180.github.io/publications/quantum-graph-embedding-of-transcription-factor-gene-networks-reveals-key/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.05rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="Quantum graph embedding of transcription factor-gene networks reveals key modules in periodontal bone inflammation: Comparative analysis of GAE and GAN">
+<meta name="citation_author" content="Yadalam PK">
+<meta name="citation_journal_title" content="Journal of oral biology and craniofacial research">
+<meta name="citation_journal_abbrev" content="J Oral Biol Craniofac Res">
+<meta name="citation_issn" content="2212-4268">
+<meta name="citation_volume" content="15">
+<meta name="citation_issue" content="6">
+<meta name="citation_firstpage" content="1563">
+<meta name="citation_lastpage" content="1572">
+<meta name="citation_publication_date" content="2025/09/22">
+<meta name="citation_doi" content="10.1016/j.jobcr.2025.09.015">
+<meta name="citation_pmid" content="41050338">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/quantum-graph-embedding-of-transcription-factor-gene-networks-reveals-key/">
+<meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC12494802?pdf=render">
+<meta name="citation_abstract" content="Introduction: Complex regulatory networks controlled by transcription factor (TF)-gene interactions are involved in inflammatory bone diseases, such as periodontitis. Understanding these networks is crucial for identifying master regulators and potential treatment targets. Current models frequently use correlation-based or black-box machine learning techniques, which are not structurally accurate or biologically interpretable. Moreover, most frameworks do not utilize the representational power of quantum-derived data features. This study overcomes these constraints by combining quantum-enhanced graph neural networks to decode TF-gene regulatory networks implicated in periodontal bone inflammation. Methods: We constructed a directed transcription factor (TF)- gene regulatory network using 1207 carefully selected interactions from the TRRUST v2 human database, which encompassed 231 transcription factors and 536 target genes. One-hot encoded node features were used to train the Graph Autoencoder (GAE) and Graph Generative Adversarial Network (Graph GAN) architectures. We applied quantum data feature extraction to enhance node representation using variational quantum circuits constructed in PennyLane, where classical embeddings were encoded into qubit rotations and entangled states. New quantum features were created by measuring the expectation values of Pauli-Z operators. Distribution divergence measures (KL, JS, Wasserstein, MMD), embedding quality metrics (silhouette score, centrality correlation), and link prediction metrics (AUC, Average Precision) were used to assess performance. Results: On every metric, GAE performed noticeably better than Graph GAN. It performed better in clustering (silhouette score = 0.272 vs. 0.107 for GAN) and link prediction accuracy (AUC = 0.997, AP = 0.994). While GAN embeddings displayed little structural alignment, GAE-generated embeddings strongly correlated with network centrality measures, emphasizing biological interpretability. Quantum-enhanced features revealed distinct regulatory modules associated with inflammation and bone resorption pathways, and they maintained the network topology more effectively. We found central regulators with high embedding scores, including NF-κB and STAT3. Distributional analyses validated the fundamental differences between GAE and GAN embeddings with a symmetric KL divergence of 6.76 and a Jensen-Shannon distance of 0.47. Conclusion: Our results demonstrate that Graph Autoencoders provide a reliable and comprehensible framework for simulating TF-gene regulatory networks, particularly when combined with quantum-derived feature extraction. The GAE is ideally suited to elucidating the molecular underpinnings of periodontal bone inflammation due to its ability to maintain biological structure, pinpoint important regulatory hubs, and enhance downstream analyses, such as clustering. This method enables the prioritization of periodontitis regulatory targets for upcoming treatment advancements. This integrated computational approach lays the foundation for more biologically based and quantum-aware modelling of intricate regulatory systems in inflammation-related diseases.">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "Quantum graph embedding of transcription factor-gene networks reveals key modules in periodontal bone inflammation: Comparative analysis of GAE and GAN",
+ "name": "Quantum graph embedding of transcription factor-gene networks reveals key modules in periodontal bone inflammation: Comparative analysis of GAE and GAN",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Yadalam PK"
+  }
+ ],
+ "datePublished": "2025-09-22",
+ "isPartOf": {
+  "@type": "Periodical",
+  "name": "Journal of oral biology and craniofacial research"
+ },
+ "url": "https://pkr2180.github.io/publications/quantum-graph-embedding-of-transcription-factor-gene-networks-reveals-key/",
+ "sameAs": "https://doi.org/10.1016/j.jobcr.2025.09.015",
+ "identifier": [
+  {
+   "@type": "PropertyValue",
+   "propertyID": "DOI",
+   "value": "10.1016/j.jobcr.2025.09.015"
+  },
+  {
+   "@type": "PropertyValue",
+   "propertyID": "PMID",
+   "value": "41050338"
+  }
+ ],
+ "keywords": "Bone, Periodontitis, Quantum Machine Learning, Auto Encoders",
+ "isAccessibleForFree": true,
+ "license": "cc by",
+ "abstract": "Introduction: Complex regulatory networks controlled by transcription factor (TF)-gene interactions are involved in inflammatory bone diseases, such as periodontitis. Understanding these networks is crucial for identifying master regulators and potential treatment targets. Current models frequently use correlation-based or black-box machine learning techniques, which are not structurally accurate or biologically interpretable. Moreover, most frameworks do not utilize the representational power of quantum-derived data features. This study overcomes these constraints by combining quantum-enhanced graph neural networks to decode TF-gene regulatory networks implicated in periodontal bone inflammation. Methods: We constructed a directed transcription factor (TF)- gene regulatory network using 1207 carefully selected interactions from the TRRUST v2 human database, which encompassed 231 transcription factors and 536 target genes. One-hot encoded node features were used to train the Graph Autoencoder (GAE) and Graph Generative Adversarial Network (Graph GAN) architectures. We applied quantum data feature extraction to enhance node representation using variational quantum circuits constructed in PennyLane, where classical embeddings were encoded into qubit rotations and entangled states. New quantum features were created by measuring the expectation values of Pauli-Z operators. Distribution divergence measures (KL, JS, Wasserstein, MMD), embedding quality metrics (silhouette score, centrality correlation), and link prediction metrics (AUC, Average Precision) were used to assess performance. Results: On every metric, GAE performed noticeably better than Graph GAN. It performed better in clustering (silhouette score = 0.272 vs. 0.107 for GAN) and link prediction accuracy (AUC = 0.997, AP = 0.994). While GAN embeddings displayed little structural alignment, GAE-generated embeddings strongly correlated with network centrality measures, emphasizing biological interpretability. Quantum-enhanced features revealed distinct regulatory modules associated with inflammation and bone resorption pathways, and they maintained the network topology more effectively. We found central regulators with high embedding scores, including NF-κB and STAT3. Distributional analyses validated the fundamental differences between GAE and GAN embeddings with a symmetric KL divergence of 6.76 and a Jensen-Shannon distance of 0.47. Conclusion: Our results demonstrate that Graph Autoencoders provide a reliable and comprehensible framework for simulating TF-gene regulatory networks, particularly when combined with quantum-derived feature extraction. The GAE is ideally suited to elucidating the molecular underpinnings of periodontal bone inflammation due to its ability to maintain biological structure, pinpoint important regulatory hubs, and enhance downstream analyses, such as clustering. This method enables the prioritization of periodontitis regulatory targets for upcoming treatment advancements. This integrated computational approach lays the foundation for more biologically based and quantum-aware modelling of intricate regulatory systems in inflammation-related diseases.",
+ "dateModified": "2026-12-24"
+}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<main class="wrap">
+<h1>Quantum graph embedding of transcription factor-gene networks reveals key modules in periodontal bone inflammation: Comparative analysis of GAE and GAN</h1>
+<dl class="bib"><dt>Authors</dt><dd>Yadalam PK</dd><dt>Journal and year</dt><dd>Journal of oral biology and craniofacial research 2025 15(6):1563-1572</dd><dt>DOI</dt><dd><a href="https://doi.org/10.1016/j.jobcr.2025.09.015">https://doi.org/10.1016/j.jobcr.2025.09.015</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/41050338/">PMID 41050338</a> &middot; <a href="https://europepmc.org/article/PMC/PMC12494802">PMC12494802</a></dd><dt>Status</dt><dd>research-article, Journal Article &mdash; open access (cc by)</dd></dl>
+<h2>Abstract</h2>
+<h3>Introduction</h3>
+<p>Complex regulatory networks controlled by transcription factor (TF)-gene interactions are involved in inflammatory bone diseases, such as periodontitis. Understanding these networks is crucial for identifying master regulators and potential treatment targets. Current models frequently use correlation-based or black-box machine learning techniques, which are not structurally accurate or biologically interpretable. Moreover, most frameworks do not utilize the representational power of quantum-derived data features. This study overcomes these constraints by combining quantum-enhanced graph neural networks to decode TF-gene regulatory networks implicated in periodontal bone inflammation.</p>
+<h3>Methods</h3>
+<p>We constructed a directed transcription factor (TF)- gene regulatory network using 1207 carefully selected interactions from the TRRUST v2 human database, which encompassed 231 transcription factors and 536 target genes. One-hot encoded node features were used to train the Graph Autoencoder (GAE) and Graph Generative Adversarial Network (Graph GAN) architectures. We applied quantum data feature extraction to enhance node representation using variational quantum circuits constructed in PennyLane, where classical embeddings were encoded into qubit rotations and entangled states. New quantum features were created by measuring the expectation values of Pauli-Z operators. Distribution divergence measures (KL, JS, Wasserstein, MMD), embedding quality metrics (silhouette score, centrality correlation), and link prediction metrics (AUC, Average Precision) were used to assess performance.</p>
+<h3>Results</h3>
+<p>On every metric, GAE performed noticeably better than Graph GAN. It performed better in clustering (silhouette score = 0.272 vs. 0.107 for GAN) and link prediction accuracy (AUC = 0.997, AP = 0.994). While GAN embeddings displayed little structural alignment, GAE-generated embeddings strongly correlated with network centrality measures, emphasizing biological interpretability. Quantum-enhanced features revealed distinct regulatory modules associated with inflammation and bone resorption pathways, and they maintained the network topology more effectively. We found central regulators with high embedding scores, including NF-κB and STAT3. Distributional analyses validated the fundamental differences between GAE and GAN embeddings with a symmetric KL divergence of 6.76 and a Jensen-Shannon distance of 0.47.</p>
+<h3>Conclusion</h3>
+<p>Our results demonstrate that Graph Autoencoders provide a reliable and comprehensible framework for simulating TF-gene regulatory networks, particularly when combined with quantum-derived feature extraction. The GAE is ideally suited to elucidating the molecular underpinnings of periodontal bone inflammation due to its ability to maintain biological structure, pinpoint important regulatory hubs, and enhance downstream analyses, such as clustering. This method enables the prioritization of periodontitis regulatory targets for upcoming treatment advancements. This integrated computational approach lays the foundation for more biologically based and quantum-aware modelling of intricate regulatory systems in inflammation-related diseases.</p>
+<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
+<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/quantum-graph-embedding-of-transcription-factor-gene-networks-reveals-key.md</code> and rebuild.</div>
+<h2>Keywords</h2>
+<p>Author keywords: <a class="tag" href="/publications/#kw-bone">Bone</a> <a class="tag" href="/publications/#kw-periodontitis">Periodontitis</a> <a class="tag" href="/publications/#kw-quantum-machine-learning">Quantum Machine Learning</a> <a class="tag" href="/publications/#kw-auto-encoders">Auto Encoders</a></p>
+<h2>Materials and citation</h2>
+<ul><li><a href="https://doi.org/10.1016/j.jobcr.2025.09.015">Publisher version of record (DOI)</a></li><li><a href="https://doi.org/10.1016/j.jobcr.2025.09.015">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC12494802">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC12494802?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
+<h3>Cite this work</h3>
+<pre>@article{pk2025_41050338,
+  author = {Yadalam PK},
+  title = {Quantum graph embedding of transcription factor-gene networks reveals key modules in periodontal bone inflammation: Comparative analysis of GAE and GAN},
+  journal = {Journal of oral biology and craniofacial research},
+  year = {2025},
+  volume = {15},
+  number = {6},
+  pages = {1563-1572},
+  doi = {10.1016/j.jobcr.2025.09.015},
+  pmid = {41050338},
+  issn = {2212-4268},
+}
+</pre>
+<p><a href="/publications/quantum-graph-embedding-of-transcription-factor-gene-networks-reveals-key/citation.bib">BibTeX file</a> &middot; <a href="/publications/quantum-graph-embedding-of-transcription-factor-gene-networks-reveals-key/citation.ris">RIS file</a></p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a></p>
+<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
+required to read any page. This site carries no hidden text and no text addressed to
+automated readers.</p>
+<p><a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

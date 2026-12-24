@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Background and objective: In recent years, the complex interplay between systemic health and oral well-being has emerged as a focal point for researchers and healthcare practitioners. Among the several important connections, the convergence of Type 2 Diabetes Mellitus (T2DM), dys">
+<link rel="canonical" href="https://pkr2180.github.io/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.05rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis">
+<meta name="citation_author" content="Yadalam PK">
+<meta name="citation_author" content="Arumuganainar D">
+<meta name="citation_author" content="Ronsivalle V">
+<meta name="citation_author" content="Di Blasio M">
+<meta name="citation_author" content="Badnjevic A">
+<meta name="citation_author" content="Marrapodi MM">
+<meta name="citation_author" content="Cervino G">
+<meta name="citation_author" content="Minervini G">
+<meta name="citation_journal_title" content="BMC oral health">
+<meta name="citation_journal_abbrev" content="BMC Oral Health">
+<meta name="citation_issn" content="1472-6831">
+<meta name="citation_volume" content="24">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="385">
+<meta name="citation_publication_date" content="2024/03/26">
+<meta name="citation_doi" content="10.1186/s12903-024-04041-y">
+<meta name="citation_pmid" content="38532421">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/">
+<meta name="citation_pdf_url" content="https://bmcoralhealth.biomedcentral.com/counter/pdf/10.1186/s12903-024-04041-y">
+<meta name="citation_abstract" content="Background and objective: In recent years, the complex interplay between systemic health and oral well-being has emerged as a focal point for researchers and healthcare practitioners. Among the several important connections, the convergence of Type 2 Diabetes Mellitus (T2DM), dyslipidemia, chronic periodontitis, and peripheral blood mononuclear cells (PBMCs) is a remarkable example. These components collectively contribute to a network of interactions that extends beyond their domains, underscoring the intricate nature of human health. In the current study, bioinformatics analysis was utilized to predict the interactomic hub genes involved in type 2 diabetes mellitus (T2DM), dyslipidemia, and periodontitis and their relationships to peripheral blood mononuclear cells (PBMC) by machine learning algorithms. Materials and methods: Gene Expression Omnibus datasets were utilized to identify the genes linked to type 2 diabetes mellitus(T2DM), dyslipidemia, and Periodontitis (GSE156993).Gene Ontology (G.O.) Enrichr, Genemania, and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathways were used for analysis for identification and functionalities of hub genes. The expression of hub D.E.G.s was confirmed, and an orange machine learning tool was used to predict the hub genes. Result: The decision tree, AdaBoost, and Random Forest had an A.U.C. of 0.982, 1.000, and 0.991 in the R.O.C. curve. The AdaBoost model showed an accuracy of (1.000). The findings imply that the AdaBoost model showed a good predictive value and may support the clinical evaluation and assist in accurately detecting periodontitis associated with T2DM and dyslipidemia. Moreover, the genes with p-value 0.90, which showed excellent predictive value, were thus considered hub genes. Conclusion: The hub genes and the D.E.G.s identified in the present study contribute immensely to the fundamentals of the molecular mechanisms occurring in the PBMC associated with the progression of periodontitis in the presence of T2DM and dyslipidemia. They may be considered potential biomarkers and offer novel therapeutic strategies for chronic inflammatory diseases.">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis",
+ "name": "Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Yadalam PK"
+  },
+  {
+   "@type": "Person",
+   "name": "Arumuganainar D"
+  },
+  {
+   "@type": "Person",
+   "name": "Ronsivalle V"
+  },
+  {
+   "@type": "Person",
+   "name": "Di Blasio M"
+  },
+  {
+   "@type": "Person",
+   "name": "Badnjevic A"
+  },
+  {
+   "@type": "Person",
+   "name": "Marrapodi MM"
+  },
+  {
+   "@type": "Person",
+   "name": "Cervino G"
+  },
+  {
+   "@type": "Person",
+   "name": "Minervini G"
+  }
+ ],
+ "datePublished": "2024-03-26",
+ "isPartOf": {
+  "@type": "Periodical",
+  "name": "BMC oral health"
+ },
+ "url": "https://pkr2180.github.io/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/",
+ "sameAs": "https://doi.org/10.1186/s12903-024-04041-y",
+ "identifier": [
+  {
+   "@type": "PropertyValue",
+   "propertyID": "DOI",
+   "value": "10.1186/s12903-024-04041-y"
+  },
+  {
+   "@type": "PropertyValue",
+   "propertyID": "PMID",
+   "value": "38532421"
+  }
+ ],
+ "keywords": "Bioinformatics, Inflammation, Immunity, Type 2 diabetes mellitus, Peripheral blood mononuclear cells, Dyslipidemia, Chronic periodontitis, Hub Gene",
+ "isAccessibleForFree": true,
+ "license": "cc by",
+ "abstract": "Background and objective: In recent years, the complex interplay between systemic health and oral well-being has emerged as a focal point for researchers and healthcare practitioners. Among the several important connections, the convergence of Type 2 Diabetes Mellitus (T2DM), dyslipidemia, chronic periodontitis, and peripheral blood mononuclear cells (PBMCs) is a remarkable example. These components collectively contribute to a network of interactions that extends beyond their domains, underscoring the intricate nature of human health. In the current study, bioinformatics analysis was utilized to predict the interactomic hub genes involved in type 2 diabetes mellitus (T2DM), dyslipidemia, and periodontitis and their relationships to peripheral blood mononuclear cells (PBMC) by machine learning algorithms. Materials and methods: Gene Expression Omnibus datasets were utilized to identify the genes linked to type 2 diabetes mellitus(T2DM), dyslipidemia, and Periodontitis (GSE156993).Gene Ontology (G.O.) Enrichr, Genemania, and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathways were used for analysis for identification and functionalities of hub genes. The expression of hub D.E.G.s was confirmed, and an orange machine learning tool was used to predict the hub genes. Result: The decision tree, AdaBoost, and Random Forest had an A.U.C. of 0.982, 1.000, and 0.991 in the R.O.C. curve. The AdaBoost model showed an accuracy of (1.000). The findings imply that the AdaBoost model showed a good predictive value and may support the clinical evaluation and assist in accurately detecting periodontitis associated with T2DM and dyslipidemia. Moreover, the genes with p-value 0.90, which showed excellent predictive value, were thus considered hub genes. Conclusion: The hub genes and the D.E.G.s identified in the present study contribute immensely to the fundamentals of the molecular mechanisms occurring in the PBMC associated with the progression of periodontitis in the presence of T2DM and dyslipidemia. They may be considered potential biomarkers and offer novel therapeutic strategies for chronic inflammatory diseases.",
+ "dateModified": "2026-12-24"
+}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<main class="wrap">
+<h1>Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis</h1>
+<dl class="bib"><dt>Authors</dt><dd>Yadalam PK, Arumuganainar D, Ronsivalle V, Di Blasio M, Badnjevic A, Marrapodi MM, Cervino G, Minervini G</dd><dt>Journal and year</dt><dd>BMC oral health 2024 24(1):385</dd><dt>DOI</dt><dd><a href="https://doi.org/10.1186/s12903-024-04041-y">https://doi.org/10.1186/s12903-024-04041-y</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/38532421/">PMID 38532421</a> &middot; <a href="https://europepmc.org/article/PMC/PMC10964604">PMC10964604</a></dd><dt>Status</dt><dd>research-article, Journal Article &mdash; open access (cc by)</dd><dt>Cited by</dt><dd>16 (Europe PMC, read 2026-12-24)</dd></dl>
+<h2>Abstract</h2>
+<h3>Background and objective</h3>
+<p>In recent years, the complex interplay between systemic health and oral well-being has emerged as a focal point for researchers and healthcare practitioners. Among the several important connections, the convergence of Type 2 Diabetes Mellitus (T2DM), dyslipidemia, chronic periodontitis, and peripheral blood mononuclear cells (PBMCs) is a remarkable example. These components collectively contribute to a network of interactions that extends beyond their domains, underscoring the intricate nature of human health. In the current study, bioinformatics analysis was utilized to predict the interactomic hub genes involved in type 2 diabetes mellitus (T2DM), dyslipidemia, and periodontitis and their relationships to peripheral blood mononuclear cells (PBMC) by machine learning algorithms.</p>
+<h3>Materials and methods</h3>
+<p>Gene Expression Omnibus datasets were utilized to identify the genes linked to type 2 diabetes mellitus(T2DM), dyslipidemia, and Periodontitis (GSE156993).Gene Ontology (G.O.) Enrichr, Genemania, and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathways were used for analysis for identification and functionalities of hub genes. The expression of hub D.E.G.s was confirmed, and an orange machine learning tool was used to predict the hub genes.</p>
+<h3>Result</h3>
+<p>The decision tree, AdaBoost, and Random Forest had an A.U.C. of 0.982, 1.000, and 0.991 in the R.O.C. curve. The AdaBoost model showed an accuracy of (1.000). The findings imply that the AdaBoost model showed a good predictive value and may support the clinical evaluation and assist in accurately detecting periodontitis associated with T2DM and dyslipidemia. Moreover, the genes with p-value 0.90, which showed excellent predictive value, were thus considered hub genes.</p>
+<h3>Conclusion</h3>
+<p>The hub genes and the D.E.G.s identified in the present study contribute immensely to the fundamentals of the molecular mechanisms occurring in the PBMC associated with the progression of periodontitis in the presence of T2DM and dyslipidemia. They may be considered potential biomarkers and offer novel therapeutic strategies for chronic inflammatory diseases.</p>
+<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
+<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus.md</code> and rebuild.</div>
+<h2>Keywords</h2>
+<p>Author keywords: <a class="tag" href="/publications/#kw-bioinformatics">Bioinformatics</a> <a class="tag" href="/publications/#kw-inflammation">Inflammation</a> <a class="tag" href="/publications/#kw-immunity">Immunity</a> <a class="tag" href="/publications/#kw-type-2-diabetes-mellitus">Type 2 diabetes mellitus</a> <a class="tag" href="/publications/#kw-peripheral-blood-mononuclear-cells">Peripheral blood mononuclear cells</a> <a class="tag" href="/publications/#kw-dyslipidemia">Dyslipidemia</a> <a class="tag" href="/publications/#kw-chronic-periodontitis">Chronic periodontitis</a> <a class="tag" href="/publications/#kw-hub-gene">Hub Gene</a></p>
+<p class="meta">MeSH terms assigned by the National Library of Medicine: Leukocytes, Mononuclear, Humans, Diabetes Mellitus, Type 2, Gene Expression Profiling, Computational Biology, Algorithms, Dyslipidemias, Chronic Periodontitis.</p>
+<h2>Materials and citation</h2>
+<ul><li><a href="https://doi.org/10.1186/s12903-024-04041-y">Publisher version of record (DOI)</a></li><li><a href="https://bmcoralhealth.biomedcentral.com/counter/pdf/10.1186/s12903-024-04041-y">Unpaywall</a> &mdash; Open access</li><li><a href="https://doi.org/10.1186/s12903-024-04041-y">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC10964604">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC10964604?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
+<h3>Cite this work</h3>
+<pre>@article{pk2024_38532421,
+  author = {Yadalam PK and Arumuganainar D and Ronsivalle V and Di Blasio M and Badnjevic A and Marrapodi MM and Cervino G and Minervini G},
+  title = {Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis},
+  journal = {BMC oral health},
+  year = {2024},
+  volume = {24},
+  number = {1},
+  pages = {385},
+  doi = {10.1186/s12903-024-04041-y},
+  pmid = {38532421},
+  issn = {1472-6831},
+}
+</pre>
+<p><a href="/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/citation.bib">BibTeX file</a> &middot; <a href="/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/citation.ris">RIS file</a></p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a></p>
+<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
+required to read any page. This site carries no hidden text and no text addressed to
+automated readers.</p>
+<p><a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

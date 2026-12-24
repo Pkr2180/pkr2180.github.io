@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leveraging autoencoder models and data augmentation to uncover transcriptomic diversity of gingival keratinocytes in single cell analysis | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Periodontitis, a chronic inflammatory condition of the periodontium, is associated with over 60 systemic diseases. Despite advancements, precision medicine approaches have had limited success, emphasizing the need for deeper insights into cellular subpopulations and structural im">
+<link rel="canonical" href="https://pkr2180.github.io/publications/leveraging-autoencoder-models-and-data-augmentation-to-uncover-transcriptomic/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.05rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="Leveraging autoencoder models and data augmentation to uncover transcriptomic diversity of gingival keratinocytes in single cell analysis">
+<meta name="citation_author" content="Yadalam PK">
+<meta name="citation_author" content="Natarajan PM">
+<meta name="citation_author" content="Ardila CM">
+<meta name="citation_journal_title" content="Scientific reports">
+<meta name="citation_journal_abbrev" content="Sci Rep">
+<meta name="citation_issn" content="2045-2322">
+<meta name="citation_volume" content="15">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="22339">
+<meta name="citation_publication_date" content="2025/07/01">
+<meta name="citation_doi" content="10.1038/s41598-025-08027-w">
+<meta name="citation_pmid" content="40596529">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/leveraging-autoencoder-models-and-data-augmentation-to-uncover-transcriptomic/">
+<meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC12219649?pdf=render">
+<meta name="citation_abstract" content="Periodontitis, a chronic inflammatory condition of the periodontium, is associated with over 60 systemic diseases. Despite advancements, precision medicine approaches have had limited success, emphasizing the need for deeper insights into cellular subpopulations and structural immunity, particularly gingival keratinocytes. This study employs autoencoder models and data augmentation techniques to explore the transcriptomic diversity of gingival keratinocytes at the single-cell level. Single-cell RNA sequencing data from GSE266897 were processed using the Scanpy library, with quality control implemented to filter cells based on predefined metrics. Clustering was performed using principal component analysis (PCA) and k-nearest neighbor (KNN) algorithms. Marker gene identification and differential expression analysis were used to characterize cell clusters. Visualization techniques, including UMAP, heatmaps, dot plots, and violin plots, provided insights into gene expression patterns. The autoencoder architecture featured an encoder reducing input size to 256 units with ReLU activation, a bottleneck layer, and a decoder restoring data dimensions. The basic Autoencoder (AE) demonstrated superior performance, achieving the lowest loss (0.725), the highest accuracy (0.695), and minimal false positives. The Test-Time Augmentation AE also performed robustly, achieving an F1 score of 0.642 and an AUC-ROC of 0.800. The Basic AE effectively modeled RNA-seq data complexity compared to Variational and Denoising Autoencoders. This study highlights advanced computational techniques to investigate gingival keratinocytes&#x27; transcriptomic diversity, revealing distinct subpopulations and differential gene expression profiles. These findings underscore the active role of keratinocytes in periodontal health and inflammatory responses, contributing to precision medicine approaches in periodontology.">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "Leveraging autoencoder models and data augmentation to uncover transcriptomic diversity of gingival keratinocytes in single cell analysis",
+ "name": "Leveraging autoencoder models and data augmentation to uncover transcriptomic diversity of gingival keratinocytes in single cell analysis",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Yadalam PK"
+  },
+  {
+   "@type": "Person",
+   "name": "Natarajan PM"
+  },
+  {
+   "@type": "Person",
+   "name": "Ardila CM"
+  }
+ ],
+ "datePublished": "2025-07-01",
+ "isPartOf": {
+  "@type": "Periodical",
+  "name": "Scientific reports"
+ },
+ "url": "https://pkr2180.github.io/publications/leveraging-autoencoder-models-and-data-augmentation-to-uncover-transcriptomic/",
+ "sameAs": "https://doi.org/10.1038/s41598-025-08027-w",
+ "identifier": [
+  {
+   "@type": "PropertyValue",
+   "propertyID": "DOI",
+   "value": "10.1038/s41598-025-08027-w"
+  },
+  {
+   "@type": "PropertyValue",
+   "propertyID": "PMID",
+   "value": "40596529"
+  }
+ ],
+ "keywords": "periodontal disease, Transcriptomics, Deep Learning, Single-cell Rna Sequencing, Autoencoder Models, Keratinocyte Diversity",
+ "isAccessibleForFree": true,
+ "license": "cc by-nc-nd",
+ "abstract": "Periodontitis, a chronic inflammatory condition of the periodontium, is associated with over 60 systemic diseases. Despite advancements, precision medicine approaches have had limited success, emphasizing the need for deeper insights into cellular subpopulations and structural immunity, particularly gingival keratinocytes. This study employs autoencoder models and data augmentation techniques to explore the transcriptomic diversity of gingival keratinocytes at the single-cell level. Single-cell RNA sequencing data from GSE266897 were processed using the Scanpy library, with quality control implemented to filter cells based on predefined metrics. Clustering was performed using principal component analysis (PCA) and k-nearest neighbor (KNN) algorithms. Marker gene identification and differential expression analysis were used to characterize cell clusters. Visualization techniques, including UMAP, heatmaps, dot plots, and violin plots, provided insights into gene expression patterns. The autoencoder architecture featured an encoder reducing input size to 256 units with ReLU activation, a bottleneck layer, and a decoder restoring data dimensions. The basic Autoencoder (AE) demonstrated superior performance, achieving the lowest loss (0.725), the highest accuracy (0.695), and minimal false positives. The Test-Time Augmentation AE also performed robustly, achieving an F1 score of 0.642 and an AUC-ROC of 0.800. The Basic AE effectively modeled RNA-seq data complexity compared to Variational and Denoising Autoencoders. This study highlights advanced computational techniques to investigate gingival keratinocytes' transcriptomic diversity, revealing distinct subpopulations and differential gene expression profiles. These findings underscore the active role of keratinocytes in periodontal health and inflammatory responses, contributing to precision medicine approaches in periodontology.",
+ "dateModified": "2026-12-24"
+}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<main class="wrap">
+<h1>Leveraging autoencoder models and data augmentation to uncover transcriptomic diversity of gingival keratinocytes in single cell analysis</h1>
+<dl class="bib"><dt>Authors</dt><dd>Yadalam PK, Natarajan PM, Ardila CM</dd><dt>Journal and year</dt><dd>Scientific reports 2025 15(1):22339</dd><dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41598-025-08027-w">https://doi.org/10.1038/s41598-025-08027-w</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/40596529/">PMID 40596529</a> &middot; <a href="https://europepmc.org/article/PMC/PMC12219649">PMC12219649</a></dd><dt>Status</dt><dd>research-article, Journal Article &mdash; open access (cc by-nc-nd)</dd><dt>Cited by</dt><dd>1 (Europe PMC, read 2026-12-24)</dd></dl>
+<h2>Abstract</h2>
+<p>Periodontitis, a chronic inflammatory condition of the periodontium, is associated with over 60 systemic diseases. Despite advancements, precision medicine approaches have had limited success, emphasizing the need for deeper insights into cellular subpopulations and structural immunity, particularly gingival keratinocytes. This study employs autoencoder models and data augmentation techniques to explore the transcriptomic diversity of gingival keratinocytes at the single-cell level. Single-cell RNA sequencing data from GSE266897 were processed using the Scanpy library, with quality control implemented to filter cells based on predefined metrics. Clustering was performed using principal component analysis (PCA) and k-nearest neighbor (KNN) algorithms. Marker gene identification and differential expression analysis were used to characterize cell clusters. Visualization techniques, including UMAP, heatmaps, dot plots, and violin plots, provided insights into gene expression patterns. The autoencoder architecture featured an encoder reducing input size to 256 units with ReLU activation, a bottleneck layer, and a decoder restoring data dimensions. The basic Autoencoder (AE) demonstrated superior performance, achieving the lowest loss (0.725), the highest accuracy (0.695), and minimal false positives. The Test-Time Augmentation AE also performed robustly, achieving an F1 score of 0.642 and an AUC-ROC of 0.800. The Basic AE effectively modeled RNA-seq data complexity compared to Variational and Denoising Autoencoders. This study highlights advanced computational techniques to investigate gingival keratinocytes&#x27; transcriptomic diversity, revealing distinct subpopulations and differential gene expression profiles. These findings underscore the active role of keratinocytes in periodontal health and inflammatory responses, contributing to precision medicine approaches in periodontology.</p>
+<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
+<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/leveraging-autoencoder-models-and-data-augmentation-to-uncover-transcriptomic.md</code> and rebuild.</div>
+<h2>Keywords</h2>
+<p>Author keywords: <a class="tag" href="/publications/#kw-periodontal-disease">periodontal disease</a> <a class="tag" href="/publications/#kw-transcriptomics">Transcriptomics</a> <a class="tag" href="/publications/#kw-deep-learning">Deep Learning</a> <a class="tag" href="/publications/#kw-single-cell-rna-sequencing">Single-cell Rna Sequencing</a> <a class="tag" href="/publications/#kw-autoencoder-models">Autoencoder Models</a> <a class="tag" href="/publications/#kw-keratinocyte-diversity">Keratinocyte Diversity</a></p>
+<p class="meta">MeSH terms assigned by the National Library of Medicine: Keratinocytes, Gingiva, Humans, Gene Expression Profiling, Sequence Analysis, RNA, Algorithms, Principal Component Analysis, Single-Cell Analysis, Transcriptome, Autoencoder.</p>
+<h2>Materials and citation</h2>
+<ul><li><a href="https://doi.org/10.1038/s41598-025-08027-w">Publisher version of record (DOI)</a></li><li><a href="https://doi.org/10.1038/s41598-025-08027-w">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC12219649">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC12219649?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
+<h3>Cite this work</h3>
+<pre>@article{pk2025_40596529,
+  author = {Yadalam PK and Natarajan PM and Ardila CM},
+  title = {Leveraging autoencoder models and data augmentation to uncover transcriptomic diversity of gingival keratinocytes in single cell analysis},
+  journal = {Scientific reports},
+  year = {2025},
+  volume = {15},
+  number = {1},
+  pages = {22339},
+  doi = {10.1038/s41598-025-08027-w},
+  pmid = {40596529},
+  issn = {2045-2322},
+}
+</pre>
+<p><a href="/publications/leveraging-autoencoder-models-and-data-augmentation-to-uncover-transcriptomic/citation.bib">BibTeX file</a> &middot; <a href="/publications/leveraging-autoencoder-models-and-data-augmentation-to-uncover-transcriptomic/citation.ris">RIS file</a></p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a></p>
+<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
+required to read any page. This site carries no hidden text and no text addressed to
+automated readers.</p>
+<p><a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

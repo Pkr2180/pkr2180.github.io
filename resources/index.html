@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data and code | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Bulk machine-readable catalogue: JSON, CSV, BibTeX and RSS.">
+<link rel="canonical" href="https://pkr2180.github.io/resources/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.05rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<main class="wrap">
+<h1>Data, code and machine-readable catalogue</h1>
+<p class="lede">Everything on this site is available in bulk, so nothing here needs to be scraped page by page.</p>
+<h2>Bulk downloads</h2>
+<table><tr><th>File</th><th>Contents</th></tr>
+<tr><td><a href="/api/publications.json">/api/publications.json</a></td><td>Every record: title, authors, journal, year, DOI, PMID, PMCID, keywords, MeSH terms, open-access status, licence, citation count, full-text links, page URL</td></tr>
+<tr><td><a href="/api/publications.csv">/api/publications.csv</a></td><td>The same catalogue, one row per publication</td></tr>
+<tr><td><a href="/api/keywords.json">/api/keywords.json</a></td><td>Author keyword index: keyword to list of DOIs</td></tr>
+<tr><td><a href="/api/profile.json">/api/profile.json</a></td><td>Identity record: canonical name, older name forms, affiliation, ORCID, profile links</td></tr>
+<tr><td><a href="/publications.bib">/publications.bib</a></td><td>BibTeX for the whole catalogue</td></tr>
+<tr><td><a href="/feed.xml">/feed.xml</a></td><td>RSS feed of the most recent records</td></tr>
+</table>
+<h2>Reuse</h2>
+<p>The bibliographic metadata on this site is factual record data and may be reused freely, with attribution appreciated. Rights in each article stay with its publisher or, for open-access articles, follow the licence named on that article's page. Author abstracts are reproduced only where the record is open access or carries a Creative Commons licence.</p>
+<h2>Code and datasets</h2>
+<p class="meta">Repository and dataset links are not listed yet. The plan is one repository per method paper, each with a README, a DOI, a BibTeX entry and a CITATION.cff, archived to Zenodo for a software DOI.</p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
+required to read any page. This site carries no hidden text and no text addressed to
+automated readers.</p>
+<p><a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

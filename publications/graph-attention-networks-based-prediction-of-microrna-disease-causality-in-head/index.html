@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Graph attention networks-based prediction of MicroRNA-disease causality in head and neck neoplasms | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Head and neck cancers represent a critical global health issue, contributing to substantial morbidity and mortality. Recent research has explored the role of microRNAs (miRNAs) in these cancers by constructing miRNA-associated disease networks using bipartite graphs. Graph attent">
+<link rel="canonical" href="https://pkr2180.github.io/publications/graph-attention-networks-based-prediction-of-microrna-disease-causality-in-head/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.05rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="Graph attention networks-based prediction of MicroRNA-disease causality in head and neck neoplasms">
+<meta name="citation_author" content="Yadalam PK">
+<meta name="citation_author" content="Ayyachamy S">
+<meta name="citation_author" content="Natarajan PM">
+<meta name="citation_author" content="Ardila CM">
+<meta name="citation_journal_title" content="Scientific reports">
+<meta name="citation_journal_abbrev" content="Sci Rep">
+<meta name="citation_issn" content="2045-2322">
+<meta name="citation_volume" content="15">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="40237">
+<meta name="citation_publication_date" content="2025/11/17">
+<meta name="citation_doi" content="10.1038/s41598-025-24130-4">
+<meta name="citation_pmid" content="41249334">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/graph-attention-networks-based-prediction-of-microrna-disease-causality-in-head/">
+<meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC12623949?pdf=render">
+<meta name="citation_abstract" content="Head and neck cancers represent a critical global health issue, contributing to substantial morbidity and mortality. Recent research has explored the role of microRNAs (miRNAs) in these cancers by constructing miRNA-associated disease networks using bipartite graphs. Graph attention networks (GATs) have emerged as a powerful tool for predicting disease associations within such biological networks, offering enhanced accuracy in identifying potential miRNA-disease relationships. This study employs GATs to uncover and predict potential miRNA contributors to head and neck cancers. Data on miRNA-disease associations were sourced from the HMDD v4.0 database, a platform based on SQLite and Django. The head and neck neoplasms dataset included miRNA, disease, causality, category, and PubMed ID (PMID). GATs were applied to analyze the network, leveraging their ability to capture the significance and interdependencies of nodes and edges. The model used a learnable weight matrix to compute attention coefficients, normalize them, and aggregate information from neighboring nodes for edge prediction. The GAT model, integrating graph neural networks with attention mechanisms, achieved an accuracy of 83% in predicting miRNA-disease associations for head and neck neoplasms. This study highlights the potential of graph-based deep learning models, particularly GATs, in accurately predicting miRNA-disease associations. A functional enrichment analysis revealed significant involvement of miRNAs in oral cancer pathways, notably highlighting the critical roles of the TGF-beta and PI3K-Akt signaling pathways in tumor progression and cell survival. These findings offer a pathway to better understanding the molecular mechanisms underlying head and neck cancers. Future improvements in dataset size, model evaluation, and interpretability could further enhance prediction accuracy, potentially advancing diagnostic and therapeutic strategies for these cancers.">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "Graph attention networks-based prediction of MicroRNA-disease causality in head and neck neoplasms",
+ "name": "Graph attention networks-based prediction of MicroRNA-disease causality in head and neck neoplasms",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Yadalam PK"
+  },
+  {
+   "@type": "Person",
+   "name": "Ayyachamy S"
+  },
+  {
+   "@type": "Person",
+   "name": "Natarajan PM"
+  },
+  {
+   "@type": "Person",
+   "name": "Ardila CM"
+  }
+ ],
+ "datePublished": "2025-11-17",
+ "isPartOf": {
+  "@type": "Periodical",
+  "name": "Scientific reports"
+ },
+ "url": "https://pkr2180.github.io/publications/graph-attention-networks-based-prediction-of-microrna-disease-causality-in-head/",
+ "sameAs": "https://doi.org/10.1038/s41598-025-24130-4",
+ "identifier": [
+  {
+   "@type": "PropertyValue",
+   "propertyID": "DOI",
+   "value": "10.1038/s41598-025-24130-4"
+  },
+  {
+   "@type": "PropertyValue",
+   "propertyID": "PMID",
+   "value": "41249334"
+  }
+ ],
+ "keywords": "Oral Cancer, Head and neck neoplasms, MicroRNA, Graph Attention Networks",
+ "isAccessibleForFree": true,
+ "license": "cc by-nc-nd",
+ "abstract": "Head and neck cancers represent a critical global health issue, contributing to substantial morbidity and mortality. Recent research has explored the role of microRNAs (miRNAs) in these cancers by constructing miRNA-associated disease networks using bipartite graphs. Graph attention networks (GATs) have emerged as a powerful tool for predicting disease associations within such biological networks, offering enhanced accuracy in identifying potential miRNA-disease relationships. This study employs GATs to uncover and predict potential miRNA contributors to head and neck cancers. Data on miRNA-disease associations were sourced from the HMDD v4.0 database, a platform based on SQLite and Django. The head and neck neoplasms dataset included miRNA, disease, causality, category, and PubMed ID (PMID). GATs were applied to analyze the network, leveraging their ability to capture the significance and interdependencies of nodes and edges. The model used a learnable weight matrix to compute attention coefficients, normalize them, and aggregate information from neighboring nodes for edge prediction. The GAT model, integrating graph neural networks with attention mechanisms, achieved an accuracy of 83% in predicting miRNA-disease associations for head and neck neoplasms. This study highlights the potential of graph-based deep learning models, particularly GATs, in accurately predicting miRNA-disease associations. A functional enrichment analysis revealed significant involvement of miRNAs in oral cancer pathways, notably highlighting the critical roles of the TGF-beta and PI3K-Akt signaling pathways in tumor progression and cell survival. These findings offer a pathway to better understanding the molecular mechanisms underlying head and neck cancers. Future improvements in dataset size, model evaluation, and interpretability could further enhance prediction accuracy, potentially advancing diagnostic and therapeutic strategies for these cancers.",
+ "dateModified": "2026-12-24"
+}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<main class="wrap">
+<h1>Graph attention networks-based prediction of MicroRNA-disease causality in head and neck neoplasms</h1>
+<dl class="bib"><dt>Authors</dt><dd>Yadalam PK, Ayyachamy S, Natarajan PM, Ardila CM</dd><dt>Journal and year</dt><dd>Scientific reports 2025 15(1):40237</dd><dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41598-025-24130-4">https://doi.org/10.1038/s41598-025-24130-4</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/41249334/">PMID 41249334</a> &middot; <a href="https://europepmc.org/article/PMC/PMC12623949">PMC12623949</a></dd><dt>Status</dt><dd>research-article, Journal Article &mdash; open access (cc by-nc-nd)</dd><dt>Cited by</dt><dd>1 (Europe PMC, read 2026-12-24)</dd></dl>
+<h2>Abstract</h2>
+<p>Head and neck cancers represent a critical global health issue, contributing to substantial morbidity and mortality. Recent research has explored the role of microRNAs (miRNAs) in these cancers by constructing miRNA-associated disease networks using bipartite graphs. Graph attention networks (GATs) have emerged as a powerful tool for predicting disease associations within such biological networks, offering enhanced accuracy in identifying potential miRNA-disease relationships. This study employs GATs to uncover and predict potential miRNA contributors to head and neck cancers. Data on miRNA-disease associations were sourced from the HMDD v4.0 database, a platform based on SQLite and Django. The head and neck neoplasms dataset included miRNA, disease, causality, category, and PubMed ID (PMID). GATs were applied to analyze the network, leveraging their ability to capture the significance and interdependencies of nodes and edges. The model used a learnable weight matrix to compute attention coefficients, normalize them, and aggregate information from neighboring nodes for edge prediction. The GAT model, integrating graph neural networks with attention mechanisms, achieved an accuracy of 83% in predicting miRNA-disease associations for head and neck neoplasms. This study highlights the potential of graph-based deep learning models, particularly GATs, in accurately predicting miRNA-disease associations. A functional enrichment analysis revealed significant involvement of miRNAs in oral cancer pathways, notably highlighting the critical roles of the TGF-beta and PI3K-Akt signaling pathways in tumor progression and cell survival. These findings offer a pathway to better understanding the molecular mechanisms underlying head and neck cancers. Future improvements in dataset size, model evaluation, and interpretability could further enhance prediction accuracy, potentially advancing diagnostic and therapeutic strategies for these cancers.</p>
+<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
+<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/graph-attention-networks-based-prediction-of-microrna-disease-causality-in-head.md</code> and rebuild.</div>
+<h2>Keywords</h2>
+<p>Author keywords: <a class="tag" href="/publications/#kw-oral-cancer">Oral Cancer</a> <a class="tag" href="/publications/#kw-head-and-neck-neoplasms">Head and neck neoplasms</a> <a class="tag" href="/publications/#kw-microrna">MicroRNA</a> <a class="tag" href="/publications/#kw-graph-attention-networks">Graph Attention Networks</a></p>
+<p class="meta">MeSH terms assigned by the National Library of Medicine: Humans, Head and Neck Neoplasms, MicroRNAs, Computational Biology, Gene Expression Regulation, Neoplastic, Gene Regulatory Networks, Neural Networks, Computer.</p>
+<h2>Materials and citation</h2>
+<ul><li><a href="https://doi.org/10.1038/s41598-025-24130-4">Publisher version of record (DOI)</a></li><li><a href="https://doi.org/10.1038/s41598-025-24130-4">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC12623949">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC12623949?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
+<h3>Cite this work</h3>
+<pre>@article{pk2025_41249334,
+  author = {Yadalam PK and Ayyachamy S and Natarajan PM and Ardila CM},
+  title = {Graph attention networks-based prediction of MicroRNA-disease causality in head and neck neoplasms},
+  journal = {Scientific reports},
+  year = {2025},
+  volume = {15},
+  number = {1},
+  pages = {40237},
+  doi = {10.1038/s41598-025-24130-4},
+  pmid = {41249334},
+  issn = {2045-2322},
+}
+</pre>
+<p><a href="/publications/graph-attention-networks-based-prediction-of-microrna-disease-causality-in-head/citation.bib">BibTeX file</a> &middot; <a href="/publications/graph-attention-networks-based-prediction-of-microrna-disease-causality-in-head/citation.ris">RIS file</a></p>
+<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a> <a class="tag" href="/research/oral-oncology/">Oral cancer and oral potentially malignant disorders</a></p>
+<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
+required to read any page. This site carries no hidden text and no text addressed to
+automated readers.</p>
+<p><a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

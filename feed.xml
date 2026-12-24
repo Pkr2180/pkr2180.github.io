@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Pradeep Kumar Yadalam — new publications</title>
+<link>https://pkr2180.github.io/publications/</link>
+<description>Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.</description>
+<language>en</language>
+<item>
+<title>Comparative Analysis of Graph Attention and Graph Convolutional Networks for Predicting Candidate SNP-miRNA-DrugInteractions in Integrated Regulatory Datasets</title>
+<link>https://pkr2180.github.io/publications/comparative-analysis-of-graph-attention-and-graph-convolutional-networks-for/</link>
+<guid isPermaLink="false">10.54589/aol.39/1/43</guid>
+<description>Acta odontologica latinoamericana : AOL 2026</description>
+</item>
+<item>
+<title>Keras Slim ResNet-Based Prediction of Furcation Management Recommendations Among Dentists</title>
+<link>https://pkr2180.github.io/publications/keras-slim-resnet-based-prediction-of-furcation-management-recommendations/</link>
+<guid isPermaLink="false">10.1155/ijod/6648299</guid>
+<description>International journal of dentistry 2026</description>
+</item>
+<item>
+<title>Comparative Performance Evaluation of GCN, GAT, and GraphSAGE Architectures for Drug-Gene Interaction Prediction in Ameloblastoma via MEK-Pathway Targeting</title>
+<link>https://pkr2180.github.io/publications/comparative-performance-evaluation-of-gcn-gat-and-graphsage-architectures-for/</link>
+<guid isPermaLink="false">10.31557/apjcp.2026.27.4.1257</guid>
+<description>Asian Pacific journal of cancer prevention : APJCP 2026</description>
+</item>
+<item>
+<title>Denoising autoencoder framework for reconstructing missing periodontal clinical records</title>
+<link>https://pkr2180.github.io/publications/denoising-autoencoder-framework-for-reconstructing-missing-periodontal-clinical/</link>
+<guid isPermaLink="false">10.3389/fdmed.2026.1710316</guid>
+<description>Frontiers in dental medicine 2026</description>
+</item>
+<item>
+<title>Causal digital twin modeling of periodontal healing: personalized prediction of low-level laser therapy benefit using a tooth-graph ODE transformer</title>
+<link>https://pkr2180.github.io/publications/causal-digital-twin-modeling-of-periodontal-healing-personalized-prediction-of/</link>
+<guid isPermaLink="false">10.3389/fdmed.2026.1737162</guid>
+<description>Frontiers in dental medicine 2026</description>
+</item>
+<item>
+<title>Transformer-based classification and interpretability of NR3C1 expression patterns in OSCC: Metabolic adaptation insights</title>
+<link>https://pkr2180.github.io/publications/transformer-based-classification-and-interpretability-of-nr3c1-expression/</link>
+<guid isPermaLink="false">10.1016/j.jobcr.2026.101427</guid>
+<description>Journal of oral biology and craniofacial research 2026</description>
+</item>
+<item>
+<title>Comparing Neural Networks and Naive Bayes in the Prediction of Drug Gene Interactions of Type 4 Collagenase for Gingival Epithelialization</title>
+<link>https://pkr2180.github.io/publications/comparing-neural-networks-and-naive-bayes-in-the-prediction-of-drug-gene/</link>
+<guid isPermaLink="false">10.1155/ijod/7501904</guid>
+<description>International journal of dentistry 2026</description>
+</item>
+<item>
+<title>A hybrid MMBERT framework for classifying periodontal bone loss: Integrating visual and textual information</title>
+<link>https://pkr2180.github.io/publications/a-hybrid-mmbert-framework-for-classifying-periodontal-bone-loss-integrating/</link>
+<guid isPermaLink="false">10.1016/j.jobcr.2025.12.013</guid>
+<description>Journal of oral biology and craniofacial research 2026</description>
+</item>
+<item>
+<title>Prediction of non-coding RNAs in Fusobacterium nucleatum-infected mice using machine learning</title>
+<link>https://pkr2180.github.io/publications/prediction-of-non-coding-rnas-in-fusobacterium-nucleatum-infected-mice-using/</link>
+<guid isPermaLink="false">10.17219/dmp/189304</guid>
+<description>Dental and medical problems 2026</description>
+</item>
+<item>
+<title>Predictive modeling of stem cell suppression by inflammatory cytokine networks: A synthetic transcriptomic approach for periodontal tissue engineering</title>
+<link>https://pkr2180.github.io/publications/predictive-modeling-of-stem-cell-suppression-by-inflammatory-cytokine-networks/</link>
+<guid isPermaLink="false">10.1016/j.jobcr.2025.11.019</guid>
+<description>Journal of oral biology and craniofacial research 2026</description>
+</item>
+<item>
+<title>Graph attention networks-based prediction of MicroRNA-disease causality in head and neck neoplasms</title>
+<link>https://pkr2180.github.io/publications/graph-attention-networks-based-prediction-of-microrna-disease-causality-in-head/</link>
+<guid isPermaLink="false">10.1038/s41598-025-24130-4</guid>
+<description>Scientific reports 2025</description>
+</item>
+<item>
+<title>Graph-Contrastive Convolutional Neural Network for Extracting and Classifying Peptide-Based Periodontal Immunomodulatory and Anti-Inflammatory Signatures</title>
+<link>https://pkr2180.github.io/publications/graph-contrastive-convolutional-neural-network-for-extracting-and-classifying/</link>
+<guid isPermaLink="false">10.1016/j.identj.2025.103986</guid>
+<description>International dental journal 2026</description>
+</item>
+<item>
+<title>Prediction of interactome hub genes in oral cancer and chronic inflammatory periodontitis</title>
+<link>https://pkr2180.github.io/publications/prediction-of-interactome-hub-genes-in-oral-cancer-and-chronic-inflammatory/</link>
+<guid isPermaLink="false">10.17219/dmp/185941</guid>
+<description>Dental and medical problems 2025</description>
+</item>
+<item>
+<title>Comparing gradient boosting and neural networks in the prediction of intersecting genes in gingival epithelial immunity</title>
+<link>https://pkr2180.github.io/publications/comparing-gradient-boosting-and-neural-networks-in-the-prediction-of/</link>
+<guid isPermaLink="false">10.4103/jisp.jisp_369_24</guid>
+<description>Journal of Indian Society of Periodontology 2025</description>
+</item>
+<item>
+<title>Role of artificial intelligence in diagnosing pericoronal radiolucency</title>
+<link>https://pkr2180.github.io/publications/role-of-artificial-intelligence-in-diagnosing-pericoronal-radiolucency/</link>
+<guid isPermaLink="false">10.1016/j.jobcr.2025.09.025</guid>
+<description>Journal of oral biology and craniofacial research 2025</description>
+</item>
+<item>
+<title>A scoping review of mathematical modeling techniques for gingival keratinization: A framework for periodontal research</title>
+<link>https://pkr2180.github.io/publications/a-scoping-review-of-mathematical-modeling-techniques-for-gingival/</link>
+<guid isPermaLink="false">10.4317/jced.62834</guid>
+<description>Journal of clinical and experimental dentistry 2025</description>
+</item>
+<item>
+<title>Quantum graph embedding of transcription factor-gene networks reveals key modules in periodontal bone inflammation: Comparative analysis of GAE and GAN</title>
+<link>https://pkr2180.github.io/publications/quantum-graph-embedding-of-transcription-factor-gene-networks-reveals-key/</link>
+<guid isPermaLink="false">10.1016/j.jobcr.2025.09.015</guid>
+<description>Journal of oral biology and craniofacial research 2025</description>
+</item>
+<item>
+<title>Reconceptualizing gingival keratinization: from epithelial autonomy to artificial intelligence-driven therapeutic planning</title>
+<link>https://pkr2180.github.io/publications/reconceptualizing-gingival-keratinization-from-epithelial-autonomy-to/</link>
+<guid isPermaLink="false">10.1007/s10266-025-01197-z</guid>
+<description>Odontology 2026</description>
+</item>
+<item>
+<title>Estimation of salivary protectin D1 in periodontitis patients with metabolic syndrome following non-surgical periodontal therapy</title>
+<link>https://pkr2180.github.io/publications/estimation-of-salivary-protectin-d1-in-periodontitis-patients-with-metabolic/</link>
+<guid isPermaLink="false">10.1007/s00784-025-06514-y</guid>
+<description>Clinical oral investigations 2025</description>
+</item>
+<item>
+<title>Decoding Epigenetic Enhancer-Promoter Interactions in Periodontitis via Transformer-GAN: A Deep Learning Framework for Inflammatory Gene Regulation and Biomarker Discovery</title>
+<link>https://pkr2180.github.io/publications/decoding-epigenetic-enhancer-promoter-interactions-in-periodontitis-via/</link>
+<guid isPermaLink="false">10.1016/j.identj.2025.103879</guid>
+<description>International dental journal 2025</description>
+</item>
+<item>
+<title>Potential inhibition of Porphyromonas gingivalis Lys-gingipain by 4-caffeoylquinic acid of Moringa oleifera extract: In silico docking and dynamic simulation</title>
+<link>https://pkr2180.github.io/publications/potential-inhibition-of-porphyromonas-gingivalis-lys-gingipain-by-4/</link>
+<guid isPermaLink="false">10.17219/dmp/169141</guid>
+<description>Dental and medical problems 2025</description>
+</item>
+<item>
+<title>Artificial Intelligence Models for Diagnosis of Periodontitis Using Non-Invasive Biological Markers: A Systematic Review and Meta-Analysis of Patient-Based Studies</title>
+<link>https://pkr2180.github.io/publications/artificial-intelligence-models-for-diagnosis-of-periodontitis-using-non/</link>
+<guid isPermaLink="false">10.3390/medsci13030159</guid>
+<description>Medical sciences (Basel, Switzerland) 2025</description>
+</item>
+<item>
+<title>Assessing the role of PEKK implant material on cytotoxicity, inflammatory response, and molecular interactions with pro-inflammatory cytokines: An in-vitro and in-silico study</title>
+<link>https://pkr2180.github.io/publications/assessing-the-role-of-pekk-implant-material-on-cytotoxicity-inflammatory/</link>
+<guid isPermaLink="false">10.1016/j.jobcr.2025.08.004</guid>
+<description>Journal of oral biology and craniofacial research 2025</description>
+</item>
+<item>
+<title>Prediction of hub genes in pulpal inflammation and regeneration using autoencoders and a generative AI approach</title>
+<link>https://pkr2180.github.io/publications/prediction-of-hub-genes-in-pulpal-inflammation-and-regeneration-using/</link>
+<guid isPermaLink="false">10.1038/s41598-025-12074-8</guid>
+<description>Scientific reports 2025</description>
+</item>
+<item>
+<title>Interpretable Ensemble Learning Predicts Antibiotic Resistance in Treponema denticola Using Expert Classifiers</title>
+<link>https://pkr2180.github.io/publications/interpretable-ensemble-learning-predicts-antibiotic-resistance-in-treponema/</link>
+<guid isPermaLink="false">10.1016/j.identj.2025.100884</guid>
+<description>International dental journal 2025</description>
+</item>
+<item>
+<title>A novel dual embedding few-shot learning approach for classifying bone loss using orthopantomogram radiographic notes</title>
+<link>https://pkr2180.github.io/publications/a-novel-dual-embedding-few-shot-learning-approach-for-classifying-bone-loss/</link>
+<guid isPermaLink="false">10.1186/s13005-025-00528-3</guid>
+<description>Head &amp; face medicine 2025</description>
+</item>
+<item>
+<title>A critical perspective on patient activation through integrative healthcare counseling in oncology</title>
+<link>https://pkr2180.github.io/publications/a-critical-perspective-on-patient-activation-through-integrative-healthcare/</link>
+<guid isPermaLink="false">10.1007/s11684-025-1152-4</guid>
+<description>Frontiers of medicine 2025</description>
+</item>
+<item>
+<title>Neural Networks for Predicting and Classifying Antimicrobial Resistance Sequences in Porphyromonas gingivalis</title>
+<link>https://pkr2180.github.io/publications/neural-networks-for-predicting-and-classifying-antimicrobial-resistance/</link>
+<guid isPermaLink="false">10.1016/j.identj.2025.100890</guid>
+<description>International dental journal 2025</description>
+</item>
+<item>
+<title>Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE</title>
+<link>https://pkr2180.github.io/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/</link>
+<guid isPermaLink="false">10.1371/journal.pone.0327619</guid>
+<description>PloS one 2025</description>
+</item>
+<item>
+<title>Leveraging autoencoder models and data augmentation to uncover transcriptomic diversity of gingival keratinocytes in single cell analysis</title>
+<link>https://pkr2180.github.io/publications/leveraging-autoencoder-models-and-data-augmentation-to-uncover-transcriptomic/</link>
+<guid isPermaLink="false">10.1038/s41598-025-08027-w</guid>
+<description>Scientific reports 2025</description>
+</item>
+</channel></rss>
