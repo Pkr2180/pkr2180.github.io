@@ -144,6 +144,16 @@
       "label": "GitHub",
       "url": "https://github.com/Pkr2180",
       "verified": true
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=2srFrx4AAAAJ",
+      "verified": true
+    },
+    {
+      "label": "Scopus",
+      "url": "https://www.scopus.com/authid/detail.uri?authorId=57189582278",
+      "verified": true
     }
   ],
   "featured_dois": [

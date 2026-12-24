@@ -337,7 +337,9 @@ def build(cfg):
         f"<h1>About Dr. {e(cfg['name'])}</h1>", f"<p>{e(cfg['bio_canonical'])}</p>",
         "<table>", f"<tr><th>Name in publications</th><td>{e(cfg['name'])}; {e(cfg['name_initials_form'])}</td></tr>",
         f"<tr><th>Affiliation</th><td>{e(cfg['affiliation'])}</td></tr>",
-        f'<tr><th>ORCID</th><td><a href="https://orcid.org/{cfg["orcid"]}">{cfg["orcid"]}</a></td></tr>', "</table>",
+        f'<tr><th>ORCID</th><td><a href="https://orcid.org/{cfg["orcid"]}">{cfg["orcid"]}</a></td></tr>',
+        *(f'<tr><th>{e(x["label"])}</th><td><a href="{e(x["url"])}">Profile</a></td></tr>'
+          for x in cfg["same_as"] if x["label"] == "Google Scholar"), "</table>",
         "<h2>Research areas</h2><ul>" + "".join(
             f'<li><a href="/research/{t["slug"]}/">{e(t["title"])}</a>: {e(t["question"])}</li>'
             for t in cfg["themes"]) + "</ul>"], cfg["bio_canonical"], person)
