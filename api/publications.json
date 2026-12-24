@@ -13,7 +13,7 @@
   "PubMed",
   "Web of Science (export)"
  ],
- "count": 247,
+ "count": 248,
  "publications": [
   {
    "title": "Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis",
@@ -205,6 +205,53 @@
     "Europe PMC"
    ],
    "page_url": "https://pkr2180.github.io/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/",
+   "updated": "2026-12-24"
+  },
+  {
+   "title": "Endpoint definition, not holdout design, shapes the cross-study transfer of drug-response model rankings: a multi-cohort meta-evaluation of rank agreement and selection regret",
+   "authors": [
+    "Pradeep Kumar Yadalam"
+   ],
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "year": "2026",
+   "publication_date": "2026-11-10",
+   "type": "Software",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": "10.5281/zenodo.24099873",
+   "doi_url": "https://doi.org/10.5281/zenodo.24099873",
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "endpoint definition",
+    "model ranking",
+    "drug repurposing"
+   ],
+   "open_access": true,
+   "license": null,
+   "cited_by": {
+    "openalex": 0,
+    "europe_pmc": null
+   },
+   "abstract": null,
+   "full_text_urls": [
+    {
+     "url": "https://doi.org/10.5281/zenodo.24099873",
+     "style": "html",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "themes": [],
+   "indexed_in": [
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/endpoint-definition-not-holdout-design-shapes-the-cross-study-transfer-of-drug/",
    "updated": "2026-12-24"
   },
   {
@@ -9735,7 +9782,7 @@
    "open_access": true,
    "license": "CC BY-NC-SA",
    "cited_by": {
-    "openalex": 14,
+    "openalex": 15,
     "europe_pmc": 4
    },
    "abstract": "Background: A common and persistent inflammatory condition impacting the supportive structures of teeth, periodontal disease presents notable challenges in dental healthcare. It leads to various clinical issues, including the loss of clinical attachment, increased pocket depth, and tooth mobility. The global prevalence of periodontitis is substantial, with an estimated 20%-50% of the world's population affected, particularly in developing countries. Furthermore, periodontitis often culminates in tooth loss, affecting overall health and the quality of life, particularly in aging populations. Early intervention and accurate prediction of tooth loss are crucial for improving oral health outcomes. Conventional prognostic models have their constraints in sensitivity, prompting the exploration of alternative approaches. Machine learning, an evolving field in artificial intelligence, has gained prominence in various domains, including healthcare. In this study, we examined the potential of machine learning to predict tooth loss based on diverse parameters, including age, systemic diseases (such as diabetes and hypertension), grades of tooth mobility, oral hygiene habits, and more. Materials and methods: Data from 200 patients were collected, categorized by gender, age, and mobility grades, with 45 having diabetes, 36 with hypertension, and the remaining free of these systemic diseases. The Orange machine learning tool was employed to analyze these data. The free and open-source data visualization and machine learning platform offers user-friendly visual programming for predictive modeling and data analysis. Results: This study showed that machine learning models produced highly accurate predictions, with an area under the curve of 1.000 for several algorithms, such as Naive Bayes, AdaBoost, Random Forest, and Neural Network. Accuracy, precision, recall, and specificity values consistently exceeded 95%, demonstrating the potential of machine learning in predicting tooth loss. Conclusion: By analyzing comprehensive datasets, machine learning models can enhance the accuracy and objectivity of tooth loss prediction. While challenges remain, such as data quality and privacy concerns, integrating machine learning algorithms in dentistry can revolutionize dental healthcare, improve patient outcomes, and reshape the future of periodontics.",
@@ -11030,7 +11077,7 @@
    "open_access": true,
    "license": "CC BY-NC",
    "cited_by": {
-    "openalex": 4,
+    "openalex": 5,
     "europe_pmc": 0
    },
    "abstract": "Meta-learning of dental X-rays is a machine learning technique that can be used to train models to perform new tasks quickly and with minimal input. Instead of just memorizing a task, this is accomplished through teaching a model how to learn. Algorithms for meta-learning are typically trained on a collection of training problems, each of which has a limited number of labelled instances. Multiple X-ray classification tasks, including the detection of pneumonia, coronavirus disease 2019, and other disorders, have demonstrated the effectiveness of meta-learning. Meta-learning has the benefit of allowing models to be trained on dental X-ray datasets that are too few for more conventional machine learning methods. Due to the high cost and lengthy collection process associated with dental imaging datasets, this is significant for dental X-ray classification jobs. The ability to train models that are more resistant to fresh input is another benefit of meta-learning.",
