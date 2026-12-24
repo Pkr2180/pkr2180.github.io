@@ -29,6 +29,52 @@ OUT = ROOT / "site"
 SELF = re.compile(r"\bP(radeep)?\b.*\bYadalam\b|\bYadalam,?\s+(Pradeep|P\.?\s?K?)\b", re.I)
 
 
+# terms too general to help anyone find a paper
+GENERIC = set("""humans|female|male|adult|aged|middle aged|young adult|animals|genes|algorithms|computational biology|
+drugs|dental|pain|regeneration|oncology|clinical data|inflammation|gene expression|biomarkers|therapeutic target|
+early diagnosis|prognostic factors|mouth diseases|neural network prediction|machine learning prediction|
+ethical considerations|adolescent|child|mice|rats|
+chronic inflammation|automated diagnosis|cytokines|gingiva|protein sequences|periodontal infection""".replace("\n", "").split("|"))
+SAME = {"micrornas": "microrna", "autoencoder": "autoencoders", "hub gene": "hub genes",
+        "periodontal diseases": "periodontal disease", "dental radiography": "dental radiographs",
+        "neural networks, computer": "artificial neural networks", "drug resistance, bacterial": "antibiotic resistance",
+        "molecular docking simulation": "molecular docking", "protein-ligand docking": "molecular docking",
+        "clinical attachment loss": "clinical attachment level", "covid-19 pandemic": "covid-19",
+        "transformer": "transformer models", "transformers": "transformer models", "mouth neoplasms": "oral cancer",
+        "dental scaling": "scaling and root planing", "protein interaction maps": "protein-protein interaction network",
+        "graph neural network": "graph neural networks", "large language model": "large language models",
+        "wnt/\u03b2-catenin signaling": "wnt signaling", "cone beam computed tomography": "cone-beam computed tomography"}
+UPPER = {"bert": "BERT", "covid-19": "COVID-19", "sars-cov-2": "SARS-CoV-2", "ace2": "ACE2", "protbert": "ProtBERT",
+         "lightgbm": "LightGBM", "adaboost": "AdaBoost", "squeezenet": "SqueezeNet", "microrna": "MicroRNA",
+         "nf-\u03bab signaling": "NF-\u03baB signaling", "tnf-\u03b1": "TNF-\u03b1", "il-1\u03b2": "IL-1\u03b2",
+         "b-cell epitopes": "B-cell epitopes", "t cell epitopes": "T cell epitopes"}
+
+
+def label(t):
+    return UPPER.get(t) or t[:1].upper() + t[1:]
+
+
+def topics_of(works):
+    """Topic -> papers, for specific topics shared by three or more papers."""
+    idx = {}
+    for i, r in enumerate(works):
+        r["terms"] = {SAME.get(k, k) for k in (x.strip().lower() for x in r["keywords"] + r["mesh"] + r["topics"])}
+        for t in r["terms"] - GENERIC:
+            idx.setdefault(t, set()).add(i)
+    for t in [t for t in idx if t + "s" in idx]:             # singular and plural are one topic
+        idx[t + "s"] |= idx.pop(t)
+    idx = {t: s for t, s in idx.items() if len(s) >= 3}
+    for t, s in idx.items():                 # a paper naming the topic in its title belongs too
+        if len(t) > 4:
+            rx = re.compile(r"\b" + re.escape(t.rstrip("s")) + r"s?\b", re.I)
+            s |= {i for i, r in enumerate(works) if rx.search(r["title"])}
+    out = {}
+    for t, s in sorted(idx.items(), key=lambda x: (-len(x[1]), x[0])):
+        if len(s) >= 3 and not any(len(s & o) / len(s | o) >= 0.8 for o in out.values()):
+            out[t] = s
+    return out
+
+
 def load():
     d = json.loads(WORKS.read_text(encoding="utf-8"))
     for r in d["works"]:
@@ -80,13 +126,20 @@ def build(cfg):
         r["themes"] = [t["slug"] for t in cfg["themes"] if re.search(
             r"\b(" + "|".join(map(re.escape, t["match"])) + r")(s|es)?\b", hay)]
     theme = {t["slug"]: t for t in cfg["themes"]}
+    topics = topics_of(good)
+    for i, r in enumerate(good):
+        r["topic_pages"] = [t for t, s in topics.items() if i in s]
+    for r in good:
+        sc = [(sum(1 / len(topics[t]) for t in set(r["topic_pages"]) & set(o["topic_pages"])), o)
+              for o in good if o is not r]
+        r["related"] = [o for v, o in sorted(sc, key=lambda x: -x[0])[:5] if v > 0]
     pages = []
 
     person = {
         "@context": "https://schema.org", "@type": "Person", "@id": base + "/#person",
         "name": cfg["name"], "alternateName": cfg["name_variants"],
         "honorificPrefix": "Dr.", "identifier": f"https://orcid.org/{cfg['orcid']}",
-        "url": base + "/", "description": cfg["bio_canonical"], "jobTitle": cfg["role_public"],
+        "email": cfg["contact_email"], "url": base + "/", "description": cfg["bio_canonical"], "jobTitle": cfg["role_public"],
         "knowsAbout": [t["title"] for t in cfg["themes"]],
         "affiliation": {"@type": "Organization", "name": cfg["affiliation"],
                         "sameAs": cfg["affiliation_ror"]},
@@ -149,6 +202,9 @@ def build(cfg):
             b.append(f'<p class="meta">MeSH terms: {e(", ".join(r["mesh"]))}</p>')
         if r["topics"]:
             b.append(f'<p class="meta">Topics (OpenAlex): {e(", ".join(r["topics"]))}</p>')
+        if r.get("topic_pages"):
+            b.append("<h2>Topics</h2><p>" + " ".join(
+                f'<a class="tag" href="/topics/{slugify(t)}/">{e(label(t))}</a>' for t in r["topic_pages"]) + "</p>")
         if r["themes"]:
             b.append("<h2>Research themes</h2><p>" + " ".join(
                 f'<a class="tag" href="/research/{s}/">{e(theme[s]["title"])}</a>' for s in r["themes"]) + "</p>")
@@ -158,6 +214,9 @@ def build(cfg):
             b.append("<h2>Full text</h2><ul>" + "".join(links) + "</ul>")
         b += ["<h2>Cite this work</h2>", f"<p>{e(citation_text(r))}</p>", f"<pre>{e(bibtex(r))}</pre>",
               f'<p><a href="{path}citation.bib">BibTeX</a> &middot; <a href="{path}citation.ris">RIS</a></p>']
+
+        if r.get("related"):
+            b += ["<h2>Related publications</h2>", '<ul class="plain">', *(item(x, True) for x in r["related"]), "</ul>"]
 
         ld = {k: v for k, v in {
             "@context": "https://schema.org",
@@ -189,14 +248,14 @@ def build(cfg):
     b = ["<h1>Publications</h1>",
          f'<p class="lede">{len(works)} publications, newest first. {n_oa} are open access.</p>',
          "<p>" + " ".join(f'<a class="tag" href="#y{y}">{y}</a>' for y in years) + "</p>",
-         '<p><a href="/keywords/">Browse by keyword</a> &middot; <a href="/research/">Browse by theme</a> &middot; '
+         '<p><a href="/topics/">Browse by topic</a> &middot; <a href="/keywords/">Browse by keyword</a> &middot; <a href="/research/">Browse by theme</a> &middot; '
          '<a href="/resources/">Download the full list</a></p>']
     for y in years:
         L = [r for r in works if r["year"] == y]
         b += [f'<h2 id="y{y}">{y} <span class="meta">({len(L)})</span></h2>', '<ul class="plain">',
               *map(item, L), "</ul>"]
     out("/publications/", f"Publications | {cfg['name']}", b,
-        f"All {len(works)} publications by {cfg['name']}, with DOIs, keywords and open-access links.",
+        f"{len(works)} publications by {cfg['name']}, with DOIs, keywords and open-access links.",
         {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Publications",
          "url": base + "/publications/", "about": {"@id": base + "/#person"},
          "mainEntity": {"@type": "ItemList", "numberOfItems": len(works), "itemListElement": [
@@ -214,6 +273,27 @@ def build(cfg):
             f'<li><a href="/publications/{e(r["slug"])}/">{e(r["title"])}</a> ({r["year"]})</li>'
             for r in kw[k]) + "</ul>")
     out("/keywords/", f"Keywords | {cfg['name']}", b, f"Keyword index to the publications of {cfg['name']}.")
+
+    # ------------------------------------------------------------------ topics
+    for t, s in topics.items():
+        L = sorted((good[i] for i in s), key=lambda r: (r["year"], r["pub_date"]), reverse=True)
+        near = sorted((o for o in topics if o != t and topics[o] & s), key=lambda o: -len(topics[o] & s))[:8]
+        path = f"/topics/{slugify(t)}/"
+        out(path, f"{label(t)}: publications by {cfg['name']}",
+            [f"<h1>{e(label(t))}</h1>", f'<p class="lede">{len(L)} publications by Dr. {e(cfg["name"])} on this topic.</p>',
+             '<ul class="plain">', *(item(r, True) for r in L), "</ul>", "<h2>Related topics</h2><p>" + " ".join(
+                 f'<a class="tag" href="/topics/{slugify(o)}/">{e(label(o))}</a>' for o in near) + "</p>"],
+            f"{len(L)} publications by {cfg['name']} on {label(t)}, including: " + "; ".join(r["title"] for r in L[:3]),
+            {"@context": "https://schema.org", "@type": "CollectionPage", "name": label(t), "url": base + path,
+             "about": label(t), "author": {"@id": base + "/#person"}, "hasPart": [
+                 {"@type": "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/",
+                  **({"sameAs": f"https://doi.org/{r['doi']}"} if r["doi"] else {})} for r in L]},
+            lastmod=max(r["updated"] for r in L))
+    out("/topics/", f"Topics | {cfg['name']}", ["<h1>Topics</h1>",
+        f'<p class="lede">{len(topics)} topics covered by three or more publications.</p>', "<p>" + " ".join(
+            f'<a class="tag" href="/topics/{slugify(t)}/">{e(label(t))} ({len(topics[t])})</a>'
+            for t in sorted(topics)) + "</p>", '<p><a href="/keywords/">Full author keyword index</a></p>'],
+        "Topics: " + ", ".join(label(t) for t in list(topics)[:25]) + ".")
 
     # ------------------------------------------------------------------ themes
     b = ["<h1>Research themes</h1>", '<ul class="plain">']
@@ -319,8 +399,9 @@ def build(cfg):
             L.append(f"DOI: https://doi.org/{r['doi']}")
         if r["pmid"]:
             L.append(f"PubMed: {r['pmid']}")
-        if r["keywords"] or r["topics"]:
-            L.append("Keywords: " + ", ".join(r["keywords"] or r["topics"]))
+        kws = list(dict.fromkeys(r["keywords"] + r["topics"] + r["mesh"]))
+        if kws:
+            L.append("Keywords: " + ", ".join(kws))
         if r["abstract"]:
             L.append("Abstract: " + r["abstract"])
         return "\n".join(L + [f"Page: {base}/publications/{r['slug']}/"])
@@ -331,7 +412,7 @@ def build(cfg):
             "url": f"{base}/publications/{r['slug']}/", "citation": citation_text(r)}},
         ensure_ascii=False) for r in works) + "\n")
     head = [f"# {cfg['name']}", "", f"> {cfg['bio_canonical']}", "",
-            f"ORCID: https://orcid.org/{cfg['orcid']}", f"Affiliation: {cfg['affiliation']}",
+            f"ORCID: https://orcid.org/{cfg['orcid']}", f"Email: {cfg['contact_email']}", f"Affiliation: {cfg['affiliation']}",
             f"Publications: {len(works)} (updated {asof})", ""]
     write(OUT / "llms-full.txt", "\n".join(head) + "\n" + "\n\n---\n\n".join(map(passage, works)) + "\n")
     line = lambda r: f"- [{r['title']}]({base}/publications/{r['slug']}/): {r['journal']} {r['year']}"
@@ -342,7 +423,8 @@ def build(cfg):
         f"- [Publications page]({base}/publications/)", f"- [Keyword index]({base}/keywords/)", "",
         "## Latest publications", "", *map(line, recent[:20]), "", "## Most cited", "", *map(line, top), "",
         "## Research themes", "", *(f"- [{t['title']}]({base}/research/{t['slug']}/): {t['question']}"
-                                    for t in cfg["themes"]), ""]))
+                                    for t in cfg["themes"]), "", "## Topics", "",
+        *(f"- [{label(t)}]({base}/topics/{slugify(t)}/): {len(s)} publications" for t, s in topics.items()), ""]))
 
     bots = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "Claude-SearchBot", "Claude-User", "ClaudeBot",
             "PerplexityBot", "Perplexity-User", "Googlebot", "Google-Extended", "bingbot", "Applebot",
@@ -392,6 +474,9 @@ def check(cfg, works, pages) -> int:
     chk(all("citation_title" in t and 'rel="canonical"' in t for t in pub.values()), "citation tags on every paper")
     chk(all("retracted by the publisher" in pub[r["slug"]] for r in works if r["retracted"]),
         f"retracted papers clearly labelled ({sum(r['retracted'] for r in works)})")
+    chk(not any(x in blob.lower() for x in cfg["exclude_dois"]), "excluded papers appear nowhere")
+    t = [p for p, _ in pages]
+    chk(len(set(t)) == len(t), "no two pages share an address")
     chk(all(any(SELF.search(a) for a in r["authors"]) for r in works if r["authors"]), "author is on every paper")
     chk(len({r["slug"] for r in works}) == len(works), "addresses are unique")
     d = [r["doi"] for r in works if r["doi"]]

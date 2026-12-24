@@ -3,8 +3,9 @@
 > Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.
 
 ORCID: https://orcid.org/0000-0002-6653-4123
+Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 248 (updated 2026-12-24)
+Publications: 247 (updated 2026-12-24)
 
 ## Full catalogue
 
@@ -57,3 +58,138 @@ Publications: 248 (updated 2026-12-24)
 - [Antimicrobial resistance and oral microbiology](https://pkr2180.github.io/research/antimicrobial-resistance/): Can resistance and virulence be predicted from sequence data in oral and critical pathogens?
 - [Molecular docking, simulation and drug targets](https://pkr2180.github.io/research/molecular-modelling/): Which molecules and targets are worth testing for periodontal and oral disease?
 - [Dental biomaterials and implant surfaces](https://pkr2180.github.io/research/biomaterials/): How do surface coatings and nanoparticle-loaded materials behave in dental applications?
+
+## Topics
+
+- [Periodontitis](https://pkr2180.github.io/topics/periodontitis/): 70 publications
+- [Machine learning](https://pkr2180.github.io/topics/machine-learning/): 36 publications
+- [Periodontal disease](https://pkr2180.github.io/topics/periodontal-disease/): 34 publications
+- [Artificial intelligence](https://pkr2180.github.io/topics/artificial-intelligence/): 29 publications
+- [Oral cancers](https://pkr2180.github.io/topics/oral-cancers/): 25 publications
+- [Hub genes](https://pkr2180.github.io/topics/hub-genes/): 23 publications
+- [Molecular docking](https://pkr2180.github.io/topics/molecular-docking/): 20 publications
+- [Neural networks](https://pkr2180.github.io/topics/neural-networks/): 19 publications
+- [Deep learning](https://pkr2180.github.io/topics/deep-learning/): 17 publications
+- [Autoencoders](https://pkr2180.github.io/topics/autoencoders/): 16 publications
+- [Random forest](https://pkr2180.github.io/topics/random-forest/): 15 publications
+- [Artificial neural networks](https://pkr2180.github.io/topics/artificial-neural-networks/): 14 publications
+- [Clinical attachment level](https://pkr2180.github.io/topics/clinical-attachment-level/): 14 publications
+- [Naive bayes](https://pkr2180.github.io/topics/naive-bayes/): 14 publications
+- [Probing depth](https://pkr2180.github.io/topics/probing-depth/): 14 publications
+- [Logistic regression](https://pkr2180.github.io/topics/logistic-regression/): 13 publications
+- [Molecular dynamics simulation](https://pkr2180.github.io/topics/molecular-dynamics-simulation/): 13 publications
+- [Graph attention networks](https://pkr2180.github.io/topics/graph-attention-networks/): 12 publications
+- [Graph neural networks](https://pkr2180.github.io/topics/graph-neural-networks/): 12 publications
+- [Periodontal inflammation](https://pkr2180.github.io/topics/periodontal-inflammation/): 12 publications
+- [Porphyromonas gingivalis](https://pkr2180.github.io/topics/porphyromonas-gingivalis/): 12 publications
+- [Chronic periodontitis](https://pkr2180.github.io/topics/chronic-periodontitis/): 11 publications
+- [Drug repurposing](https://pkr2180.github.io/topics/drug-repurposing/): 11 publications
+- [Drug-gene interactions](https://pkr2180.github.io/topics/drug-gene-interactions/): 11 publications
+- [Oral squamous cell carcinoma](https://pkr2180.github.io/topics/oral-squamous-cell-carcinoma/): 11 publications
+- [Periodontal regeneration](https://pkr2180.github.io/topics/periodontal-regeneration/): 11 publications
+- [Bone formation](https://pkr2180.github.io/topics/bone-formation/): 10 publications
+- [Differential gene expression](https://pkr2180.github.io/topics/differential-gene-expression/): 10 publications
+- [Wnt signaling](https://pkr2180.github.io/topics/wnt-signaling/): 10 publications
+- [Antimicrobial resistance](https://pkr2180.github.io/topics/antimicrobial-resistance/): 9 publications
+- [Gradient boosting](https://pkr2180.github.io/topics/gradient-boosting/): 9 publications
+- [Protein-protein interaction network](https://pkr2180.github.io/topics/protein-protein-interaction-network/): 9 publications
+- [Scaling and root planing](https://pkr2180.github.io/topics/scaling-and-root-planing/): 9 publications
+- [Transcriptomics](https://pkr2180.github.io/topics/transcriptomics/): 9 publications
+- [Antibiotic resistance](https://pkr2180.github.io/topics/antibiotic-resistance/): 8 publications
+- [Convolutional neural networks](https://pkr2180.github.io/topics/convolutional-neural-networks/): 8 publications
+- [Dental implants](https://pkr2180.github.io/topics/dental-implants/): 8 publications
+- [Gene co-expression network](https://pkr2180.github.io/topics/gene-co-expression-network/): 8 publications
+- [Gene expression profiling](https://pkr2180.github.io/topics/gene-expression-profiling/): 8 publications
+- [Gene regulatory networks](https://pkr2180.github.io/topics/gene-regulatory-networks/): 8 publications
+- [MicroRNA](https://pkr2180.github.io/topics/microrna/): 8 publications
+- [AdaBoost](https://pkr2180.github.io/topics/adaboost/): 7 publications
+- [Biocompatibility](https://pkr2180.github.io/topics/biocompatibility/): 7 publications
+- [Differentially expressed genes](https://pkr2180.github.io/topics/differentially-expressed-genes/): 7 publications
+- [Graph autoencoder](https://pkr2180.github.io/topics/graph-autoencoder/): 7 publications
+- [Graph convolutional networks](https://pkr2180.github.io/topics/graph-convolutional-networks/): 7 publications
+- [Panoramic radiography](https://pkr2180.github.io/topics/panoramic-radiography/): 7 publications
+- [Dental radiographs](https://pkr2180.github.io/topics/dental-radiographs/): 6 publications
+- [Diagnostic accuracy](https://pkr2180.github.io/topics/diagnostic-accuracy/): 6 publications
+- [Interactome](https://pkr2180.github.io/topics/interactome/): 6 publications
+- [Interleukin-6](https://pkr2180.github.io/topics/interleukin-6/): 6 publications
+- [Phytochemicals](https://pkr2180.github.io/topics/phytochemicals/): 6 publications
+- [Support vector machine](https://pkr2180.github.io/topics/support-vector-machine/): 6 publications
+- [Vaccines](https://pkr2180.github.io/topics/vaccines/): 6 publications
+- [Variational autoencoders](https://pkr2180.github.io/topics/variational-autoencoders/): 6 publications
+- [Anti-bacterial agents](https://pkr2180.github.io/topics/anti-bacterial-agents/): 5 publications
+- [Bleeding on probing](https://pkr2180.github.io/topics/bleeding-on-probing/): 5 publications
+- [Cone-beam computed tomography](https://pkr2180.github.io/topics/cone-beam-computed-tomography/): 5 publications
+- [COVID-19](https://pkr2180.github.io/topics/covid-19/): 5 publications
+- [Dental education](https://pkr2180.github.io/topics/dental-education/): 5 publications
+- [Inflammasomes](https://pkr2180.github.io/topics/inflammasomes/): 5 publications
+- [Large language models](https://pkr2180.github.io/topics/large-language-models/): 5 publications
+- [Nanoparticles](https://pkr2180.github.io/topics/nanoparticles/): 5 publications
+- [Peri-implantitis](https://pkr2180.github.io/topics/peri-implantitis/): 5 publications
+- [Periodontal pathogens](https://pkr2180.github.io/topics/periodontal-pathogens/): 5 publications
+- [Protein sequence prediction](https://pkr2180.github.io/topics/protein-sequence-prediction/): 5 publications
+- [Weighted gene co-expression network analysis](https://pkr2180.github.io/topics/weighted-gene-co-expression-network-analysis/): 5 publications
+- [Ameloblastoma](https://pkr2180.github.io/topics/ameloblastoma/): 4 publications
+- [Antioxidant activity](https://pkr2180.github.io/topics/antioxidant-activity/): 4 publications
+- [Apoptosis](https://pkr2180.github.io/topics/apoptosis/): 4 publications
+- [Class imbalance](https://pkr2180.github.io/topics/class-imbalance/): 4 publications
+- [Computer-aided diagnosis](https://pkr2180.github.io/topics/computer-aided-diagnosis/): 4 publications
+- [Corrosion resistance](https://pkr2180.github.io/topics/corrosion-resistance/): 4 publications
+- [Drug discovery](https://pkr2180.github.io/topics/drug-discovery/): 4 publications
+- [Drug target prediction](https://pkr2180.github.io/topics/drug-target-prediction/): 4 publications
+- [Endodontic treatment](https://pkr2180.github.io/topics/endodontic-treatment/): 4 publications
+- [Epigenetics](https://pkr2180.github.io/topics/epigenetics/): 4 publications
+- [Gene expression regulation](https://pkr2180.github.io/topics/gene-expression-regulation/): 4 publications
+- [Inflammatory cytokines](https://pkr2180.github.io/topics/inflammatory-cytokines/): 4 publications
+- [LightGBM](https://pkr2180.github.io/topics/lightgbm/): 4 publications
+- [NF-κB signaling](https://pkr2180.github.io/topics/nf-b-signaling/): 4 publications
+- [Non-surgical periodontal therapy](https://pkr2180.github.io/topics/non-surgical-periodontal-therapy/): 4 publications
+- [Periodontal ligament](https://pkr2180.github.io/topics/periodontal-ligament/): 4 publications
+- [Plaque index](https://pkr2180.github.io/topics/plaque-index/): 4 publications
+- [Protein sequence classification](https://pkr2180.github.io/topics/protein-sequence-classification/): 4 publications
+- [Protein-ligand binding](https://pkr2180.github.io/topics/protein-ligand-binding/): 4 publications
+- [Quercetin](https://pkr2180.github.io/topics/quercetin/): 4 publications
+- [Saliva](https://pkr2180.github.io/topics/saliva/): 4 publications
+- [T cell epitopes](https://pkr2180.github.io/topics/t-cell-epitopes/): 4 publications
+- [Transcriptome](https://pkr2180.github.io/topics/transcriptome/): 4 publications
+- [Treponema denticola](https://pkr2180.github.io/topics/treponema-denticola/): 4 publications
+- [ACE2](https://pkr2180.github.io/topics/ace2/): 3 publications
+- [Anti-inflammatory activity](https://pkr2180.github.io/topics/anti-inflammatory-activity/): 3 publications
+- [Anti-inflammatory agents](https://pkr2180.github.io/topics/anti-inflammatory-agents/): 3 publications
+- [Antibacterial activity](https://pkr2180.github.io/topics/antibacterial-activity/): 3 publications
+- [B-cell epitopes](https://pkr2180.github.io/topics/b-cell-epitopes/): 3 publications
+- [BERT](https://pkr2180.github.io/topics/bert/): 3 publications
+- [Bone loss](https://pkr2180.github.io/topics/bone-loss/): 3 publications
+- [Clinical decision support](https://pkr2180.github.io/topics/clinical-decision-support/): 3 publications
+- [Coronary artery disease](https://pkr2180.github.io/topics/coronary-artery-disease/): 3 publications
+- [Cytotoxicity](https://pkr2180.github.io/topics/cytotoxicity/): 3 publications
+- [Decision tree](https://pkr2180.github.io/topics/decision-tree/): 3 publications
+- [Dental image classification](https://pkr2180.github.io/topics/dental-image-classification/): 3 publications
+- [Digital dentistry](https://pkr2180.github.io/topics/digital-dentistry/): 3 publications
+- [Fusobacterium nucleatum](https://pkr2180.github.io/topics/fusobacterium-nucleatum/): 3 publications
+- [Head and neck squamous cell carcinoma](https://pkr2180.github.io/topics/head-and-neck-squamous-cell-carcinoma/): 3 publications
+- [Histopathology](https://pkr2180.github.io/topics/histopathology/): 3 publications
+- [Host modulation](https://pkr2180.github.io/topics/host-modulation/): 3 publications
+- [Host-pathogen interaction](https://pkr2180.github.io/topics/host-pathogen-interaction/): 3 publications
+- [IL-1β](https://pkr2180.github.io/topics/il-1/): 3 publications
+- [Lichen planus](https://pkr2180.github.io/topics/lichen-planus/): 3 publications
+- [Link prediction](https://pkr2180.github.io/topics/link-prediction/): 3 publications
+- [Local drug delivery](https://pkr2180.github.io/topics/local-drug-delivery/): 3 publications
+- [Low-level laser therapy](https://pkr2180.github.io/topics/low-level-laser-therapy/): 3 publications
+- [Odontogenic tumors](https://pkr2180.github.io/topics/odontogenic-tumors/): 3 publications
+- [Oral cancer pain](https://pkr2180.github.io/topics/oral-cancer-pain/): 3 publications
+- [Oral microbiota](https://pkr2180.github.io/topics/oral-microbiota/): 3 publications
+- [Oral potentially malignant disorders](https://pkr2180.github.io/topics/oral-potentially-malignant-disorders/): 3 publications
+- [Osseointegration](https://pkr2180.github.io/topics/osseointegration/): 3 publications
+- [Osteogenic differentiation](https://pkr2180.github.io/topics/osteogenic-differentiation/): 3 publications
+- [Oxidative stress](https://pkr2180.github.io/topics/oxidative-stress/): 3 publications
+- [Periodontal bone loss](https://pkr2180.github.io/topics/periodontal-bone-loss/): 3 publications
+- [Periodontal ligament stem cells](https://pkr2180.github.io/topics/periodontal-ligament-stem-cells/): 3 publications
+- [Precision oncology](https://pkr2180.github.io/topics/precision-oncology/): 3 publications
+- [ProtBERT](https://pkr2180.github.io/topics/protbert/): 3 publications
+- [Renin-angiotensin system](https://pkr2180.github.io/topics/renin-angiotensin-system/): 3 publications
+- [Rheumatoid arthritis](https://pkr2180.github.io/topics/rheumatoid-arthritis/): 3 publications
+- [Sclerostin](https://pkr2180.github.io/topics/sclerostin/): 3 publications
+- [Smoking](https://pkr2180.github.io/topics/smoking/): 3 publications
+- [SqueezeNet](https://pkr2180.github.io/topics/squeezenet/): 3 publications
+- [Tooth loss](https://pkr2180.github.io/topics/tooth-loss/): 3 publications
+- [Transformer models](https://pkr2180.github.io/topics/transformer-models/): 3 publications

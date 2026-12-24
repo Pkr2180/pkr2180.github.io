@@ -13,7 +13,7 @@
   "PubMed",
   "Web of Science (export)"
  ],
- "count": 248,
+ "count": 247,
  "publications": [
   {
    "title": "Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis",
@@ -14084,83 +14084,6 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/potential-inhibition-of-cxcl12-sdf-1-by-small-molecule-hesperetin-in-management/",
-   "updated": "2026-12-24"
-  },
-  {
-   "title": "Therapeutic evaluation of titanium dioxide nanoparticles based herbal dental varnish derived from rosemary and ginger extracts:A comprehensive investigation into anti-inflammatory and antioxidant properties",
-   "authors": [
-    "Bipin Maheshwaran",
-    "Jerry Joe Chokkatt",
-    "Amrutha Shenoy",
-    "Dhanraj Ganapathy",
-    "Pradeep Kumar Yadalam",
-    "Maria Maddalena Marrapodi",
-    "Marco Cicciù",
-    "Giuseppe Minervini"
-   ],
-   "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
-   "year": "2024",
-   "publication_date": "2024-01-01",
-   "type": "Journal article",
-   "retracted": true,
-   "publisher_notices": [
-    {
-     "type": "retraction",
-     "doi": "10.1177/09287329251390260",
-     "date": "2025-11-11"
-    }
-   ],
-   "doi": "10.3233/thc-231994",
-   "doi_url": "https://doi.org/10.3233/thc-231994",
-   "pmid": "38393867",
-   "pmcid": null,
-   "volume": "32",
-   "issue": "4",
-   "pages": "2783-2792",
-   "keywords": [
-    "Antioxidant",
-    "Nanoparticles",
-    "Titanium dioxide",
-    "Preventive Dentistry",
-    "Green Synthesis"
-   ],
-   "mesh_terms": [
-    "Animals",
-    "Humans",
-    "Rosmarinus",
-    "Titanium",
-    "Anti-Inflammatory Agents",
-    "Plant Extracts",
-    "Antioxidants",
-    "Nanoparticles",
-    "Metal Nanoparticles",
-    "Zingiber officinale"
-   ],
-   "openalex_topics": [],
-   "open_access": false,
-   "license": null,
-   "cited_by": {
-    "openalex": null,
-    "europe_pmc": 3
-   },
-   "abstract": null,
-   "full_text_urls": [
-    {
-     "url": "https://doi.org/10.3233/THC-231994",
-     "style": "doi",
-     "availability": "Subscription required",
-     "site": "DOI"
-    }
-   ],
-   "themes": [
-    "biomaterials"
-   ],
-   "indexed_in": [
-    "Crossref",
-    "Europe PMC",
-    "ORCID"
-   ],
-   "page_url": "https://pkr2180.github.io/publications/therapeutic-evaluation-of-titanium-dioxide-nanoparticles-based-herbal-dental/",
    "updated": "2026-12-24"
   },
   {

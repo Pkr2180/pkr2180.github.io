@@ -21,7 +21,7 @@
    "kind": "Journal article",
    "retracted": false,
    "notices": [],
-   "abstract_raw": "<jats:p>Introduction: Periodontitis progressively destroys toothsupporting tissues through spatially heterogeneous immunestromal interactions. Whether healing results in regeneration or fibrotic scarring remains unpredictable because bulk analyses obscure the microenvironmental complexity underlying these outcomes.\n\nAim: To characterise spatial immune-stromal microenvironments in periodontitis and identify molecular determinants of regenerative versus fibrotic healing using spatial transcriptomics and causal AI in a single-sample, proof-of-concept exploratory study.\n\nMaterials and Methods: A retrospective secondary computational analysis of publicly available spatial transcriptomic data was conducted from 1st to 30th June 2026 at Saveetha Dental College and Hospitals, Chennai, Tamil Nadu, India. The analysed 10× Visium data from periodontitis-affected human oral mucosa ((National Center for Biotechnology Information (NCBI) Gene Expression Omnibus (GEO) accession GSE206621, sample B2) were analysed. K-means clustering (k=4) identified four immune-stromal microenvironments, termed “spatial niches.” Pathway scores across six programs, Ligand–Receptor (L-R) analysis of 14 signalling pairs and spatial autocorrelation (Moran’s I) defined zone-specific biology. Random Forest (RF) and Neural-Network (NN) classifiers assessed niche separability. Directed Acyclic Graphs (DAGs) and Structural Causal Models (SCMs) distinguished regenerative from fibrotic healing.\n\nResults: Four niches were identified: quiescent epithelial-rich, destructive immune-fibroblast, transitional/remodelling, and moderate-activity zones. The destructive zone showed the greatest inflammation, immune infiltration, Extracellular matrix (ECM) remodelling, fibroblast activation, and L-R signalling, indicating a strongly pro-inflammatory, fibrotic environment. The transitional zone showed substantial stromal remodelling but less inflammatory signalling, suggesting a potential regenerative state. Machine-learning analysis showed insample niche separability. Causal modelling implicated proinflammatory immune-stromal signalling and fibroblast activation as key determinants of fibrotic healing, whereas Transforming Growth Factor Beta-1 (TGFB1)-TGFBR-axis modulation at the transitional boundary was associated with regenerative outcomes.\n\nConclusion: In the present single-sample, proof-of-concept analysis, periodontitis lesions contained spatially organised niches with distinct immune-stromal programs. Causal Artificial Intelligence (AI) identified actionable signalling nodes distinguishing regenerative from fibrotic fates, providing a hypothesis-generating framework for spatially targeted periodontal therapies requiring validation in multi-sample studies.</jats:p>",
+   "abstract_raw": "Introduction: Periodontitis progressively destroys toothsupporting tissues through spatially heterogeneous immunestromal interactions. Whether healing results in regeneration or fibrotic scarring remains unpredictable because bulk analyses obscure the microenvironmental complexity underlying these outcomes. Aim: To characterise spatial immune-stromal microenvironments in periodontitis and identify molecular determinants of regenerative versus fibrotic healing using spatial transcriptomics and causal AI in a single-sample, proof-of-concept exploratory study. Materials and Methods: A retrospective secondary computational analysis of publicly available spatial transcriptomic data was conducted from 1st to 30th June 2026 at Saveetha Dental College and Hospitals, Chennai, Tamil Nadu, India. The analysed 10× Visium data from periodontitis-affected human oral mucosa ((National Center for Biotechnology Information (NCBI) Gene Expression Omnibus (GEO) accession GSE206621, sample B2) were analysed. K-means clustering (k=4) identified four immune-stromal microenvironments, termed “spatial niches.” Pathway scores across six programs, Ligand–Receptor (L-R) analysis of 14 signalling pairs and spatial autocorrelation (Moran’s I) defined zone-specific biology. Random Forest (RF) and Neural-Network (NN) classifiers assessed niche separability. Directed Acyclic Graphs (DAGs) and Structural Causal Models (SCMs) distinguished regenerative from fibrotic healing. Results: Four niches were identified: quiescent epithelial-rich, destructive immune-fibroblast, transitional/remodelling, and moderate-activity zones. The destructive zone showed the greatest inflammation, immune infiltration, Extracellular matrix (ECM) remodelling, fibroblast activation, and L-R signalling, indicating a strongly pro-inflammatory, fibrotic environment. The transitional zone showed substantial stromal remodelling but less inflammatory signalling, suggesting a potential regenerative state. Machine-learning analysis showed insample niche separability. Causal modelling implicated proinflammatory immune-stromal signalling and fibroblast activation as key determinants of fibrotic healing, whereas Transforming Growth Factor Beta-1 (TGFB1)-TGFBR-axis modulation at the transitional boundary was associated with regenerative outcomes. Conclusion: In the present single-sample, proof-of-concept analysis, periodontitis lesions contained spatially organised niches with distinct immune-stromal programs. Causal Artificial Intelligence (AI) identified actionable signalling nodes distinguishing regenerative from fibrotic fates, providing a hypothesis-generating framework for spatially targeted periodontal therapies requiring validation in multi-sample studies.",
    "keywords": [],
    "mesh": [],
    "topics": [
@@ -939,7 +939,7 @@
    "kind": "Journal article",
    "retracted": false,
    "notices": [],
-   "abstract_raw": "<jats:p>Introduction: Periodontitis is a widespread chronic inflammatory disease, and aberrant microRNA (miRNA)- gene regulation is implicated in its pathogenesis. DeepUTR and miRAW are deep learning models used to predict messengerRNA (mRNA) half-life and miRNA–mRNA interactions. While effective, they depend on large feature sets and lack integration of gene, variant, and miRNA relationships. A self-supervised graph embedding approach, Graph Masked Autoencoder (GraphMAE), was developed to analyse 3′ untranslated regions (3′ UTR) variants affecting microRNA binding in a multimodal context.\n\nAim: To construct a graph-based multimodal model integrating genes, miRNAs, and UTR3 variants to predict regulatory disruptions relevant to periodontitis.\n\nMaterials and Methods: This was an in-silico computational modelling study using consisted of publicly available ClinVar 3′ UTR variants linked to inflammatory and periodontitisassociated genes. The dataset contained 533 (169 genes+147 miRNAs+217 variants) variant-gene-miRNA triplets corresponding to 1,599 graph edges. Nodes were annotated with compact features, including genes (chromosomal location and gene length and graph degree), miRNAs (GC content and seed-family flags), and variants (effect and length change). The The GraphMAE encoder consists of a Graph Convolutional Network (GCN) layers followed by Rectified Linear Unit (ReLU) activation functions (GCN→ReLU→GCN→ReLU→Linear on a 22-dimensional input) is trained to reconstruct masked node attributes (mask ratio of 0.3) using an Adam optimiser (learning rate 1×10-3) for 50 epochs. Model performance was evaluated using Area Under Receiver Operating Characteristics (AUROC) Curve, Average Precision (AP), accuracy, reconstruction loss, and link-prediction performance.\n\nResults: GraphMAE achieved an AUROC≈0.718 (AP≈0.68), distinguishing gain vs. loss edges, far above a gene-only baseline (AUROC≈0.608). It also generalises to unseen miRNAgene pairs (AUROC≈0.678). The inferred gene-miRNA network reveals clusters of inflammation and tissue remodelling genes (e.g., IL1B, TP53, FOXP3) under miRNA control. Notably, GraphMAE predicts novel high-confidence interactions (e.g., involving IQSEC2). These results demonstrate that integrating gene, variant, and miRNA features in a graph model uncovers regulatory disruptions in periodontitis.\n\nConclusion: GraphMAE’s compact, interpretable embeddings outperform feature-rich CNN/RNN models, such as DeepUTR and miRAW, and suggest testable new miRNA–gene links in periodontal disease. The framework also provides a foundation for extending non coding variant analysis to larger datasets and additional omics layers, which may further enhance biological interpretation. With refinement and validation, GraphMAE has the potential to support deeper insights into gene regulatory mechanisms underlying periodontal and other chronic inflammatory diseases. These findings highlight the value of graph-based computational models in advancing precision genomics research.</jats:p>",
+   "abstract_raw": "Introduction: Periodontitis is a widespread chronic inflammatory disease, and aberrant microRNA (miRNA)- gene regulation is implicated in its pathogenesis. DeepUTR and miRAW are deep learning models used to predict messengerRNA (mRNA) half-life and miRNA–mRNA interactions. While effective, they depend on large feature sets and lack integration of gene, variant, and miRNA relationships. A self-supervised graph embedding approach, Graph Masked Autoencoder (GraphMAE), was developed to analyse 3′ untranslated regions (3′ UTR) variants affecting microRNA binding in a multimodal context. Aim: To construct a graph-based multimodal model integrating genes, miRNAs, and UTR3 variants to predict regulatory disruptions relevant to periodontitis. Materials and Methods: This was an in-silico computational modelling study using consisted of publicly available ClinVar 3′ UTR variants linked to inflammatory and periodontitisassociated genes. The dataset contained 533 (169 genes+147 miRNAs+217 variants) variant-gene-miRNA triplets corresponding to 1,599 graph edges. Nodes were annotated with compact features, including genes (chromosomal location and gene length and graph degree), miRNAs (GC content and seed-family flags), and variants (effect and length change). The The GraphMAE encoder consists of a Graph Convolutional Network (GCN) layers followed by Rectified Linear Unit (ReLU) activation functions (GCN→ReLU→GCN→ReLU→Linear on a 22-dimensional input) is trained to reconstruct masked node attributes (mask ratio of 0.3) using an Adam optimiser (learning rate 1×10-3) for 50 epochs. Model performance was evaluated using Area Under Receiver Operating Characteristics (AUROC) Curve, Average Precision (AP), accuracy, reconstruction loss, and link-prediction performance. Results: GraphMAE achieved an AUROC≈0.718 (AP≈0.68), distinguishing gain vs. loss edges, far above a gene-only baseline (AUROC≈0.608). It also generalises to unseen miRNAgene pairs (AUROC≈0.678). The inferred gene-miRNA network reveals clusters of inflammation and tissue remodelling genes (e.g., IL1B, TP53, FOXP3) under miRNA control. Notably, GraphMAE predicts novel high-confidence interactions (e.g., involving IQSEC2). These results demonstrate that integrating gene, variant, and miRNA features in a graph model uncovers regulatory disruptions in periodontitis. Conclusion: GraphMAE’s compact, interpretable embeddings outperform feature-rich CNN/RNN models, such as DeepUTR and miRAW, and suggest testable new miRNA–gene links in periodontal disease. The framework also provides a foundation for extending non coding variant analysis to larger datasets and additional omics layers, which may further enhance biological interpretation. With refinement and validation, GraphMAE has the potential to support deeper insights into gene regulatory mechanisms underlying periodontal and other chronic inflammatory diseases. These findings highlight the value of graph-based computational models in advancing precision genomics research.",
    "keywords": [],
    "mesh": [],
    "topics": [
@@ -2480,7 +2480,7 @@
    "kind": "Journal article",
    "retracted": false,
    "notices": [],
-   "abstract_raw": "<jats:p>Introduction: Oral Submucous Fibrosis (OSMF) is a chronic disorder with potential carcinogenesis. A systems biology study identified Periostin as a potential therapeutic target, which could be influenced by gallic acid, a component of triphala, an Ayurvedic herbal formulation. This could help manage OSMF by understanding the molecular interactions between the hub gene and gallic acid.\n\nAim: To identify the hub gene in Epithelial Mesenchymal Transition (EMT) of OSMF and to evaluate its interaction with gallic acid from triphala using molecular docking.\n\nMaterials and Methods: The present experimental study was conducted at Saveetha Dental College and Hospitals Chennai, Tamil Nadu, India, over a period of one month from July to August 2024. The top 200 genes associated with OSMF were analysed using the Pubmed GENEMANIA 3.6.0 platform. The study identified the hub gene and key protein involved in the EMT of OSMF progression. Cytohubba, a plugin within Cytoscape, was used to identify key proteins or nodes within biological networks. The protein preparation wizard of maestro set up the system, and the Optimized Potentials for Liquid Simulations (OPLS) 2005 force field was used to simulate physiological conditions. The simulation was stable when the protein and ligand's Root Mean Square Deviation (RMSD) were compared over time.\n\nResults: The hub gene POSTN (Periostin), central to epithelial mesenchymal transformation in OSMF, was identified via network analysis. A pharmacophore model based on its co-crystallised ligand guided virtual screening of triphala constituents. Gallic acid emerged as a key compound, showing strong binding affinity to Periostin in docking studies. Molecular Dynamics (MD) simulations confirmed the stability of the Gallic acid-Periostin complex over 40 nanoseconds, supporting its potential therapeutic role.\n\nConclusion: These findings highlight the importance of targeting Periostin in OSMF and support the therapeutic potential of gallic acid from triphala. Further research is needed to validate these findings and explore the clinical application of periostintargeting therapies in OSMF management.</jats:p>",
+   "abstract_raw": "Introduction: Oral Submucous Fibrosis (OSMF) is a chronic disorder with potential carcinogenesis. A systems biology study identified Periostin as a potential therapeutic target, which could be influenced by gallic acid, a component of triphala, an Ayurvedic herbal formulation. This could help manage OSMF by understanding the molecular interactions between the hub gene and gallic acid. Aim: To identify the hub gene in Epithelial Mesenchymal Transition (EMT) of OSMF and to evaluate its interaction with gallic acid from triphala using molecular docking. Materials and Methods: The present experimental study was conducted at Saveetha Dental College and Hospitals Chennai, Tamil Nadu, India, over a period of one month from July to August 2024. The top 200 genes associated with OSMF were analysed using the Pubmed GENEMANIA 3.6.0 platform. The study identified the hub gene and key protein involved in the EMT of OSMF progression. Cytohubba, a plugin within Cytoscape, was used to identify key proteins or nodes within biological networks. The protein preparation wizard of maestro set up the system, and the Optimized Potentials for Liquid Simulations (OPLS) 2005 force field was used to simulate physiological conditions. The simulation was stable when the protein and ligand's Root Mean Square Deviation (RMSD) were compared over time. Results: The hub gene POSTN (Periostin), central to epithelial mesenchymal transformation in OSMF, was identified via network analysis. A pharmacophore model based on its co-crystallised ligand guided virtual screening of triphala constituents. Gallic acid emerged as a key compound, showing strong binding affinity to Periostin in docking studies. Molecular Dynamics (MD) simulations confirmed the stability of the Gallic acid-Periostin complex over 40 nanoseconds, supporting its potential therapeutic role. Conclusion: These findings highlight the importance of targeting Periostin in OSMF and support the therapeutic potential of gallic acid from triphala. Further research is needed to validate these findings and explore the clinical application of periostintargeting therapies in OSMF management.",
    "keywords": [],
    "mesh": [],
    "topics": [
@@ -4210,7 +4210,7 @@
    "kind": "Journal article",
    "retracted": false,
    "notices": [],
-   "abstract_raw": "<jats:p>Introduction: Determining genetic predispositions to periodontal diseases and the resulting bone remodeling outcomes requires understanding the regulatory interaction between microRNAs (miRNAs) and single-nucleotide polymorphisms (SNPs). Objective: This study aims to quantitatively evaluate and compare the efficacy of Signed Graph Autoencoders (SGAE) and Graph Isomorphism Autoencoders (GIN-AE) in accurately reconstructing biologically relevant microRNA-single nucleotide polymorphism (miRNA-SNP) interaction networks within the context of periodontal osteogenomics. Methods: Using a carefully selected dataset of miRNA–SNP interactions linked to bone disease from HMDD v4.0, we compared two graph autoencoder models: Graph Isomorphism Autoencoder (GIN-AE) and Signed Graph Autoencoder (SGAE). SGAE used sign-aware representations to encode activating and inhibitory relationships, while GIN-AE used isomorphic feature learning to capture structural motifs. Reconstruction accuracy, latent space separability, and clustering performance were assessed for both models.</jats:p>",
+   "abstract_raw": "Introduction: Determining genetic predispositions to periodontal diseases and the resulting bone remodeling outcomes requires understanding the regulatory interaction between microRNAs (miRNAs) and single-nucleotide polymorphisms (SNPs). Objective: This study aims to quantitatively evaluate and compare the efficacy of Signed Graph Autoencoders (SGAE) and Graph Isomorphism Autoencoders (GIN-AE) in accurately reconstructing biologically relevant microRNA-single nucleotide polymorphism (miRNA-SNP) interaction networks within the context of periodontal osteogenomics. Methods: Using a carefully selected dataset of miRNA–SNP interactions linked to bone disease from HMDD v4.0, we compared two graph autoencoder models: Graph Isomorphism Autoencoder (GIN-AE) and Signed Graph Autoencoder (SGAE). SGAE used sign-aware representations to encode activating and inhibitory relationships, while GIN-AE used isomorphic feature learning to capture structural motifs. Reconstruction accuracy, latent space separability, and clustering performance were assessed for both models.",
    "keywords": [],
    "mesh": [],
    "topics": [
@@ -6090,7 +6090,7 @@
    "kind": "Journal article",
    "retracted": false,
    "notices": [],
-   "abstract_raw": "<jats:p>Resistance to cisplatin (CDDP) in oral cancer presents a significant challenge, driven by mechanisms such as enhanced DNA repair, increased drug efflux, and altered cell cycle regulation. BRCA1 and BRCA2 are tumour suppressor genes. They play a crucial role in DNA repair and cell cycle control, helping to prevent cancer development. Mutations in these genes increase the risk of developing several cancers. These key genes, BRCA1 and BRCA2, are crucial in repairing cisplatin-induced DNA damage. Resistance involves off-target mechanisms like ERBB2, DYRK1B, TMEM205, and RAB8A overexpression.</jats:p>",
+   "abstract_raw": "Resistance to cisplatin (CDDP) in oral cancer presents a significant challenge, driven by mechanisms such as enhanced DNA repair, increased drug efflux, and altered cell cycle regulation. BRCA1 and BRCA2 are tumour suppressor genes. They play a crucial role in DNA repair and cell cycle control, helping to prevent cancer development. Mutations in these genes increase the risk of developing several cancers. These key genes, BRCA1 and BRCA2, are crucial in repairing cisplatin-induced DNA damage. Resistance involves off-target mechanisms like ERBB2, DYRK1B, TMEM205, and RAB8A overexpression.",
    "keywords": [],
    "mesh": [],
    "topics": [
@@ -14136,84 +14136,6 @@
    "updated": "2026-12-24"
   },
   {
-   "doi": "10.3233/thc-231994",
-   "pmid": "38393867",
-   "pmcid": "",
-   "title": "Therapeutic evaluation of titanium dioxide nanoparticles based herbal dental varnish derived from rosemary and ginger extracts:A comprehensive investigation into anti-inflammatory and antioxidant properties",
-   "authors": [
-    "Bipin Maheshwaran",
-    "Jerry Joe Chokkatt",
-    "Amrutha Shenoy",
-    "Dhanraj Ganapathy",
-    "Pradeep Kumar Yadalam",
-    "Maria Maddalena Marrapodi",
-    "Marco Cicciù",
-    "Giuseppe Minervini"
-   ],
-   "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
-   "journal_iso": "Technol Health Care",
-   "issn": "0928-7329",
-   "volume": "32",
-   "issue": "4",
-   "pages": "2783-2792",
-   "year": "2024",
-   "pub_date": "2024-01-01",
-   "kind": "Journal article",
-   "retracted": true,
-   "notices": [
-    {
-     "type": "retraction",
-     "doi": "10.1177/09287329251390260",
-     "date": "2025-11-11"
-    }
-   ],
-   "abstract_raw": "",
-   "keywords": [
-    "Antioxidant",
-    "Nanoparticles",
-    "Titanium dioxide",
-    "Preventive Dentistry",
-    "Green Synthesis"
-   ],
-   "mesh": [
-    "Animals",
-    "Humans",
-    "Rosmarinus",
-    "Titanium",
-    "Anti-Inflammatory Agents",
-    "Plant Extracts",
-    "Antioxidants",
-    "Nanoparticles",
-    "Metal Nanoparticles",
-    "Zingiber officinale"
-   ],
-   "topics": [],
-   "is_open_access": false,
-   "license": "",
-   "abstract_ok": false,
-   "in_pmc": false,
-   "cited_openalex": null,
-   "cited_epmc": 3,
-   "full_text_urls": [
-    {
-     "url": "https://doi.org/10.3233/THC-231994",
-     "style": "doi",
-     "availability": "Subscription required",
-     "site": "DOI"
-    }
-   ],
-   "openalex_id": "",
-   "epmc_source": "MED",
-   "epmc_id": "38393867",
-   "found_in": [
-    "Crossref",
-    "Europe PMC",
-    "ORCID"
-   ],
-   "slug": "therapeutic-evaluation-of-titanium-dioxide-nanoparticles-based-herbal-dental",
-   "updated": "2026-12-24"
-  },
-  {
    "doi": "10.3233/thc-231358",
    "pmid": "39031396",
    "pmcid": "",
@@ -14488,7 +14410,7 @@
    "kind": "Journal article",
    "retracted": false,
    "notices": [],
-   "abstract_raw": "<jats:p>Background and Introduction: Osteocytes, the most numerous bone cells, create sclerostin. The sclerostin protein sequence predictive model helps create novel medications and produce alveolar bone in periodontitis and other oral bone illnesses, including osteoporosis. Neural networks examine protein variants for protein engineering and predict their structure and function impacts. Proteins with improved function and stability have been engineered using LLMs and CNNs. Sequence-based models, especially protein LLMs, predict variation effects, fitness, post-translational modifications, biophysical properties, and protein structure. CNNs trained on structural data also improve enzyme function. It is unknown if these models differ or forecast similarly. This study seeks Pre-trained language models to predict Wnt-Sclerostin Protein sequences in alveolar bone formation. Methods: Using UniProt ID, sclerostin and related proteins (Q9BQB4, Q9BQB4-1, Q9BQB4-2, Q6X4U4, O75197) were identified and quality-checked. Deepbio analyzed FASTA sequences. Deep Bio is a one-stop web service allowing academics to build any biological deep-learning architecture. DeepBIO used deep learning to improve and visualize biological sequencing data. LLM BASED Reformer, AAPNP, TEXTRGNN, VDCNN, and   split sequence-based datasets into test and training. We randomly partitioned each dataset into 1000 training and 200 testing sets to change hyperparameters and measure performance. Results: Reformer, AAPNP, TEXTRGNN, VDCNN, RNN CNN exhibit 93, 64, 51, 91, and 64 percent accuracy. Conclusion: Protein sequence-based massive language models are growing, and R\\&amp;D is solving complicated challenges.</jats:p>",
+   "abstract_raw": "Background and Introduction: Osteocytes, the most numerous bone cells, create sclerostin. The sclerostin protein sequence predictive model helps create novel medications and produce alveolar bone in periodontitis and other oral bone illnesses, including osteoporosis. Neural networks examine protein variants for protein engineering and predict their structure and function impacts. Proteins with improved function and stability have been engineered using LLMs and CNNs. Sequence-based models, especially protein LLMs, predict variation effects, fitness, post-translational modifications, biophysical properties, and protein structure. CNNs trained on structural data also improve enzyme function. It is unknown if these models differ or forecast similarly. This study seeks Pre-trained language models to predict Wnt-Sclerostin Protein sequences in alveolar bone formation. Methods: Using UniProt ID, sclerostin and related proteins (Q9BQB4, Q9BQB4-1, Q9BQB4-2, Q6X4U4, O75197) were identified and quality-checked. Deepbio analyzed FASTA sequences. Deep Bio is a one-stop web service allowing academics to build any biological deep-learning architecture. DeepBIO used deep learning to improve and visualize biological sequencing data. LLM BASED Reformer, AAPNP, TEXTRGNN, VDCNN, and split sequence-based datasets into test and training. We randomly partitioned each dataset into 1000 training and 200 testing sets to change hyperparameters and measure performance. Results: Reformer, AAPNP, TEXTRGNN, VDCNN, RNN CNN exhibit 93, 64, 51, 91, and 64 percent accuracy. Conclusion: Protein sequence-based massive language models are growing, and R\\&D is solving complicated challenges.",
    "keywords": [],
    "mesh": [],
    "topics": [
@@ -14550,7 +14472,7 @@
    "kind": "Journal article",
    "retracted": false,
    "notices": [],
-   "abstract_raw": "<jats:p>Tridax procumbens is a well-known medicinal herb that has traditionally been used to treat wounds and bronchial catarrh. In the current work, target proteins (EGF, PDGF, TGF, VEGF) implicated in wound healing were analyzed using in silico computational analysis of chosen active phytoconstituents of Tridax procumbens. Studies have shown that these targets are essential in wound healing and injury repair. This study aims to see if Caffeic acid, Epicatechin, Kaempferol, and Tannic acid can bind to and enhance the activity of specific proteins. The current research relies heavily on a computer-based molecular docking tool that simulates the in vivo situation and uses a unique algorithm to evaluate a ligand molecule's binding affinity and pose to a receptor. According to the findings, tannic acid had a great affinity with all of the target proteins studied in this investigation. Thus, this chemical should be investigated further as a potential therapeutic candidate.</jats:p>",
+   "abstract_raw": "Tridax procumbens is a well-known medicinal herb that has traditionally been used to treat wounds and bronchial catarrh. In the current work, target proteins (EGF, PDGF, TGF, VEGF) implicated in wound healing were analyzed using in silico computational analysis of chosen active phytoconstituents of Tridax procumbens. Studies have shown that these targets are essential in wound healing and injury repair. This study aims to see if Caffeic acid, Epicatechin, Kaempferol, and Tannic acid can bind to and enhance the activity of specific proteins. The current research relies heavily on a computer-based molecular docking tool that simulates the in vivo situation and uses a unique algorithm to evaluate a ligand molecule's binding affinity and pose to a receptor. According to the findings, tannic acid had a great affinity with all of the target proteins studied in this investigation. Thus, this chemical should be investigated further as a potential therapeutic candidate.",
    "keywords": [],
    "mesh": [],
    "topics": [

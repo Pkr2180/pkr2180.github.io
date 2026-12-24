@@ -143,7 +143,7 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 """
 
 NAV = [("/", "Home"), ("/publications/", "Publications"), ("/research/", "Research"),
-       ("/keywords/", "Keywords"), ("/about/", "About"), ("/contact/", "Contact")]
+       ("/topics/", "Topics"), ("/about/", "About"), ("/contact/", "Contact")]
 
 
 def page(cfg, *, path, title, body, description="", head_extra="", jsonld=None,

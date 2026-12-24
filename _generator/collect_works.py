@@ -178,7 +178,8 @@ def load_source(name, fn):
     f = CACHE / f"{name}.json"
     old = json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
     try:
-        new = fn()
+        skip = json.loads((ROOT / "config/profile.json").read_text(encoding="utf-8")).get("exclude_dois", [])
+        new = [r for r in fn() if nd(r.get("doi") or r.get("DOI")) not in skip]
         if old and len(new) < 0.9 * len(old):
             raise RuntimeError(f"returned {len(new)} records, previously {len(old)}")
         f.write_text(json.dumps([shareable(r) for r in new], ensure_ascii=False, sort_keys=True),
@@ -378,6 +379,8 @@ def merge(orcid, crossref, epmc, openalex, extra, prev):
             r["abstract_raw"] = ""
         elif not r["abstract_raw"]:
             r["abstract_raw"] = kept.get(r["doi"] or tkey(r["title"]), {}).get("abstract_raw", "")
+    skip = json.loads((ROOT / "config/profile.json").read_text(encoding="utf-8")).get("exclude_dois", [])
+    works = [r for r in works if r["doi"] not in skip]
     works.sort(key=lambda r: (r["year"], r["pub_date"], r["title"]), reverse=True)
     used = set(slugs.values())
     for r in works:                                   # published addresses never change
