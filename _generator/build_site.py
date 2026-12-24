@@ -77,6 +77,8 @@ def topics_of(works):
 
 def load():
     d = json.loads(WORKS.read_text(encoding="utf-8"))
+    skip = json.loads(CONFIG.read_text(encoding="utf-8")).get("exclude_dois", [])
+    d["works"] = [r for r in d["works"] if r["doi"] not in skip]
     for r in d["works"]:
         r["abstract_blocks"] = abstract_blocks(r["abstract_raw"]) if r["abstract_ok"] else []
         r["abstract"] = abstract_text(r["abstract_blocks"])

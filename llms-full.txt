@@ -5,7 +5,7 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 247 (updated 2026-12-24)
+Publications: 248 (updated 2026-12-24)
 
 Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis
 Authors: Supraja Govindarajan, Pradeep Kumar Yadalam
@@ -36,6 +36,15 @@ PubMed: 43196015
 Keywords: Uncertainty Quantification, Periapical Radiography, Multi-task Learning, Deep Learning, Radiographic Bone Loss
 Abstract: Background: Radiographic bone loss (RBL) ≥33% denotes severely affected roots, but RBL assessment is generally performed visually in routine dental practice. The full 2017 World Workshop classification involves staging by RBL percentage, plus attachment loss, edentulism, and complexity measures; however, the dataset radiographs were annotated exclusively for RBL, necessitating a severity assessment instead of periodontitis stage evaluation. Materials and methods: PerioFM-Calib utilizes a three-headed model with an EfficientNet-B0 backbone, five-point landmark annotation, and alveolar bone segmentation to predict continuous RBL regression from intraoral periapical radiographs using a curriculum learning schedule of three phases. The framework included an anatomically consistent graph-attention component scheduled for the final training phase; however, the checkpoint selected for test evaluation preceded graph activation. DenPAR is partitioned into train/test/validation splits by image ID (700/150/150); the image represents the unit of analysis. The checkpoint selected for test evaluation was epoch 60 of the 75-epoch run, immediately before graph activation at epoch 61. Results: For severe RBL prediction, sensitivity was 96.0% (72/75; 95% CI 88.9-98.6), while specificity was 5.3% (4/75; 95% CI 2.1-12.9). Positive predictive value was 50.3%, while negative predictive value was 57.1%; balanced accuracy was 50.7%, while AUROC was 0.680. Accuracy for predicting severity level was 50.7%; macro-F1 score was 0.254, and quadratically weighted Kappa was 0.009. Mean absolute error (MAE) was 11.10%, root-mean-square error (RMSE) was 14.75%, and the Pearson correlation coefficient was 0.496. The estimated range of RBL was only 32.3-37.9%, despite the true range extending from 9.8 to 107.0%. Bland-Altman bias was -0.62%, reflecting cancellation of positive bias in the mild and moderate categories and negative bias in the severe category; the 95% limits of agreement ranged from -29.6% to +28.4%. There was only a weak, non-significant association between prediction error and Monte Carlo Dropout variation (Pearson r=0.075, p=0.36). Conclusions: With likelihood ratio positive (LR+) equal to 1.01, a positive result slightly increases posttest odds above the base rate of 20%; consequently, in practice, 757 false positives would be expected for every 1000 screening radiographs. This work represents an initial feasibility study, rather than a deployment-ready algorithm, due to limited training set size, lack of external validation, absence of ablation studies, selection of a test checkpoint preceding graph activation, compression of the prediction distribution, and poorly informative uncertainty estimates.
 Page: https://pkr2180.github.io/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/
+
+---
+
+Endpoint definition, not holdout design, shapes the cross-study transfer of drug-response model rankings: a multi-cohort meta-evaluation of rank agreement and selection regret
+Authors: Pradeep Kumar Yadalam
+Published: Zenodo (CERN European Organization for Nuclear Research) 2026 (Software)
+DOI: https://doi.org/10.5281/zenodo.24099873
+Keywords: endpoint definition, model ranking, drug repurposing
+Page: https://pkr2180.github.io/publications/endpoint-definition-not-holdout-design-shapes-the-cross-study-transfer-of-drug/
 
 ---
 
