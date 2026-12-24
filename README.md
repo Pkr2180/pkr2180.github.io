@@ -1,6 +1,6 @@
 # Pradeep Kumar Yadalam: publications
 
-Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.
+Pradeep Kumar Yadalam is a periodontist and artificial intelligence researcher in the Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India. His research applies machine learning, deep learning, graph neural networks and bioinformatics to periodontitis, peri-implantitis, oral cancer and antimicrobial resistance.
 
 **Website: <https://pkr2180.github.io>**
 

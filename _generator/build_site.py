@@ -141,7 +141,7 @@ def build(cfg):
         "@context": "https://schema.org", "@type": "Person", "@id": base + "/#person",
         "name": cfg["name"], "alternateName": cfg["name_variants"],
         "honorificPrefix": "Dr.", "identifier": f"https://orcid.org/{cfg['orcid']}",
-        "email": cfg["contact_email"], "url": base + "/", "description": cfg["bio_canonical"], "jobTitle": cfg["role_public"],
+        "email": cfg["contact_email"], "url": base + "/", "description": cfg["bio_full"], "jobTitle": cfg["role_public"],
         "knowsAbout": [t["title"] for t in cfg["themes"]],
         "affiliation": {"@type": "Organization", "name": cfg["affiliation"],
                         "sameAs": cfg["affiliation_ror"]},
@@ -334,7 +334,7 @@ def build(cfg):
 
     # ------------------------------------------------------------------- about
     out("/about/", f"About | {cfg['name']}", [
-        f"<h1>About Dr. {e(cfg['name'])}</h1>", f"<p>{e(cfg['bio_canonical'])}</p>",
+        f"<h1>About Dr. {e(cfg['name'])}</h1>", f"<p>{e(cfg['bio_full'])}</p>",
         "<table>", f"<tr><th>Name in publications</th><td>{e(cfg['name'])}; {e(cfg['name_initials_form'])}</td></tr>",
         f"<tr><th>Affiliation</th><td>{e(cfg['affiliation'])}</td></tr>",
         f'<tr><th>ORCID</th><td><a href="https://orcid.org/{cfg["orcid"]}">{cfg["orcid"]}</a></td></tr>',
@@ -417,7 +417,7 @@ def build(cfg):
             "retracted": r["retracted"], "license": r["license"] or None,
             "url": f"{base}/publications/{r['slug']}/", "citation": citation_text(r)}},
         ensure_ascii=False) for r in works) + "\n")
-    head = [f"# {cfg['name']}", "", f"> {cfg['bio_canonical']}", "",
+    head = [f"# {cfg['name']}", "", f"> {cfg['bio_full']}", "",
             f"ORCID: https://orcid.org/{cfg['orcid']}", f"Email: {cfg['contact_email']}", f"Affiliation: {cfg['affiliation']}",
             f"Publications: {len(works)} (updated {asof})", ""]
     write(OUT / "llms-full.txt", "\n".join(head) + "\n" + "\n\n---\n\n".join(map(passage, works)) + "\n")
