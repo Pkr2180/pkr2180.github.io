@@ -7,7 +7,7 @@ Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental Col
 - ORCID: [0000-0002-6653-4123](https://orcid.org/0000-0002-6653-4123)
 - Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
 
-248 publications, each with its own page, DOI, keywords and citation files.
+247 publications, each with its own page, DOI, keywords and citation files.
 The list is refreshed automatically from ORCID, Crossref, OpenAlex and Europe PMC.
 
 | File | Contents |

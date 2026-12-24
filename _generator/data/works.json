@@ -196,56 +196,6 @@
    "updated": "2026-12-24"
   },
   {
-   "doi": "10.5281/zenodo.24099873",
-   "pmid": "",
-   "pmcid": "",
-   "title": "Endpoint definition, not holdout design, shapes the cross-study transfer of drug-response model rankings: a multi-cohort meta-evaluation of rank agreement and selection regret",
-   "authors": [
-    "Pradeep Kumar Yadalam"
-   ],
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "journal_iso": "",
-   "issn": "",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "year": "2026",
-   "pub_date": "2026-11-10",
-   "kind": "Software",
-   "retracted": false,
-   "notices": [],
-   "abstract_raw": "",
-   "keywords": [],
-   "mesh": [],
-   "topics": [
-    "endpoint definition",
-    "model ranking",
-    "drug repurposing"
-   ],
-   "is_open_access": true,
-   "license": "",
-   "abstract_ok": false,
-   "in_pmc": false,
-   "cited_openalex": 0,
-   "cited_epmc": null,
-   "full_text_urls": [
-    {
-     "url": "https://doi.org/10.5281/zenodo.24099873",
-     "style": "html",
-     "availability": "Open access",
-     "site": "Open-access copy"
-    }
-   ],
-   "openalex_id": "https://openalex.org/W7225710002",
-   "epmc_source": "",
-   "epmc_id": "",
-   "found_in": [
-    "OpenAlex"
-   ],
-   "slug": "endpoint-definition-not-holdout-design-shapes-the-cross-study-transfer-of-drug",
-   "updated": "2026-12-24"
-  },
-  {
    "doi": "10.5281/zenodo.24099877",
    "pmid": "",
    "pmcid": "",
@@ -9822,7 +9772,7 @@
    "license": "CC BY-NC-SA",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 15,
+   "cited_openalex": 14,
    "cited_epmc": 4,
    "full_text_urls": [
     {
@@ -11136,7 +11086,7 @@
    "license": "CC BY-NC",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 5,
+   "cited_openalex": 4,
    "cited_epmc": 0,
    "full_text_urls": [
     {

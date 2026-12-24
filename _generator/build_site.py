@@ -326,7 +326,9 @@ def build(cfg):
           "<h2>Most cited</h2>", '<ul class="plain">', *(item(r, True) for r in top), "</ul>",
           "<h2>Research themes</h2><p>" + " ".join(
               f'<a class="tag" href="/research/{t["slug"]}/">{e(t["title"])}</a>' for t in cfg["themes"]) + "</p>"]
-    out("/", f"Dr. {cfg['name']} | Periodontics and AI research", b, cfg["bio_canonical"], person)
+    out("/", f"Dr. {cfg['name']} | Periodontics and AI research", b, cfg["bio_canonical"], person,
+        f'<meta name="google-site-verification" content="{e(cfg["google_site_verification"])}">\n'
+        if cfg.get("google_site_verification") else "")
 
     # ------------------------------------------------------------------- about
     out("/about/", f"About | {cfg['name']}", [

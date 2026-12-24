@@ -5,7 +5,7 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 248 (updated 2026-12-24)
+Publications: 247 (updated 2026-12-24)
 
 ## Full catalogue
 
@@ -78,12 +78,12 @@ Publications: 248 (updated 2026-12-24)
 - [Probing depth](https://pkr2180.github.io/topics/probing-depth/): 14 publications
 - [Logistic regression](https://pkr2180.github.io/topics/logistic-regression/): 13 publications
 - [Molecular dynamics simulation](https://pkr2180.github.io/topics/molecular-dynamics-simulation/): 13 publications
-- [Drug repurposing](https://pkr2180.github.io/topics/drug-repurposing/): 12 publications
 - [Graph attention networks](https://pkr2180.github.io/topics/graph-attention-networks/): 12 publications
 - [Graph neural networks](https://pkr2180.github.io/topics/graph-neural-networks/): 12 publications
 - [Periodontal inflammation](https://pkr2180.github.io/topics/periodontal-inflammation/): 12 publications
 - [Porphyromonas gingivalis](https://pkr2180.github.io/topics/porphyromonas-gingivalis/): 12 publications
 - [Chronic periodontitis](https://pkr2180.github.io/topics/chronic-periodontitis/): 11 publications
+- [Drug repurposing](https://pkr2180.github.io/topics/drug-repurposing/): 11 publications
 - [Drug-gene interactions](https://pkr2180.github.io/topics/drug-gene-interactions/): 11 publications
 - [Oral squamous cell carcinoma](https://pkr2180.github.io/topics/oral-squamous-cell-carcinoma/): 11 publications
 - [Periodontal regeneration](https://pkr2180.github.io/topics/periodontal-regeneration/): 11 publications
