@@ -14,14 +14,22 @@ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Aria
 .wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 header.site{border-bottom:1px solid var(--line);background:#fafbfc}
 header.site .wrap{padding:1rem 1.25rem}
-nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
 h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
 a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.05rem;color:var(--mut)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
 table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4f6f8;font-weight:600}
@@ -45,14 +53,14 @@ code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
 pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
 </style>
 <meta name="citation_title" content="Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study">
-<meta name="citation_author" content="Yadalam PK">
-<meta name="citation_author" content="Varatharajan K">
-<meta name="citation_author" content="Rajapandian K">
-<meta name="citation_author" content="Chopra P">
-<meta name="citation_author" content="Arumuganainar D">
-<meta name="citation_author" content="Nagarathnam T">
-<meta name="citation_author" content="Sohn H">
-<meta name="citation_author" content="Madhavan T">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_author" content="Kalaivani Varatharajan">
+<meta name="citation_author" content="K. Rajapandian">
+<meta name="citation_author" content="Priyanka Chopra">
+<meta name="citation_author" content="Deepavalli Arumuganainar">
+<meta name="citation_author" content="Thilgavathi Nagarathnam">
+<meta name="citation_author" content="Honglae Sohn">
+<meta name="citation_author" content="Thirumurthy Madhavan">
 <meta name="citation_journal_title" content="Frontiers in chemistry">
 <meta name="citation_journal_abbrev" content="Front Chem">
 <meta name="citation_issn" content="2296-2646">
@@ -64,87 +72,30 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/">
 <meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC8039451?pdf=render">
 <meta name="citation_abstract" content="COVID-19 mainly spreads through cough or sneeze droplets produced by an infected person. The viral particles are mostly present in the oral cavity. The risk of contracting COVID-19 is high in the dental profession due to the nature of procedures involved that produce aerosols. Along with other measures to limit the risk of infection, pre-procedural mouth rinses are beneficial in reducing the viral particles in the oral cavity. In this study, the antiviral efficacy of essential oil components has been determined specifically against SARS-CoV-2 by molecular docking and conceptual DFT approach. Based on the binding affinities of the components against the receptor binding domain of the S1 glycoprotein, cuminal, carvacrol, myrtanol, and pinocarveol were found to be highly active. The molecular descriptor values obtained through conceptual DFT also indicated the above-mentioned components to be active based on the correlation between the structure and the activity of the compounds. Therefore, pre-procedural mouth rinses with these components included may be specifically suitable for dental procedures during the COVID-19 period.">
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@type": "ScholarlyArticle",
- "headline": "Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study",
- "name": "Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study",
- "author": [
-  {
-   "@type": "Person",
-   "name": "Yadalam PK"
-  },
-  {
-   "@type": "Person",
-   "name": "Varatharajan K"
-  },
-  {
-   "@type": "Person",
-   "name": "Rajapandian K"
-  },
-  {
-   "@type": "Person",
-   "name": "Chopra P"
-  },
-  {
-   "@type": "Person",
-   "name": "Arumuganainar D"
-  },
-  {
-   "@type": "Person",
-   "name": "Nagarathnam T"
-  },
-  {
-   "@type": "Person",
-   "name": "Sohn H"
-  },
-  {
-   "@type": "Person",
-   "name": "Madhavan T"
-  }
- ],
- "datePublished": "2021-03-29",
- "isPartOf": {
-  "@type": "Periodical",
-  "name": "Frontiers in chemistry"
- },
- "url": "https://pkr2180.github.io/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/",
- "sameAs": "https://doi.org/10.3389/fchem.2021.642026",
- "identifier": [
-  {
-   "@type": "PropertyValue",
-   "propertyID": "DOI",
-   "value": "10.3389/fchem.2021.642026"
-  },
-  {
-   "@type": "PropertyValue",
-   "propertyID": "PMID",
-   "value": "33855010"
-  }
- ],
- "keywords": "Molecular docking, Antiviral, Dental, Conceptual Dft, Covid-19, Sars-cov-2, Pre-procedural Mouth Rinse",
- "isAccessibleForFree": true,
- "license": "cc by",
- "abstract": "COVID-19 mainly spreads through cough or sneeze droplets produced by an infected person. The viral particles are mostly present in the oral cavity. The risk of contracting COVID-19 is high in the dental profession due to the nature of procedures involved that produce aerosols. Along with other measures to limit the risk of infection, pre-procedural mouth rinses are beneficial in reducing the viral particles in the oral cavity. In this study, the antiviral efficacy of essential oil components has been determined specifically against SARS-CoV-2 by molecular docking and conceptual DFT approach. Based on the binding affinities of the components against the receptor binding domain of the S1 glycoprotein, cuminal, carvacrol, myrtanol, and pinocarveol were found to be highly active. The molecular descriptor values obtained through conceptual DFT also indicated the above-mentioned components to be active based on the correlation between the structure and the activity of the compounds. Therefore, pre-procedural mouth rinses with these components included may be specifically suitable for dental procedures during the COVID-19 period.",
- "dateModified": "2026-12-24"
-}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings Durin", "name": "Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study", "author": [{"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}, {"@type": "Person", "name": "Kalaivani Varatharajan"}, {"@type": "Person", "name": "K. Rajapandian"}, {"@type": "Person", "name": "Priyanka Chopra"}, {"@type": "Person", "name": "Deepavalli Arumuganainar"}, {"@type": "Person", "name": "Thilgavathi Nagarathnam"}, {"@type": "Person", "name": "Honglae Sohn"}, {"@type": "Person", "name": "Thirumurthy Madhavan"}], "datePublished": "2021-03-29", "isPartOf": {"@type": "Periodical", "name": "Frontiers in chemistry", "issn": "2296-2646"}, "url": "https://pkr2180.github.io/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/", "sameAs": "https://doi.org/10.3389/fchem.2021.642026", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.3389/fchem.2021.642026"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "33855010"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC8039451"}], "keywords": "Molecular docking, Antiviral, Dental, Conceptual Dft, Covid-19, Sars-cov-2, Pre-procedural Mouth Rinse", "isAccessibleForFree": true, "license": "CC BY", "abstract": "COVID-19 mainly spreads through cough or sneeze droplets produced by an infected person. The viral particles are mostly present in the oral cavity. The risk of contracting COVID-19 is high in the dental profession due to the nature of procedures involved that produce aerosols. Along with other measures to limit the risk of infection, pre-procedural mouth rinses are beneficial in reducing the viral particles in the oral cavity. In this study, the antiviral efficacy of essential oil components has been determined specifically against SARS-CoV-2 by molecular docking and conceptual DFT approach. Based on the binding affinities of the components against the receptor binding domain of the S1 glycoprotein, cuminal, carvacrol, myrtanol, and pinocarveol were found to be highly active. The molecular descriptor values obtained through conceptual DFT also indicated the above-mentioned components to be active based on the correlation between the structure and the activity of the compounds. Therefore, pre-procedural mouth rinses with these components included may be specifically suitable for dental procedures during the COVID-19 period."}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
 <h1>Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study</h1>
-<dl class="bib"><dt>Authors</dt><dd>Yadalam PK, Varatharajan K, Rajapandian K, Chopra P, Arumuganainar D, Nagarathnam T, Sohn H, Madhavan T</dd><dt>Journal and year</dt><dd>Frontiers in chemistry 2021 9:642026</dd><dt>DOI</dt><dd><a href="https://doi.org/10.3389/fchem.2021.642026">https://doi.org/10.3389/fchem.2021.642026</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/33855010/">PMID 33855010</a> &middot; <a href="https://europepmc.org/article/PMC/PMC8039451">PMC8039451</a></dd><dt>Status</dt><dd>research-article, Journal Article &mdash; open access (cc by)</dd><dt>Cited by</dt><dd>19 (Europe PMC, read 2026-12-24)</dd></dl>
+<dl class="bib">
+<dt>Authors</dt><dd>Pradeep Kumar Yadalam, Kalaivani Varatharajan, K. Rajapandian, Priyanka Chopra, Deepavalli Arumuganainar, Thilgavathi Nagarathnam, Honglae Sohn, Thirumurthy Madhavan</dd>
+<dt>Published in</dt><dd>Frontiers in chemistry 2021 9:642026</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.3389/fchem.2021.642026">https://doi.org/10.3389/fchem.2021.642026</a></dd>
+<dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/33855010/">PubMed 33855010</a> &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8039451/">PMC8039451</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY</dd>
+<dt>Cited by</dt><dd>40 (OpenAlex), 19 (Europe PMC)</dd>
+</dl>
 <h2>Abstract</h2>
 <p>COVID-19 mainly spreads through cough or sneeze droplets produced by an infected person. The viral particles are mostly present in the oral cavity. The risk of contracting COVID-19 is high in the dental profession due to the nature of procedures involved that produce aerosols. Along with other measures to limit the risk of infection, pre-procedural mouth rinses are beneficial in reducing the viral particles in the oral cavity. In this study, the antiviral efficacy of essential oil components has been determined specifically against SARS-CoV-2 by molecular docking and conceptual DFT approach. Based on the binding affinities of the components against the receptor binding domain of the S1 glycoprotein, cuminal, carvacrol, myrtanol, and pinocarveol were found to be highly active. The molecular descriptor values obtained through conceptual DFT also indicated the above-mentioned components to be active based on the correlation between the structure and the activity of the compounds. Therefore, pre-procedural mouth rinses with these components included may be specifically suitable for dental procedures during the COVID-19 period.</p>
-<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
-<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth.md</code> and rebuild.</div>
-<h2>Keywords</h2>
-<p>Author keywords: <a class="tag" href="/publications/#kw-molecular-docking">Molecular docking</a> <a class="tag" href="/publications/#kw-antiviral">Antiviral</a> <a class="tag" href="/publications/#kw-dental">Dental</a> <a class="tag" href="/publications/#kw-conceptual-dft">Conceptual Dft</a> <a class="tag" href="/publications/#kw-covid-19">Covid-19</a> <a class="tag" href="/publications/#kw-sars-cov-2">Sars-cov-2</a> <a class="tag" href="/publications/#kw-pre-procedural-mouth-rinse">Pre-procedural Mouth Rinse</a></p>
-<h2>Materials and citation</h2>
-<ul><li><a href="https://doi.org/10.3389/fchem.2021.642026">Publisher version of record (DOI)</a></li><li><a href="https://doi.org/10.3389/fchem.2021.642026">Unpaywall</a> &mdash; Open access</li><li><a href="https://doi.org/10.3389/fchem.2021.642026">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC8039451">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC8039451?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
-<h3>Cite this work</h3>
-<pre>@article{pk2021_33855010,
-  author = {Yadalam PK and Varatharajan K and Rajapandian K and Chopra P and Arumuganainar D and Nagarathnam T and Sohn H and Madhavan T},
+<h2>Keywords</h2><p><a class="tag" href="/keywords/#kw-molecular-docking">Molecular docking</a> <a class="tag" href="/keywords/#kw-antiviral">Antiviral</a> <a class="tag" href="/keywords/#kw-dental">Dental</a> <a class="tag" href="/keywords/#kw-conceptual-dft">Conceptual Dft</a> <a class="tag" href="/keywords/#kw-covid-19">Covid-19</a> <a class="tag" href="/keywords/#kw-sars-cov-2">Sars-cov-2</a> <a class="tag" href="/keywords/#kw-pre-procedural-mouth-rinse">Pre-procedural Mouth Rinse</a></p>
+<p class="meta">Topics (OpenAlex): SARS-CoV-2, essential oil constituents, dental aerosols, COVID-19 infection control, antiviral activity, receptor binding domain, S1 glycoprotein, carvacrol, molecular docking, conceptual DFT, structure-activity relationship</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/molecular-modelling/">Molecular docking, simulation and drug targets</a></p>
+<h2>Full text</h2><ul><li><a href="https://doi.org/10.3389/fchem.2021.642026">Unpaywall</a></li><li><a href="https://doi.org/10.3389/fchem.2021.642026">DOI</a></li><li><a href="https://europepmc.org/articles/PMC8039451">Europe_PMC</a></li><li><a href="https://europepmc.org/articles/PMC8039451?pdf=render">Europe_PMC</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Pradeep Kumar Yadalam, Kalaivani Varatharajan, K. Rajapandian, Priyanka Chopra, Deepavalli Arumuganainar, Thilgavathi Nagarathnam et al. Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study. Frontiers in chemistry. 2021;9:642026. https://doi.org/10.3389/fchem.2021.642026</p>
+<pre>@article{yadalam2021_33855010,
+  author = {Pradeep Kumar Yadalam and Kalaivani Varatharajan and K. Rajapandian and Priyanka Chopra and Deepavalli Arumuganainar and Thilgavathi Nagarathnam and Honglae Sohn and Thirumurthy Madhavan},
   title = {Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study},
   journal = {Frontiers in chemistry},
   year = {2021},
@@ -155,17 +106,12 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
   issn = {2296-2646},
 }
 </pre>
-<p><a href="/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/citation.bib">BibTeX file</a> &middot; <a href="/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/citation.ris">RIS file</a></p>
-<h2>Research themes</h2><p><a class="tag" href="/research/molecular-modelling/">Molecular docking, simulation and drug targets</a></p>
-<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+<p><a href="/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/citation.bib">BibTeX</a> &middot; <a href="/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/citation.ris">RIS</a></p>
 </main>
 <footer class="site"><div class="wrap">
 <p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
 ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
-<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
-required to read any page. This site carries no hidden text and no text addressed to
-automated readers.</p>
-<p><a href="/api/publications.json">JSON</a> &middot;
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
 <a href="/api/publications.csv">CSV</a> &middot;
 <a href="/publications.bib">BibTeX</a> &middot;
 <a href="/sitemap.xml">Sitemap</a> &middot;

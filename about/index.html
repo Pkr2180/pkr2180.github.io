@@ -14,14 +14,22 @@ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Aria
 .wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 header.site{border-bottom:1px solid var(--line);background:#fafbfc}
 header.site .wrap{padding:1rem 1.25rem}
-nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
 h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
 a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.05rem;color:var(--mut)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
 table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4f6f8;font-weight:600}
@@ -44,71 +52,24 @@ color:var(--mut);font-size:.9rem}
 code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
 pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
 </style>
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@type": "Person",
- "name": "Pradeep Kumar Yadalam",
- "alternateName": [
-  "P K Yadalam",
-  "Pradeep Kumar Y",
-  "Yadalam Pradeep Kumar",
-  "Yadalam, Pradeep Kumar"
- ],
- "identifier": "https://orcid.org/0000-0002-6653-4123",
- "url": "https://pkr2180.github.io/",
- "description": "Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.",
- "jobTitle": "Periodontist and AI researcher",
- "affiliation": {
-  "@type": "Organization",
-  "name": "Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India",
-  "identifier": "https://ror.org/0034me914",
-  "sameAs": "https://ror.org/0034me914"
- },
- "sameAs": [
-  "https://orcid.org/0000-0002-6653-4123",
-  "https://europepmc.org/search?query=AUTHORID%3A%220000-0002-6653-4123%22",
-  "https://openalex.org/works?filter=author.orcid:0000-0002-6653-4123"
- ]
-}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://pkr2180.github.io/#person", "name": "Pradeep Kumar Yadalam", "alternateName": ["P K Yadalam", "Pradeep Kumar Y", "Yadalam Pradeep Kumar", "Yadalam, Pradeep Kumar"], "honorificPrefix": "Dr.", "identifier": "https://orcid.org/0000-0002-6653-4123", "url": "https://pkr2180.github.io/", "description": "Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.", "jobTitle": "Periodontist and AI researcher", "knowsAbout": ["Machine learning in periodontal diagnosis and treatment", "Machine learning and deep learning methods", "Graph learning and interaction networks", "Oral cancer and oral potentially malignant disorders", "Antimicrobial resistance and oral microbiology", "Molecular docking, simulation and drug targets", "Dental biomaterials and implant surfaces"], "affiliation": {"@type": "Organization", "name": "Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India", "sameAs": "https://ror.org/0034me914"}, "sameAs": ["https://orcid.org/0000-0002-6653-4123", "https://europepmc.org/search?query=AUTHORID%3A%220000-0002-6653-4123%22", "https://openalex.org/works?filter=author.orcid:0000-0002-6653-4123", "https://github.com/Pkr2180"]}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
-<h1>About Pradeep Kumar Yadalam</h1>
+<h1>About Dr. Pradeep Kumar Yadalam</h1>
 <p>Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.</p>
-<h2>Identity</h2>
 <table>
-<tr><th>Canonical name</th><td>Pradeep Kumar Yadalam (initials form: Yadalam PK)</td></tr>
-<tr><th>Name forms in older records</th><td>P K Yadalam; Pradeep Kumar Y; Yadalam Pradeep Kumar; Yadalam, Pradeep Kumar</td></tr>
+<tr><th>Name in publications</th><td>Pradeep Kumar Yadalam; Yadalam PK</td></tr>
 <tr><th>Affiliation</th><td>Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India</td></tr>
-<tr><th>Institution identifier (ROR)</th><td><a href="https://ror.org/0034me914">https://ror.org/0034me914</a></td></tr>
 <tr><th>ORCID</th><td><a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a></td></tr>
 </table>
-<p class="meta">The older name forms are listed so that indexes and automated readers can resolve those records to the same person.</p>
-<h2>Profiles</h2><ul>
-<li><a href="https://orcid.org/0000-0002-6653-4123">ORCID</a></li>
-<li><a href="https://europepmc.org/search?query=AUTHORID%3A%220000-0002-6653-4123%22">Europe PMC author search</a></li>
-<li><a href="https://openalex.org/works?filter=author.orcid:0000-0002-6653-4123">OpenAlex</a></li>
-</ul>
-<p class="meta">Not linked here yet: Google Scholar, Scopus Author ID, Web of Science ResearcherID, Semantic Scholar, GitHub, Hugging Face. A profile is listed only once its URL is filled in and marked verified in the site configuration.</p>
-<h2>Citation record</h2>
-<p>Reported per database, with the date each figure was read. They are deliberately not combined into one total: each database indexes a different subset of the work and applies a different self-citation policy.</p>
-<table><tr><th>Source</th><th class="n">Documents</th><th class="n">Citations</th><th class="n">h-index</th><th>Self-citations</th><th>Read on</th></tr>
-<tr><td>Europe PMC (live query)</td><td class="n">125</td><td class="n">465</td><td class="n">11</td><td>included</td><td>2026-12-24</td></tr>
-<tr><td>Scopus citation overview (export)</td><td class="n">66</td><td class="n">423</td><td class="n">11</td><td>excluded</td><td>export file</td></tr>
-<tr><td>Web of Science / InCites (export)</td><td class="n">120</td><td class="n">414</td><td class="n">&mdash;</td><td>included</td><td>export file</td></tr>
-</table>
-<p class="meta">Of 492 citation links found in Europe PMC, 59 are self-citations, leaving 394 distinct independent citing articles.</p>
-<h2>How this site is built</h2>
-<p>Pages are generated from the Europe PMC record for the ORCID above, so the bibliographic details match a public database rather than a hand-kept list. Explanatory summaries are written by hand and dated; where one has not been written, the page says so instead of carrying generated text. The site is static HTML and needs no script to read. There is no hidden text and no text addressed to automated readers.</p>
+<h2>Research areas</h2><ul><li><a href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a>: Can routinely recorded periodontal measurements and molecular data be used to predict disease state and treatment response?</li><li><a href="/research/machine-learning-methods/">Machine learning and deep learning methods</a>: Which model families and training strategies actually help on small, imbalanced dental datasets?</li><li><a href="/research/graph-learning/">Graph learning and interaction networks</a>: What do gene, protein and drug interaction graphs reveal about periodontal and oral disease?</li><li><a href="/research/oral-oncology/">Oral cancer and oral potentially malignant disorders</a>: Can outcomes and quality of life after oral cancer treatment be predicted from routine clinical data?</li><li><a href="/research/antimicrobial-resistance/">Antimicrobial resistance and oral microbiology</a>: Can resistance and virulence be predicted from sequence data in oral and critical pathogens?</li><li><a href="/research/molecular-modelling/">Molecular docking, simulation and drug targets</a>: Which molecules and targets are worth testing for periodontal and oral disease?</li><li><a href="/research/biomaterials/">Dental biomaterials and implant surfaces</a>: How do surface coatings and nanoparticle-loaded materials behave in dental applications?</li></ul>
 </main>
 <footer class="site"><div class="wrap">
 <p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
 ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
-<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
-required to read any page. This site carries no hidden text and no text addressed to
-automated readers.</p>
-<p><a href="/api/publications.json">JSON</a> &middot;
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
 <a href="/api/publications.csv">CSV</a> &middot;
 <a href="/publications.bib">BibTeX</a> &middot;
 <a href="/sitemap.xml">Sitemap</a> &middot;

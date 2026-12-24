@@ -1,0 +1,101 @@
+[
+ {
+  "title": "PREDICTION OF ALZHEIMER'S MICRO RNA-DISEASE CAUSAL ASSOCIATION USING GRAPH NEURAL NETWORKS",
+  "doi": "10.53766/acbio/2025.15.30.e.08",
+  "authors": [
+   "Soundharya Manogaran",
+   "Pradeep Kumar Yadalam",
+   "Ramya Ramados",
+   "Ardila M. Carlos"
+  ],
+  "journal": "ACTA BIOCLINICA",
+  "year": "2025"
+ },
+ {
+  "title": "PREDICTION AND CLASSIFICATION OF NATURAL AND NON-NATURAL RESIDUES IN CELL-PENETRATING PEPTIDES USING A PRE-TRAINED BERT MODEL",
+  "doi": "",
+  "authors": [
+   "Pradeep Kumar Yadalam",
+   "Soundharya Manogaran",
+   "M. Ardila Carlos"
+  ],
+  "journal": "ACTA BIOCLINICA",
+  "year": "2025"
+ },
+ {
+  "title": "MACHINE-LEARNING CLASSIFIER FOR LIVER DISEASE AND PERIODONTITIS USING BIOCHEMICAL AND CLINICAL PARAMETERS",
+  "doi": "",
+  "authors": [
+   "Pradeep Kumar Yadalam",
+   "Jai Varsheni",
+   "Carlos M. Ardila"
+  ],
+  "journal": "ACTA BIOCLINICA",
+  "year": "2025"
+ },
+ {
+  "title": "GRAPH CONTRASTIVE LEARNING WITH AUTOENCODERS FOR RECONSTRUCTING CLUSTERS IN PERIODONTAL REGENERATION WITH PLURIPOTENT STEM CELLS",
+  "doi": "",
+  "authors": [
+   "Devika Dinesh",
+   "Pradeep Kumar Yadalam",
+   "Carlos M. Ardila"
+  ],
+  "journal": "ACTA BIOCLINICA",
+  "year": "2026"
+ },
+ {
+  "title": "Early Response-driven Tooth Survival Prognostication after Periodontal Therapy: A Cox-based Machine Learning Survival Model",
+  "doi": "10.7860/jcdr/2026/87370.23733",
+  "authors": [
+   "Jennifer Jeyaruby Joyson",
+   "Pradeep Kumar Yadalam"
+  ],
+  "journal": "JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH",
+  "year": "2026"
+ },
+ {
+  "title": "EXPLAINABLE SELF-SUPERVISED LEARNING TO PREDICT AND GENERATE NUTRIENT CANAL DIAMETERS FROM MANDIBULAR CONE-BEAM COMPUTED TOMOGRAPHY ANALYSIS",
+  "doi": "",
+  "authors": [
+   "Amit Rajabhau Pawar",
+   "Pradeep Kumar Yadalam",
+   "Gurumoorthy Kaarthikeyan",
+   "Carlos M. Ardila"
+  ],
+  "journal": "ACTA BIOCLINICA",
+  "year": "2025"
+ },
+ {
+  "title": "DRUG-GENE INTERACTIONS IN ORO-DIGESTIVE CANCER VIA HISTONE DEMETHYLASE INHIBITORS",
+  "doi": "",
+  "authors": [
+   "Swarnambiga Ayyachamy",
+   "Pradeep Kumar Yadalam",
+   "Carlos M. Ardila"
+  ],
+  "journal": "ACTA BIOCLINICA",
+  "year": "2026"
+ },
+ {
+  "title": "Agent-based Multimodal Periodontal Disease Simulator: An In-silico Study of Bone Loss Dynamics",
+  "doi": "10.7860/jcdr/2026/86113.23396",
+  "authors": [
+   "Varun Batra",
+   "Pradeep Kumar Yadalam",
+   "Gunjan Batra Handa"
+  ],
+  "journal": "JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH",
+  "year": "2026"
+ },
+ {
+  "title": "AUTOENCODERS AND SYNTHETIC DATA FOR PREDICTING HUB GENES IN PERIAPICAL PAIN",
+  "doi": "",
+  "authors": [
+   "Pradeep Kumar Yadalam",
+   "Carlos M. Ardila"
+  ],
+  "journal": "ACTA BIOCLINICA",
+  "year": "2026"
+ }
+]

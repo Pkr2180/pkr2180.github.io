@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Data and code | Pradeep Kumar Yadalam</title>
-<meta name="description" content="Bulk machine-readable catalogue: JSON, CSV, BibTeX and RSS.">
+<title>Data downloads | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Publication list as JSON, CSV, BibTeX, RSS and plain text.">
 <link rel="canonical" href="https://pkr2180.github.io/resources/">
 <link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
 <style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
@@ -14,14 +14,22 @@ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Aria
 .wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 header.site{border-bottom:1px solid var(--line);background:#fafbfc}
 header.site .wrap{padding:1rem 1.25rem}
-nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
 h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
 a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.05rem;color:var(--mut)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
 table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4f6f8;font-weight:600}
@@ -46,31 +54,25 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 </style>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
-<h1>Data, code and machine-readable catalogue</h1>
-<p class="lede">Everything on this site is available in bulk, so nothing here needs to be scraped page by page.</p>
-<h2>Bulk downloads</h2>
+<h1>Data downloads</h1>
+<p class="lede">The full publication list in open formats.</p>
 <table><tr><th>File</th><th>Contents</th></tr>
-<tr><td><a href="/api/publications.json">/api/publications.json</a></td><td>Every record: title, authors, journal, year, DOI, PMID, PMCID, keywords, MeSH terms, open-access status, licence, citation count, full-text links, page URL</td></tr>
-<tr><td><a href="/api/publications.csv">/api/publications.csv</a></td><td>The same catalogue, one row per publication</td></tr>
-<tr><td><a href="/api/keywords.json">/api/keywords.json</a></td><td>Author keyword index: keyword to list of DOIs</td></tr>
-<tr><td><a href="/api/profile.json">/api/profile.json</a></td><td>Identity record: canonical name, older name forms, affiliation, ORCID, profile links</td></tr>
-<tr><td><a href="/publications.bib">/publications.bib</a></td><td>BibTeX for the whole catalogue</td></tr>
-<tr><td><a href="/feed.xml">/feed.xml</a></td><td>RSS feed of the most recent records</td></tr>
+<tr><td><a href="/api/publications.json">/api/publications.json</a></td><td>Every publication with authors, DOI, PubMed ID, keywords, licence and links</td></tr>
+<tr><td><a href="/api/publications.csv">/api/publications.csv</a></td><td>The same list as a spreadsheet</td></tr>
+<tr><td><a href="/api/rag.jsonl">/api/rag.jsonl</a></td><td>One self-contained text passage per publication, for retrieval (RAG) systems</td></tr>
+<tr><td><a href="/llms-full.txt">/llms-full.txt</a></td><td>The whole catalogue as plain text</td></tr>
+<tr><td><a href="/api/keywords.json">/api/keywords.json</a></td><td>Keyword to DOI index</td></tr>
+<tr><td><a href="/publications.bib">/publications.bib</a></td><td>BibTeX</td></tr>
+<tr><td><a href="/feed.xml">/feed.xml</a></td><td>RSS feed of new publications</td></tr>
 </table>
-<h2>Reuse</h2>
-<p>The bibliographic metadata on this site is factual record data and may be reused freely, with attribution appreciated. Rights in each article stay with its publisher or, for open-access articles, follow the licence named on that article's page. Author abstracts are reproduced only where the record is open access or carries a Creative Commons licence.</p>
-<h2>Code and datasets</h2>
-<p class="meta">Repository and dataset links are not listed yet. The plan is one repository per method paper, each with a README, a DOI, a BibTeX entry and a CITATION.cff, archived to Zenodo for a software DOI.</p>
+<p>Bibliographic data may be reused freely. Each article and abstract keeps its own licence, shown on its page.</p>
 </main>
 <footer class="site"><div class="wrap">
 <p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
 ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
-<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
-required to read any page. This site carries no hidden text and no text addressed to
-automated readers.</p>
-<p><a href="/api/publications.json">JSON</a> &middot;
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
 <a href="/api/publications.csv">CSV</a> &middot;
 <a href="/publications.bib">BibTeX</a> &middot;
 <a href="/sitemap.xml">Sitemap</a> &middot;

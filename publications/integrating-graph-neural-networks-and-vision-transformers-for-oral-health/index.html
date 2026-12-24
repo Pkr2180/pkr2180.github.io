@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Introduction: Dental restoration quality assessment through radiographic imaging is crucial for evaluating the long-term success of dental treatments. Intraoral periapical radiographs (IOPA) are diagnostic tools that provide detailed information about dental restorations, surroun">
+<link rel="canonical" href="https://pkr2180.github.io/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images">
+<meta name="citation_author" content="Sharifa Ali Saleh Alraeesi">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_author" content="Subasree S">
+<meta name="citation_journal_title" content="South Eastern European Journal of Public Health">
+<meta name="citation_firstpage" content="4692">
+<meta name="citation_lastpage" content="4700">
+<meta name="citation_publication_date" content="2025/02/22">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/">
+<meta name="citation_pdf_url" content="https://www.seejph.com/index.php/seejph/article/download/4946/3264">
+<meta name="citation_abstract" content="Introduction: Dental restoration quality assessment through radiographic imaging is crucial for evaluating the long-term success of dental treatments. Intraoral periapical radiographs (IOPA) are diagnostic tools that provide detailed information about dental restorations, surrounding tissues, and potential complications. Predicting overhanging tooth restorations is crucial in dentistry, especially from a periodontal perspective, as it can lead to plaque accumulation, periodontal health issues, functional issues, and aesthetic concerns. Hybrid graph and transformer architecture fusion approaches detect dental overhanging restorations, capturing spatial relationships and topology. This study proposes a novel GNN-Transformer architecture for dental overhanging restoration classification tasks. The study introduces a novel method that integrates Graph Neural Networks and Transformer architectures to enhance the precision of dental overhanging restoration classification. Methods: The study uses 50 IOPA images from various online databases to analyze dental radiography. The images are segmented and annotated for overhanging restorations and classified as normal or overhanging. The data is split into training and test data, with 80 percent training data and 20 percent test data subjected to deep learning architecture. The model uses advanced image preprocessing techniques like the CLAHE method to enhance dental features&#x27; visibility while managing noise levels. The Graph Neural Network (GNN) architecture is used to refine and enrich feature representations, with three convolutional layers and a transformer architecture to improve the model&#x27;s ability to understand intricate patterns. The classification approach integrates advanced pooling techniques with neural network layers, generating a holistic representation of dental anatomy. The architecture employs dropout techniques to mitigate overfitting and ensure strong generalization to novel instances. Results: The study assessed the effectiveness of hybrid graph transformers in predicting overhanging restorations. The model correctly identified 71% of normal cases, balancing precision and recall. However, it missed 67% of true overhanging cases. The F1-score was 0.80, indicating its potential for dental imaging analysis. Conclusion: The study explores using hybrid graph transformers to detect overhanging restorations in dental images, showing promising accuracy and precision. However, limitations like class imbalance and overfitting need to be addressed. Future improvements include expanding the dataset, refining annotation practices, and integrating clinical features. This could improve patient outcomes and treatment planning, necessitating ongoing refinement and validation.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhangin", "name": "Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images", "author": [{"@type": "Person", "name": "Sharifa Ali Saleh Alraeesi"}, {"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}, {"@type": "Person", "name": "Subasree S"}], "datePublished": "2025-02-22", "isPartOf": {"@type": "Periodical", "name": "South Eastern European Journal of Public Health"}, "url": "https://pkr2180.github.io/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/", "keywords": "graph neural networks, vision transformer, periodontal health, dental image classification, CLAHE image enhancement, dental radiography", "isAccessibleForFree": true, "license": "CC BY-ND", "abstract": "Introduction: Dental restoration quality assessment through radiographic imaging is crucial for evaluating the long-term success of dental treatments. Intraoral periapical radiographs (IOPA) are diagnostic tools that provide detailed information about dental restorations, surrounding tissues, and potential complications. Predicting overhanging tooth restorations is crucial in dentistry, especially from a periodontal perspective, as it can lead to plaque accumulation, periodontal health issues, functional issues, and aesthetic concerns. Hybrid graph and transformer architecture fusion approaches detect dental overhanging restorations, capturing spatial relationships and topology. This study proposes a novel GNN-Transformer architecture for dental overhanging restoration classification tasks. The study introduces a novel method that integrates Graph Neural Networks and Transformer architectures to enhance the precision of dental overhanging restoration classification. Methods: The study uses 50 IOPA images from various online databases to analyze dental radiography. The images are segmented and annotated for overhanging restorations and classified as normal or overhanging. The data is split into training and test data, with 80 percent training data and 20 percent test data subjected to deep learning architecture. The model uses advanced image preprocessing techniques like the CLAHE method to enhance dental features' visibility while managing noise levels. The Graph Neural Network (GNN) architecture is used to refine and enrich feature representations, with three convolutional layers and a transformer architecture to improve the model's ability to understand intricate patterns. The classification approach integrates advanced pooling techniques with neural network layers, generating a holistic representation of dental anatomy. The architecture employs dropout techniques to mitigate overfitting and ensure strong generalization to novel instances. Results: The study assessed the effectiveness of hybrid graph transformers in predicting overhanging restorations. The model correctly identified 71% of normal cases, balancing precision and recall. However, it missed 67% of true overhanging cases. The F1-score was 0.80, indicating its potential for dental imaging analysis. Conclusion: The study explores using hybrid graph transformers to detect overhanging restorations in dental images, showing promising accuracy and precision. However, limitations like class imbalance and overfitting need to be addressed. Future improvements include expanding the dataset, refining annotation practices, and integrating clinical features. This could improve patient outcomes and treatment planning, necessitating ongoing refinement and validation."}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<h1>Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images</h1>
+<dl class="bib">
+<dt>Authors</dt><dd>Sharifa Ali Saleh Alraeesi, Pradeep Kumar Yadalam, Subasree S</dd>
+<dt>Published in</dt><dd>South Eastern European Journal of Public Health 2025 :4692-4700</dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY-ND</dd>
+</dl>
+<h2>Abstract</h2>
+<p>Introduction: Dental restoration quality assessment through radiographic imaging is crucial for evaluating the long-term success of dental treatments. Intraoral periapical radiographs (IOPA) are diagnostic tools that provide detailed information about dental restorations, surrounding tissues, and potential complications. Predicting overhanging tooth restorations is crucial in dentistry, especially from a periodontal perspective, as it can lead to plaque accumulation, periodontal health issues, functional issues, and aesthetic concerns. Hybrid graph and transformer architecture fusion approaches detect dental overhanging restorations, capturing spatial relationships and topology. This study proposes a novel GNN-Transformer architecture for dental overhanging restoration classification tasks. The study introduces a novel method that integrates Graph Neural Networks and Transformer architectures to enhance the precision of dental overhanging restoration classification. Methods: The study uses 50 IOPA images from various online databases to analyze dental radiography. The images are segmented and annotated for overhanging restorations and classified as normal or overhanging. The data is split into training and test data, with 80 percent training data and 20 percent test data subjected to deep learning architecture. The model uses advanced image preprocessing techniques like the CLAHE method to enhance dental features&#x27; visibility while managing noise levels. The Graph Neural Network (GNN) architecture is used to refine and enrich feature representations, with three convolutional layers and a transformer architecture to improve the model&#x27;s ability to understand intricate patterns. The classification approach integrates advanced pooling techniques with neural network layers, generating a holistic representation of dental anatomy. The architecture employs dropout techniques to mitigate overfitting and ensure strong generalization to novel instances. Results: The study assessed the effectiveness of hybrid graph transformers in predicting overhanging restorations. The model correctly identified 71% of normal cases, balancing precision and recall. However, it missed 67% of true overhanging cases. The F1-score was 0.80, indicating its potential for dental imaging analysis. Conclusion: The study explores using hybrid graph transformers to detect overhanging restorations in dental images, showing promising accuracy and precision. However, limitations like class imbalance and overfitting need to be addressed. Future improvements include expanding the dataset, refining annotation practices, and integrating clinical features. This could improve patient outcomes and treatment planning, necessitating ongoing refinement and validation.</p>
+<p class="meta">Topics (OpenAlex): graph neural networks, vision transformer, periodontal health, dental image classification, CLAHE image enhancement, dental radiography</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a></p>
+<h2>Full text</h2><ul><li><a href="https://www.seejph.com/index.php/seejph/article/download/4946/3264">Open-access copy</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Sharifa Ali Saleh Alraeesi, Pradeep Kumar Yadalam, Subasree S. Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images. South Eastern European Journal of Public Health. 2025;:4692-4700.</p>
+<pre>@article{alraeesi2025_integrating-,
+  author = {Sharifa Ali Saleh Alraeesi and Pradeep Kumar Yadalam and Subasree S},
+  title = {Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images},
+  journal = {South Eastern European Journal of Public Health},
+  year = {2025},
+  pages = {4692-4700},
+}
+</pre>
+<p><a href="/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/citation.bib">BibTeX</a> &middot; <a href="/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/citation.ris">RIS</a></p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

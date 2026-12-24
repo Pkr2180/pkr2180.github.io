@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machine Learning Prediction of Peripheral Mononuclear Cells Based on Interactomic Hub Genes in Periodontitis and Rheumatoid Arthritis | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Introduction: An inflammatory condition of the periodontium is called periodontitis (PD). A prevalent chronic autoimmune condition known as rheumatoid arthritis (RA) is characterized by synovial membrane inflammation. Gene interactome analysis offers crucial insights into gene fu">
+<link rel="canonical" href="https://pkr2180.github.io/publications/machine-learning-prediction-of-peripheral-mononuclear-cells-based-on/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="Machine Learning Prediction of Peripheral Mononuclear Cells Based on Interactomic Hub Genes in Periodontitis and Rheumatoid Arthritis">
+<meta name="citation_author" content="Sri Shivasankari Thilagar">
+<meta name="citation_author" content="Pradeep Kumar Rathinavelu">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_journal_title" content="Journal of Orofacial Sciences">
+<meta name="citation_issn" content="0975-8844">
+<meta name="citation_volume" content="16">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="82">
+<meta name="citation_lastpage" content="90">
+<meta name="citation_publication_date" content="2024/07">
+<meta name="citation_doi" content="10.4103/jofs.jofs_242_23">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/machine-learning-prediction-of-peripheral-mononuclear-cells-based-on/">
+<meta name="citation_abstract" content="Introduction: An inflammatory condition of the periodontium is called periodontitis (PD). A prevalent chronic autoimmune condition known as rheumatoid arthritis (RA) is characterized by synovial membrane inflammation. Gene interactome analysis offers crucial insights into gene functional relationships, enabling researchers to comprehend biological processes and molecular mechanisms within a genomic dataset. Here, we used bioinformatics analysis to predict the interactomic hub genes involved in RA and PD and their relationships to peripheral mononuclear cells. This study aimed to predict peripheral mononuclear cells based on interactomic hub genes in PD and RA by machine learning algorithms. Method: Gene Expression Omnibus datasets were used to identify the genes linked to RA (GSE224842) and PD (GSE156993). We used the R software packages for Cytoscape Genemania, Gene Ontology (GO) enrichment, and Kyoto Encyclopaedia of Genes and Genomes (KEGG) pathway enrichment for annotation of biological processes and pathways to validate biological functions of the hub differential gene expression observed, and machine learning was used to identify hub genes from interactomic differential gene dataset. Result: Decision tree, AdaBoost, and Random Forest had an area under the receiver operating characteristic curve (AUC) in the receiver operating characteristic curve of 0.967, 1.000, and 0.973, respectively. The AdaBoost model had the best accuracy (1.000). These findings imply that the AdaBoost model had a good diagnostic value and may aid in the early detection of PD in association with RS. As a result, the genes with p value &lt;0.05 and AUC &gt;0.90 showed excellent diagnostic value for PD and RS and thus were considered for the prediction of hub genes. Conclusion: In summary, this study’s identified differential expression analysis and hub genes provide valuable insights into the molecular mechanisms of R.A. and periodontal disease progression. These genes have the potential to serve as biomarkers and offer innovative treatments for these chronic inflammatory diseases.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Machine Learning Prediction of Peripheral Mononuclear Cells Based on Interactomic Hub Genes in Periodontitis a", "name": "Machine Learning Prediction of Peripheral Mononuclear Cells Based on Interactomic Hub Genes in Periodontitis and Rheumatoid Arthritis", "author": [{"@type": "Person", "name": "Sri Shivasankari Thilagar"}, {"@type": "Person", "name": "Pradeep Kumar Rathinavelu"}, {"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}], "datePublished": "2024-07", "isPartOf": {"@type": "Periodical", "name": "Journal of Orofacial Sciences", "issn": "0975-8844"}, "url": "https://pkr2180.github.io/publications/machine-learning-prediction-of-peripheral-mononuclear-cells-based-on/", "sameAs": "https://doi.org/10.4103/jofs.jofs_242_23", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.4103/jofs.jofs_242_23"}], "keywords": "periodontitis, rheumatoid arthritis, peripheral blood mononuclear cells, gene interactome, differential gene expression, AdaBoost, random forest, decision tree, biomarkers, early diagnosis, chronic inflammation, periodontal disease progression", "isAccessibleForFree": true, "license": "CC BY-NC-SA 4.0", "abstract": "Introduction: An inflammatory condition of the periodontium is called periodontitis (PD). A prevalent chronic autoimmune condition known as rheumatoid arthritis (RA) is characterized by synovial membrane inflammation. Gene interactome analysis offers crucial insights into gene functional relationships, enabling researchers to comprehend biological processes and molecular mechanisms within a genomic dataset. Here, we used bioinformatics analysis to predict the interactomic hub genes involved in RA and PD and their relationships to peripheral mononuclear cells. This study aimed to predict peripheral mononuclear cells based on interactomic hub genes in PD and RA by machine learning algorithms. Method: Gene Expression Omnibus datasets were used to identify the genes linked to RA (GSE224842) and PD (GSE156993). We used the R software packages for Cytoscape Genemania, Gene Ontology (GO) enrichment, and Kyoto Encyclopaedia of Genes and Genomes (KEGG) pathway enrichment for annotation of biological processes and pathways to validate biological functions of the hub differential gene expression observed, and machine learning was used to identify hub genes from interactomic differential gene dataset. Result: Decision tree, AdaBoost, and Random Forest had an area under the receiver operating characteristic curve (AUC) in the receiver operating characteristic curve of 0.967, 1.000, and 0.973, respectively. The AdaBoost model had the best accuracy (1.000). These findings imply that the AdaBoost model had a good diagnostic value and may aid in the early detection of PD in association with RS. As a result, the genes with p value <0.05 and AUC >0.90 showed excellent diagnostic value for PD and RS and thus were considered for the prediction of hub genes. Conclusion: In summary, this study’s identified differential expression analysis and hub genes provide valuable insights into the molecular mechanisms of R.A. and periodontal disease progression. These genes have the potential to serve as biomarkers and offer innovative treatments for these chronic inflammatory diseases."}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<h1>Machine Learning Prediction of Peripheral Mononuclear Cells Based on Interactomic Hub Genes in Periodontitis and Rheumatoid Arthritis</h1>
+<dl class="bib">
+<dt>Authors</dt><dd>Sri Shivasankari Thilagar, Pradeep Kumar Rathinavelu, Pradeep Kumar Yadalam</dd>
+<dt>Published in</dt><dd>Journal of Orofacial Sciences 2024 16(2):82-90</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.4103/jofs.jofs_242_23">https://doi.org/10.4103/jofs.jofs_242_23</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY-NC-SA 4.0</dd>
+<dt>Cited by</dt><dd>5 (OpenAlex)</dd>
+</dl>
+<h2>Abstract</h2>
+<p>Introduction: An inflammatory condition of the periodontium is called periodontitis (PD). A prevalent chronic autoimmune condition known as rheumatoid arthritis (RA) is characterized by synovial membrane inflammation. Gene interactome analysis offers crucial insights into gene functional relationships, enabling researchers to comprehend biological processes and molecular mechanisms within a genomic dataset. Here, we used bioinformatics analysis to predict the interactomic hub genes involved in RA and PD and their relationships to peripheral mononuclear cells. This study aimed to predict peripheral mononuclear cells based on interactomic hub genes in PD and RA by machine learning algorithms. Method: Gene Expression Omnibus datasets were used to identify the genes linked to RA (GSE224842) and PD (GSE156993). We used the R software packages for Cytoscape Genemania, Gene Ontology (GO) enrichment, and Kyoto Encyclopaedia of Genes and Genomes (KEGG) pathway enrichment for annotation of biological processes and pathways to validate biological functions of the hub differential gene expression observed, and machine learning was used to identify hub genes from interactomic differential gene dataset. Result: Decision tree, AdaBoost, and Random Forest had an area under the receiver operating characteristic curve (AUC) in the receiver operating characteristic curve of 0.967, 1.000, and 0.973, respectively. The AdaBoost model had the best accuracy (1.000). These findings imply that the AdaBoost model had a good diagnostic value and may aid in the early detection of PD in association with RS. As a result, the genes with p value &lt;0.05 and AUC &gt;0.90 showed excellent diagnostic value for PD and RS and thus were considered for the prediction of hub genes. Conclusion: In summary, this study’s identified differential expression analysis and hub genes provide valuable insights into the molecular mechanisms of R.A. and periodontal disease progression. These genes have the potential to serve as biomarkers and offer innovative treatments for these chronic inflammatory diseases.</p>
+<p class="meta">Topics (OpenAlex): periodontitis, rheumatoid arthritis, peripheral blood mononuclear cells, gene interactome, differential gene expression, AdaBoost, random forest, decision tree, biomarkers, early diagnosis, chronic inflammation, periodontal disease progression</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a> <a class="tag" href="/research/molecular-modelling/">Molecular docking, simulation and drug targets</a></p>
+<h2>Full text</h2><ul><li><a href="https://doi.org/10.4103/jofs.jofs_242_23">Open-access copy</a></li></ul>
+<h2>Cite this work</h2>
+<p>Sri Shivasankari Thilagar, Pradeep Kumar Rathinavelu, Pradeep Kumar Yadalam. Machine Learning Prediction of Peripheral Mononuclear Cells Based on Interactomic Hub Genes in Periodontitis and Rheumatoid Arthritis. Journal of Orofacial Sciences. 2024;16(2):82-90. https://doi.org/10.4103/jofs.jofs_242_23</p>
+<pre>@article{thilagar2024_machine-lear,
+  author = {Sri Shivasankari Thilagar and Pradeep Kumar Rathinavelu and Pradeep Kumar Yadalam},
+  title = {Machine Learning Prediction of Peripheral Mononuclear Cells Based on Interactomic Hub Genes in Periodontitis and Rheumatoid Arthritis},
+  journal = {Journal of Orofacial Sciences},
+  year = {2024},
+  volume = {16},
+  number = {2},
+  pages = {82-90},
+  doi = {10.4103/jofs.jofs_242_23},
+  issn = {0975-8844},
+}
+</pre>
+<p><a href="/publications/machine-learning-prediction-of-peripheral-mononuclear-cells-based-on/citation.bib">BibTeX</a> &middot; <a href="/publications/machine-learning-prediction-of-peripheral-mononuclear-cells-based-on/citation.ris">RIS</a></p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

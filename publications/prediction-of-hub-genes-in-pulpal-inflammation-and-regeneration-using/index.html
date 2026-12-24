@@ -14,14 +14,22 @@ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Aria
 .wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 header.site{border-bottom:1px solid var(--line);background:#fafbfc}
 header.site .wrap{padding:1rem 1.25rem}
-nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
 h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
 a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.05rem;color:var(--mut)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
 table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4f6f8;font-weight:600}
@@ -45,10 +53,10 @@ code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
 pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
 </style>
 <meta name="citation_title" content="Prediction of hub genes in pulpal inflammation and regeneration using autoencoders and a generative AI approach">
-<meta name="citation_author" content="Yadalam PK">
-<meta name="citation_author" content="Krithikadatta J">
-<meta name="citation_author" content="Natarajan PM">
-<meta name="citation_author" content="Ardila CM">
+<meta name="citation_author" content="Pradeep K. Yadalam">
+<meta name="citation_author" content="Jogikalmat Krithikadatta">
+<meta name="citation_author" content="Prabhu M. Natarajan">
+<meta name="citation_author" content="Carlos M. Ardila">
 <meta name="citation_journal_title" content="Scientific reports">
 <meta name="citation_journal_abbrev" content="Sci Rep">
 <meta name="citation_issn" content="2045-2322">
@@ -61,72 +69,31 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/prediction-of-hub-genes-in-pulpal-inflammation-and-regeneration-using/">
 <meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC12276228?pdf=render">
 <meta name="citation_abstract" content="Pulpal inflammation and regeneration are crucial for enhancing endodontic treatment outcomes. Transcriptomic studies highlight the involvement of proinflammatory cytokines, NF-κB signaling, and stem cell activity. This study employs a generative AI approach to predict and reconstruct hub genes associated with these processes, providing insights into biological mechanisms and potential therapeutic targets. Differential gene expression analysis was performed on data from the accession number GSE255672 using the GEO2R tool and Cytoscape, a bioinformatics software platform. A protein-protein interaction network was constructed using gene ontology annotations to identify key genes and subnetworks. CytoHubba, a Cytoscape plugin, was used to pinpoint hub genes using the Maximal Clique Centrality method. The Dataset was normalized, cleaned, and categorized into hub and non-hub genes. The data was then split into 80% training and 20% test sets for analysis using autoencoders. Autoencoders, which reduce complex data into simplified feature sets, were employed to compress the data for classifier training. An autoencoder-based model was trained using the preprocessed dataset, demonstrating moderate predictive performance with an accuracy of 76.92%, a precision-recall AUC of 0.9214, and a ROC AUC of 0.7333. The model performed well, achieving good predictive accuracy. The autoencoder achieved an accuracy rate of 76.92%, indicating a balanced performance between precision and recall. The model exhibited strong performance in identifying positive cases, with an area under the precision-recall curve of 0.9214. While the model demonstrated a moderate correlation between predicted and actual classifications, there remains room for further optimization. This study demonstrates the potential utility of autoencoders in predicting hub genes involved in pulpal inflammation and regeneration. These findings aim to support personalized strategies for improving pulpal health.">
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@type": "ScholarlyArticle",
- "headline": "Prediction of hub genes in pulpal inflammation and regeneration using autoencoders and a generative AI approach",
- "name": "Prediction of hub genes in pulpal inflammation and regeneration using autoencoders and a generative AI approach",
- "author": [
-  {
-   "@type": "Person",
-   "name": "Yadalam PK"
-  },
-  {
-   "@type": "Person",
-   "name": "Krithikadatta J"
-  },
-  {
-   "@type": "Person",
-   "name": "Natarajan PM"
-  },
-  {
-   "@type": "Person",
-   "name": "Ardila CM"
-  }
- ],
- "datePublished": "2025-07-19",
- "isPartOf": {
-  "@type": "Periodical",
-  "name": "Scientific reports"
- },
- "url": "https://pkr2180.github.io/publications/prediction-of-hub-genes-in-pulpal-inflammation-and-regeneration-using/",
- "sameAs": "https://doi.org/10.1038/s41598-025-12074-8",
- "identifier": [
-  {
-   "@type": "PropertyValue",
-   "propertyID": "DOI",
-   "value": "10.1038/s41598-025-12074-8"
-  },
-  {
-   "@type": "PropertyValue",
-   "propertyID": "PMID",
-   "value": "40683981"
-  }
- ],
- "keywords": "Regeneration, Inflammation, Dental pulp, Transcriptomics, Autoencoders",
- "isAccessibleForFree": true,
- "license": "cc by-nc-nd",
- "abstract": "Pulpal inflammation and regeneration are crucial for enhancing endodontic treatment outcomes. Transcriptomic studies highlight the involvement of proinflammatory cytokines, NF-κB signaling, and stem cell activity. This study employs a generative AI approach to predict and reconstruct hub genes associated with these processes, providing insights into biological mechanisms and potential therapeutic targets. Differential gene expression analysis was performed on data from the accession number GSE255672 using the GEO2R tool and Cytoscape, a bioinformatics software platform. A protein-protein interaction network was constructed using gene ontology annotations to identify key genes and subnetworks. CytoHubba, a Cytoscape plugin, was used to pinpoint hub genes using the Maximal Clique Centrality method. The Dataset was normalized, cleaned, and categorized into hub and non-hub genes. The data was then split into 80% training and 20% test sets for analysis using autoencoders. Autoencoders, which reduce complex data into simplified feature sets, were employed to compress the data for classifier training. An autoencoder-based model was trained using the preprocessed dataset, demonstrating moderate predictive performance with an accuracy of 76.92%, a precision-recall AUC of 0.9214, and a ROC AUC of 0.7333. The model performed well, achieving good predictive accuracy. The autoencoder achieved an accuracy rate of 76.92%, indicating a balanced performance between precision and recall. The model exhibited strong performance in identifying positive cases, with an area under the precision-recall curve of 0.9214. While the model demonstrated a moderate correlation between predicted and actual classifications, there remains room for further optimization. This study demonstrates the potential utility of autoencoders in predicting hub genes involved in pulpal inflammation and regeneration. These findings aim to support personalized strategies for improving pulpal health.",
- "dateModified": "2026-12-24"
-}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Prediction of hub genes in pulpal inflammation and regeneration using autoencoders and a generative AI approac", "name": "Prediction of hub genes in pulpal inflammation and regeneration using autoencoders and a generative AI approach", "author": [{"@type": "Person", "name": "Pradeep K. Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}, {"@type": "Person", "name": "Jogikalmat Krithikadatta"}, {"@type": "Person", "name": "Prabhu M. Natarajan"}, {"@type": "Person", "name": "Carlos M. Ardila"}], "datePublished": "2025-07-19", "isPartOf": {"@type": "Periodical", "name": "Scientific reports", "issn": "2045-2322"}, "url": "https://pkr2180.github.io/publications/prediction-of-hub-genes-in-pulpal-inflammation-and-regeneration-using/", "sameAs": "https://doi.org/10.1038/s41598-025-12074-8", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1038/s41598-025-12074-8"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "40683981"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC12276228"}], "keywords": "Regeneration, Inflammation, Dental pulp, Transcriptomics, Autoencoders", "isAccessibleForFree": true, "license": "CC BY-NC-ND", "abstract": "Pulpal inflammation and regeneration are crucial for enhancing endodontic treatment outcomes. Transcriptomic studies highlight the involvement of proinflammatory cytokines, NF-κB signaling, and stem cell activity. This study employs a generative AI approach to predict and reconstruct hub genes associated with these processes, providing insights into biological mechanisms and potential therapeutic targets. Differential gene expression analysis was performed on data from the accession number GSE255672 using the GEO2R tool and Cytoscape, a bioinformatics software platform. A protein-protein interaction network was constructed using gene ontology annotations to identify key genes and subnetworks. CytoHubba, a Cytoscape plugin, was used to pinpoint hub genes using the Maximal Clique Centrality method. The Dataset was normalized, cleaned, and categorized into hub and non-hub genes. The data was then split into 80% training and 20% test sets for analysis using autoencoders. Autoencoders, which reduce complex data into simplified feature sets, were employed to compress the data for classifier training. An autoencoder-based model was trained using the preprocessed dataset, demonstrating moderate predictive performance with an accuracy of 76.92%, a precision-recall AUC of 0.9214, and a ROC AUC of 0.7333. The model performed well, achieving good predictive accuracy. The autoencoder achieved an accuracy rate of 76.92%, indicating a balanced performance between precision and recall. The model exhibited strong performance in identifying positive cases, with an area under the precision-recall curve of 0.9214. While the model demonstrated a moderate correlation between predicted and actual classifications, there remains room for further optimization. This study demonstrates the potential utility of autoencoders in predicting hub genes involved in pulpal inflammation and regeneration. These findings aim to support personalized strategies for improving pulpal health."}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
 <h1>Prediction of hub genes in pulpal inflammation and regeneration using autoencoders and a generative AI approach</h1>
-<dl class="bib"><dt>Authors</dt><dd>Yadalam PK, Krithikadatta J, Natarajan PM, Ardila CM</dd><dt>Journal and year</dt><dd>Scientific reports 2025 15(1):26225</dd><dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41598-025-12074-8">https://doi.org/10.1038/s41598-025-12074-8</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/40683981/">PMID 40683981</a> &middot; <a href="https://europepmc.org/article/PMC/PMC12276228">PMC12276228</a></dd><dt>Status</dt><dd>research-article, Journal Article &mdash; open access (cc by-nc-nd)</dd></dl>
+<dl class="bib">
+<dt>Authors</dt><dd>Pradeep K. Yadalam, Jogikalmat Krithikadatta, Prabhu M. Natarajan, Carlos M. Ardila</dd>
+<dt>Published in</dt><dd>Scientific reports 2025 15(1):26225</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41598-025-12074-8">https://doi.org/10.1038/s41598-025-12074-8</a></dd>
+<dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/40683981/">PubMed 40683981</a> &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12276228/">PMC12276228</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY-NC-ND</dd>
+<dt>Cited by</dt><dd>4 (OpenAlex)</dd>
+</dl>
 <h2>Abstract</h2>
 <p>Pulpal inflammation and regeneration are crucial for enhancing endodontic treatment outcomes. Transcriptomic studies highlight the involvement of proinflammatory cytokines, NF-κB signaling, and stem cell activity. This study employs a generative AI approach to predict and reconstruct hub genes associated with these processes, providing insights into biological mechanisms and potential therapeutic targets. Differential gene expression analysis was performed on data from the accession number GSE255672 using the GEO2R tool and Cytoscape, a bioinformatics software platform. A protein-protein interaction network was constructed using gene ontology annotations to identify key genes and subnetworks. CytoHubba, a Cytoscape plugin, was used to pinpoint hub genes using the Maximal Clique Centrality method. The Dataset was normalized, cleaned, and categorized into hub and non-hub genes. The data was then split into 80% training and 20% test sets for analysis using autoencoders. Autoencoders, which reduce complex data into simplified feature sets, were employed to compress the data for classifier training. An autoencoder-based model was trained using the preprocessed dataset, demonstrating moderate predictive performance with an accuracy of 76.92%, a precision-recall AUC of 0.9214, and a ROC AUC of 0.7333. The model performed well, achieving good predictive accuracy. The autoencoder achieved an accuracy rate of 76.92%, indicating a balanced performance between precision and recall. The model exhibited strong performance in identifying positive cases, with an area under the precision-recall curve of 0.9214. While the model demonstrated a moderate correlation between predicted and actual classifications, there remains room for further optimization. This study demonstrates the potential utility of autoencoders in predicting hub genes involved in pulpal inflammation and regeneration. These findings aim to support personalized strategies for improving pulpal health.</p>
-<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
-<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/prediction-of-hub-genes-in-pulpal-inflammation-and-regeneration-using.md</code> and rebuild.</div>
-<h2>Keywords</h2>
-<p>Author keywords: <a class="tag" href="/publications/#kw-regeneration">Regeneration</a> <a class="tag" href="/publications/#kw-inflammation">Inflammation</a> <a class="tag" href="/publications/#kw-dental-pulp">Dental pulp</a> <a class="tag" href="/publications/#kw-transcriptomics">Transcriptomics</a> <a class="tag" href="/publications/#kw-autoencoders">Autoencoders</a></p>
-<p class="meta">MeSH terms assigned by the National Library of Medicine: Dental Pulp, Humans, Pulpitis, Inflammation, Gene Expression Profiling, Computational Biology, Regeneration, Software, Gene Regulatory Networks, Transcriptome, Protein Interaction Maps, Gene Ontology, Generative Artificial Intelligence, Autoencoder.</p>
-<h2>Materials and citation</h2>
-<ul><li><a href="https://doi.org/10.1038/s41598-025-12074-8">Publisher version of record (DOI)</a></li><li><a href="https://doi.org/10.1038/s41598-025-12074-8">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC12276228">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC12276228?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
-<h3>Cite this work</h3>
-<pre>@article{pk2025_40683981,
-  author = {Yadalam PK and Krithikadatta J and Natarajan PM and Ardila CM},
+<h2>Keywords</h2><p><a class="tag" href="/keywords/#kw-regeneration">Regeneration</a> <a class="tag" href="/keywords/#kw-inflammation">Inflammation</a> <a class="tag" href="/keywords/#kw-dental-pulp">Dental pulp</a> <a class="tag" href="/keywords/#kw-transcriptomics">Transcriptomics</a> <a class="tag" href="/keywords/#kw-autoencoders">Autoencoders</a></p>
+<p class="meta">MeSH terms: Dental Pulp, Humans, Pulpitis, Inflammation, Gene Expression Profiling, Computational Biology, Regeneration, Software, Gene Regulatory Networks, Transcriptome, Protein Interaction Maps, Gene Ontology, Generative Artificial Intelligence, Autoencoder</p>
+<p class="meta">Topics (OpenAlex): pulpitis, dental pulp regeneration, hub genes, autoencoder, protein-protein interaction network, gene expression, inflammatory cytokines, NF-κB signaling, stem cells, endodontics</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a></p>
+<h2>Full text</h2><ul><li><a href="https://doi.org/10.1038/s41598-025-12074-8">DOI</a></li><li><a href="https://europepmc.org/articles/PMC12276228">Europe_PMC</a></li><li><a href="https://europepmc.org/articles/PMC12276228?pdf=render">Europe_PMC</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Pradeep K. Yadalam, Jogikalmat Krithikadatta, Prabhu M. Natarajan, Carlos M. Ardila. Prediction of hub genes in pulpal inflammation and regeneration using autoencoders and a generative AI approach. Scientific reports. 2025;15(1):26225. https://doi.org/10.1038/s41598-025-12074-8</p>
+<pre>@article{yadalam2025_40683981,
+  author = {Pradeep K. Yadalam and Jogikalmat Krithikadatta and Prabhu M. Natarajan and Carlos M. Ardila},
   title = {Prediction of hub genes in pulpal inflammation and regeneration using autoencoders and a generative AI approach},
   journal = {Scientific reports},
   year = {2025},
@@ -138,17 +105,12 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
   issn = {2045-2322},
 }
 </pre>
-<p><a href="/publications/prediction-of-hub-genes-in-pulpal-inflammation-and-regeneration-using/citation.bib">BibTeX file</a> &middot; <a href="/publications/prediction-of-hub-genes-in-pulpal-inflammation-and-regeneration-using/citation.ris">RIS file</a></p>
-<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a></p>
-<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+<p><a href="/publications/prediction-of-hub-genes-in-pulpal-inflammation-and-regeneration-using/citation.bib">BibTeX</a> &middot; <a href="/publications/prediction-of-hub-genes-in-pulpal-inflammation-and-regeneration-using/citation.ris">RIS</a></p>
 </main>
 <footer class="site"><div class="wrap">
 <p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
 ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
-<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
-required to read any page. This site carries no hidden text and no text addressed to
-automated readers.</p>
-<p><a href="/api/publications.json">JSON</a> &middot;
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
 <a href="/api/publications.csv">CSV</a> &middot;
 <a href="/publications.bib">BibTeX</a> &middot;
 <a href="/sitemap.xml">Sitemap</a> &middot;

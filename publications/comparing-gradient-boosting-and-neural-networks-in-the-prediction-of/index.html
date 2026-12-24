@@ -14,14 +14,22 @@ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Aria
 .wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 header.site{border-bottom:1px solid var(--line);background:#fafbfc}
 header.site .wrap{padding:1rem 1.25rem}
-nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
 h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
 a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.05rem;color:var(--mut)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
 table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4f6f8;font-weight:600}
@@ -45,11 +53,11 @@ code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
 pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
 </style>
 <meta name="citation_title" content="Comparing gradient boosting and neural networks in the prediction of intersecting genes in gingival epithelial immunity">
-<meta name="citation_author" content="Ardila CM">
-<meta name="citation_author" content="Anegundi RV">
-<meta name="citation_author" content="Puttu G">
-<meta name="citation_author" content="Ayyachamy S">
-<meta name="citation_author" content="Yadalam PK">
+<meta name="citation_author" content="Carlos Martin Ardila">
+<meta name="citation_author" content="Raghavendra Vamsi Anegundi">
+<meta name="citation_author" content="Ganesh Puttu">
+<meta name="citation_author" content="Swarnambiga Ayyachamy">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
 <meta name="citation_journal_title" content="Journal of Indian Society of Periodontology">
 <meta name="citation_journal_abbrev" content="J Indian Soc Periodontol">
 <meta name="citation_issn" content="0972-124X">
@@ -63,64 +71,20 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/comparing-gradient-boosting-and-neural-networks-in-the-prediction-of/">
 <meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC13046349?pdf=render">
 <meta name="citation_abstract" content="Background: The gingival epithelium serves as the primary immune barrier against microbial invasion. Disruption contributes to chronic inflammation and the development of periodontitis. Understanding the gene interactions that regulate epithelial immunity is vital for effective diagnostics and treatment. Machine learning predicts key genes from differential and co-expression analyses, providing new insights into immune regulation. This study compares gradient boosting (GB) and neural network (NN) models in predicting genes involved in gingival epithelial immunity. Materials and methods: Differential gene expression was analyzed using the iDEP web tool on the NCBI GEO dataset (GSE243173), which included samples from healthy, periodontitis, and LAD1 periodontitis subjects. Weighted gene co-expression network analysis (WGCNA) identified gene modules that were correlated with specific phenotypes. Intersecting genes from differential expression and WGCNA were preprocessed and classified using GB and NN models in the Orange platform. Model performance was evaluated using accuracy, precision, recall, specificity, F1 score, and AUC metrics to assess the predictive efficacy of gingival epithelial immune gene clusters. Results: The NN model outperformed GB in predicting clustered genes, accurately identifying positive and negative samples. It achieved an area under the curve (AUC) of 0.987, a classification accuracy of 0.958, an F1 score of 0.958, a precision of 0.963, a recall of 0.958, and a specificity of 0.979. These results demonstrate the potential of NN in identifying intersecting genes involved in gingival epithelial immunity. Conclusions: The NN model&#x27;s superior performance suggests its potential in genomic studies, particularly in identifying genes involved in immune responses. Further optimization and validation are necessary to fully explore its capabilities.">
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@type": "ScholarlyArticle",
- "headline": "Comparing gradient boosting and neural networks in the prediction of intersecting genes in gingival epithelial immunity",
- "name": "Comparing gradient boosting and neural networks in the prediction of intersecting genes in gingival epithelial immunity",
- "author": [
-  {
-   "@type": "Person",
-   "name": "Ardila CM"
-  },
-  {
-   "@type": "Person",
-   "name": "Anegundi RV"
-  },
-  {
-   "@type": "Person",
-   "name": "Puttu G"
-  },
-  {
-   "@type": "Person",
-   "name": "Ayyachamy S"
-  },
-  {
-   "@type": "Person",
-   "name": "Yadalam PK"
-  }
- ],
- "datePublished": "2025-11-01",
- "isPartOf": {
-  "@type": "Periodical",
-  "name": "Journal of Indian Society of Periodontology"
- },
- "url": "https://pkr2180.github.io/publications/comparing-gradient-boosting-and-neural-networks-in-the-prediction-of/",
- "sameAs": "https://doi.org/10.4103/jisp.jisp_369_24",
- "identifier": [
-  {
-   "@type": "PropertyValue",
-   "propertyID": "DOI",
-   "value": "10.4103/jisp.jisp_369_24"
-  },
-  {
-   "@type": "PropertyValue",
-   "propertyID": "PMID",
-   "value": "41940202"
-  }
- ],
- "keywords": "Neural networks, Immunity, Gingival Epithelium, Gradient Boosting, Weighted Gene Co-expression Network Analysis",
- "isAccessibleForFree": true,
- "license": "cc by-nc-sa",
- "abstract": "Background: The gingival epithelium serves as the primary immune barrier against microbial invasion. Disruption contributes to chronic inflammation and the development of periodontitis. Understanding the gene interactions that regulate epithelial immunity is vital for effective diagnostics and treatment. Machine learning predicts key genes from differential and co-expression analyses, providing new insights into immune regulation. This study compares gradient boosting (GB) and neural network (NN) models in predicting genes involved in gingival epithelial immunity. Materials and methods: Differential gene expression was analyzed using the iDEP web tool on the NCBI GEO dataset (GSE243173), which included samples from healthy, periodontitis, and LAD1 periodontitis subjects. Weighted gene co-expression network analysis (WGCNA) identified gene modules that were correlated with specific phenotypes. Intersecting genes from differential expression and WGCNA were preprocessed and classified using GB and NN models in the Orange platform. Model performance was evaluated using accuracy, precision, recall, specificity, F1 score, and AUC metrics to assess the predictive efficacy of gingival epithelial immune gene clusters. Results: The NN model outperformed GB in predicting clustered genes, accurately identifying positive and negative samples. It achieved an area under the curve (AUC) of 0.987, a classification accuracy of 0.958, an F1 score of 0.958, a precision of 0.963, a recall of 0.958, and a specificity of 0.979. These results demonstrate the potential of NN in identifying intersecting genes involved in gingival epithelial immunity. Conclusions: The NN model's superior performance suggests its potential in genomic studies, particularly in identifying genes involved in immune responses. Further optimization and validation are necessary to fully explore its capabilities.",
- "dateModified": "2026-12-24"
-}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Comparing gradient boosting and neural networks in the prediction of intersecting genes in gingival epithelial", "name": "Comparing gradient boosting and neural networks in the prediction of intersecting genes in gingival epithelial immunity", "author": [{"@type": "Person", "name": "Carlos Martin Ardila"}, {"@type": "Person", "name": "Raghavendra Vamsi Anegundi"}, {"@type": "Person", "name": "Ganesh Puttu"}, {"@type": "Person", "name": "Swarnambiga Ayyachamy"}, {"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}], "datePublished": "2025-11-01", "isPartOf": {"@type": "Periodical", "name": "Journal of Indian Society of Periodontology", "issn": "0972-124X"}, "url": "https://pkr2180.github.io/publications/comparing-gradient-boosting-and-neural-networks-in-the-prediction-of/", "sameAs": "https://doi.org/10.4103/jisp.jisp_369_24", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.4103/jisp.jisp_369_24"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "41940202"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC13046349"}], "keywords": "Neural networks, Immunity, Gingival Epithelium, Gradient Boosting, Weighted Gene Co-expression Network Analysis", "isAccessibleForFree": true, "license": "CC BY-NC-SA", "abstract": "Background: The gingival epithelium serves as the primary immune barrier against microbial invasion. Disruption contributes to chronic inflammation and the development of periodontitis. Understanding the gene interactions that regulate epithelial immunity is vital for effective diagnostics and treatment. Machine learning predicts key genes from differential and co-expression analyses, providing new insights into immune regulation. This study compares gradient boosting (GB) and neural network (NN) models in predicting genes involved in gingival epithelial immunity. Materials and methods: Differential gene expression was analyzed using the iDEP web tool on the NCBI GEO dataset (GSE243173), which included samples from healthy, periodontitis, and LAD1 periodontitis subjects. Weighted gene co-expression network analysis (WGCNA) identified gene modules that were correlated with specific phenotypes. Intersecting genes from differential expression and WGCNA were preprocessed and classified using GB and NN models in the Orange platform. Model performance was evaluated using accuracy, precision, recall, specificity, F1 score, and AUC metrics to assess the predictive efficacy of gingival epithelial immune gene clusters. Results: The NN model outperformed GB in predicting clustered genes, accurately identifying positive and negative samples. It achieved an area under the curve (AUC) of 0.987, a classification accuracy of 0.958, an F1 score of 0.958, a precision of 0.963, a recall of 0.958, and a specificity of 0.979. These results demonstrate the potential of NN in identifying intersecting genes involved in gingival epithelial immunity. Conclusions: The NN model's superior performance suggests its potential in genomic studies, particularly in identifying genes involved in immune responses. Further optimization and validation are necessary to fully explore its capabilities."}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
 <h1>Comparing gradient boosting and neural networks in the prediction of intersecting genes in gingival epithelial immunity</h1>
-<dl class="bib"><dt>Authors</dt><dd>Ardila CM, Anegundi RV, Puttu G, Ayyachamy S, Yadalam PK</dd><dt>Journal and year</dt><dd>Journal of Indian Society of Periodontology 2025 29(6):618-626</dd><dt>DOI</dt><dd><a href="https://doi.org/10.4103/jisp.jisp_369_24">https://doi.org/10.4103/jisp.jisp_369_24</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/41940202/">PMID 41940202</a> &middot; <a href="https://europepmc.org/article/PMC/PMC13046349">PMC13046349</a></dd><dt>Status</dt><dd>research-article, Journal Article &mdash; open access (cc by-nc-sa)</dd><dt>Cited by</dt><dd>1 (Europe PMC, read 2026-12-24)</dd></dl>
+<dl class="bib">
+<dt>Authors</dt><dd>Carlos Martin Ardila, Raghavendra Vamsi Anegundi, Ganesh Puttu, Swarnambiga Ayyachamy, Pradeep Kumar Yadalam</dd>
+<dt>Published in</dt><dd>Journal of Indian Society of Periodontology 2025 29(6):618-626</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.4103/jisp.jisp_369_24">https://doi.org/10.4103/jisp.jisp_369_24</a></dd>
+<dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/41940202/">PubMed 41940202</a> &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13046349/">PMC13046349</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY-NC-SA</dd>
+<dt>Cited by</dt><dd>1 (OpenAlex), 1 (Europe PMC)</dd>
+</dl>
 <h2>Abstract</h2>
 <h3>Background</h3>
 <p>The gingival epithelium serves as the primary immune barrier against microbial invasion. Disruption contributes to chronic inflammation and the development of periodontitis. Understanding the gene interactions that regulate epithelial immunity is vital for effective diagnostics and treatment. Machine learning predicts key genes from differential and co-expression analyses, providing new insights into immune regulation. This study compares gradient boosting (GB) and neural network (NN) models in predicting genes involved in gingival epithelial immunity.</p>
@@ -130,15 +94,14 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <p>The NN model outperformed GB in predicting clustered genes, accurately identifying positive and negative samples. It achieved an area under the curve (AUC) of 0.987, a classification accuracy of 0.958, an F1 score of 0.958, a precision of 0.963, a recall of 0.958, and a specificity of 0.979. These results demonstrate the potential of NN in identifying intersecting genes involved in gingival epithelial immunity.</p>
 <h3>Conclusions</h3>
 <p>The NN model&#x27;s superior performance suggests its potential in genomic studies, particularly in identifying genes involved in immune responses. Further optimization and validation are necessary to fully explore its capabilities.</p>
-<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
-<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/comparing-gradient-boosting-and-neural-networks-in-the-prediction-of.md</code> and rebuild.</div>
-<h2>Keywords</h2>
-<p>Author keywords: <a class="tag" href="/publications/#kw-neural-networks">Neural networks</a> <a class="tag" href="/publications/#kw-immunity">Immunity</a> <a class="tag" href="/publications/#kw-gingival-epithelium">Gingival Epithelium</a> <a class="tag" href="/publications/#kw-gradient-boosting">Gradient Boosting</a> <a class="tag" href="/publications/#kw-weighted-gene-co-expression-network-analysis">Weighted Gene Co-expression Network Analysis</a></p>
-<h2>Materials and citation</h2>
-<ul><li><a href="https://doi.org/10.4103/jisp.jisp_369_24">Publisher version of record (DOI)</a></li><li><a href="https://doi.org/10.4103/jisp.jisp_369_24">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC13046349">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC13046349?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
-<h3>Cite this work</h3>
-<pre>@article{cm2025_41940202,
-  author = {Ardila CM and Anegundi RV and Puttu G and Ayyachamy S and Yadalam PK},
+<h2>Keywords</h2><p><a class="tag" href="/keywords/#kw-neural-networks">Neural networks</a> <a class="tag" href="/keywords/#kw-immunity">Immunity</a> <a class="tag" href="/keywords/#kw-gingival-epithelium">Gingival Epithelium</a> <a class="tag" href="/keywords/#kw-gradient-boosting">Gradient Boosting</a> <a class="tag" href="/keywords/#kw-weighted-gene-co-expression-network-analysis">Weighted Gene Co-expression Network Analysis</a></p>
+<p class="meta">Topics (OpenAlex): gingival epithelium, epithelial immunity, periodontitis, gene co-expression network, differential gene expression, artificial neural networks, gradient boosting, machine learning prediction, immune response genes</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a></p>
+<h2>Full text</h2><ul><li><a href="https://doi.org/10.4103/jisp.jisp_369_24">DOI</a></li><li><a href="https://europepmc.org/articles/PMC13046349">Europe_PMC</a></li><li><a href="https://europepmc.org/articles/PMC13046349?pdf=render">Europe_PMC</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Carlos Martin Ardila, Raghavendra Vamsi Anegundi, Ganesh Puttu, Swarnambiga Ayyachamy, Pradeep Kumar Yadalam. Comparing gradient boosting and neural networks in the prediction of intersecting genes in gingival epithelial immunity. Journal of Indian Society of Periodontology. 2025;29(6):618-626. https://doi.org/10.4103/jisp.jisp_369_24</p>
+<pre>@article{ardila2025_41940202,
+  author = {Carlos Martin Ardila and Raghavendra Vamsi Anegundi and Ganesh Puttu and Swarnambiga Ayyachamy and Pradeep Kumar Yadalam},
   title = {Comparing gradient boosting and neural networks in the prediction of intersecting genes in gingival epithelial immunity},
   journal = {Journal of Indian Society of Periodontology},
   year = {2025},
@@ -150,17 +113,12 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
   issn = {0972-124X},
 }
 </pre>
-<p><a href="/publications/comparing-gradient-boosting-and-neural-networks-in-the-prediction-of/citation.bib">BibTeX file</a> &middot; <a href="/publications/comparing-gradient-boosting-and-neural-networks-in-the-prediction-of/citation.ris">RIS file</a></p>
-<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a></p>
-<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+<p><a href="/publications/comparing-gradient-boosting-and-neural-networks-in-the-prediction-of/citation.bib">BibTeX</a> &middot; <a href="/publications/comparing-gradient-boosting-and-neural-networks-in-the-prediction-of/citation.ris">RIS</a></p>
 </main>
 <footer class="site"><div class="wrap">
 <p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
 ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
-<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
-required to read any page. This site carries no hidden text and no text addressed to
-automated readers.</p>
-<p><a href="/api/publications.json">JSON</a> &middot;
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
 <a href="/api/publications.csv">CSV</a> &middot;
 <a href="/publications.bib">BibTeX</a> &middot;
 <a href="/sitemap.xml">Sitemap</a> &middot;

@@ -14,14 +14,22 @@ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Aria
 .wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 header.site{border-bottom:1px solid var(--line);background:#fafbfc}
 header.site .wrap{padding:1rem 1.25rem}
-nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
 h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
 a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.05rem;color:var(--mut)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
 table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4f6f8;font-weight:600}
@@ -45,15 +53,15 @@ code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
 pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
 </style>
 <meta name="citation_title" content="Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE">
-<meta name="citation_author" content="Yuwanati M">
-<meta name="citation_author" content="Thiyagarajan S">
-<meta name="citation_author" content="Ealla KKR">
-<meta name="citation_author" content="Jain Y">
-<meta name="citation_author" content="Yadalam PK">
-<meta name="citation_author" content="Mullainathan SM">
-<meta name="citation_author" content="Nanda A">
-<meta name="citation_author" content="Sahoo S">
-<meta name="citation_author" content="Uti DE">
+<meta name="citation_author" content="Monal Yuwanati">
+<meta name="citation_author" content="Santhanamari Thiyagarajan">
+<meta name="citation_author" content="Kranti Kiran Reddy Ealla">
+<meta name="citation_author" content="Yash Jain">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_author" content="Senthil Murugan Mullainathan">
+<meta name="citation_author" content="Anima Nanda">
+<meta name="citation_author" content="Samir Sahoo">
+<meta name="citation_author" content="Daniel Ejim Uti">
 <meta name="citation_journal_title" content="PloS one">
 <meta name="citation_journal_abbrev" content="PLoS One">
 <meta name="citation_issn" content="1932-6203">
@@ -66,79 +74,20 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/">
 <meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC12225800?pdf=render">
 <meta name="citation_abstract" content="Background: The present study evaluates the effectiveness of Graph Attention Networks (GAT) and GraphSAGE in predicting drug-gene interactions for glucocorticoids in oral squamous cell carcinoma, thereby aiding in developing better treatment strategies. Materials and methods: We utilized a curated dataset containing known drug-gene interactions and corresponding molecular profiles. Both GAT and GraphSAGE were implemented to model the biological networks of drug-gene relationships. Experiments were conducted to evaluate each model&#x27;s performance using accuracy, precision, recall, and F1-score metrics. Results: The network analysis details 174 nodes and 409 edges with a sparse structure, moderate connectivity, and low clustering, indicating a diverse node connection. The analysis confirms a fully connected network with efficient computation time. In comparing models, GraphSAGE outperforms GAT with higher accuracy (0.949 vs. 0.947), better macro-averaged F1 score (0.275 vs. 0.195), and higher AUC-ROC (0.780 vs. 0.514), suggesting stronger class-distinction capabilities. Both models achieve high accuracy, but GraphSAGE&#x27;s superior scores in F1 and AUC-ROC indicate a more effective balance in precision and recall. The results demonstrated that both GAT and GraphSAGE effectively predicted drug-gene associations. However, GAT outperformed GraphSAGE, achieving higher accuracy and F1 scores in identifying relevant glucocorticoid interactions in the context of OSCC. Conclusion: Our findings highlight the efficacy of advanced graph-based methodologies in elucidating drug interactions in OSCC. GAT, in particular, shows promise for accurately predicting drug-gene associations, which may facilitate personalized therapeutic approaches. Future research will focus on enhancing these models and exploring additional drug compounds to understand their applicability in OSCC treatment.">
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@type": "ScholarlyArticle",
- "headline": "Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE",
- "name": "Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE",
- "author": [
-  {
-   "@type": "Person",
-   "name": "Yuwanati M"
-  },
-  {
-   "@type": "Person",
-   "name": "Thiyagarajan S"
-  },
-  {
-   "@type": "Person",
-   "name": "Ealla KKR"
-  },
-  {
-   "@type": "Person",
-   "name": "Jain Y"
-  },
-  {
-   "@type": "Person",
-   "name": "Yadalam PK"
-  },
-  {
-   "@type": "Person",
-   "name": "Mullainathan SM"
-  },
-  {
-   "@type": "Person",
-   "name": "Nanda A"
-  },
-  {
-   "@type": "Person",
-   "name": "Sahoo S"
-  },
-  {
-   "@type": "Person",
-   "name": "Uti DE"
-  }
- ],
- "datePublished": "2025-07-03",
- "isPartOf": {
-  "@type": "Periodical",
-  "name": "PloS one"
- },
- "url": "https://pkr2180.github.io/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/",
- "sameAs": "https://doi.org/10.1371/journal.pone.0327619",
- "identifier": [
-  {
-   "@type": "PropertyValue",
-   "propertyID": "DOI",
-   "value": "10.1371/journal.pone.0327619"
-  },
-  {
-   "@type": "PropertyValue",
-   "propertyID": "PMID",
-   "value": "40608705"
-  }
- ],
- "isAccessibleForFree": true,
- "license": "cc by",
- "abstract": "Background: The present study evaluates the effectiveness of Graph Attention Networks (GAT) and GraphSAGE in predicting drug-gene interactions for glucocorticoids in oral squamous cell carcinoma, thereby aiding in developing better treatment strategies. Materials and methods: We utilized a curated dataset containing known drug-gene interactions and corresponding molecular profiles. Both GAT and GraphSAGE were implemented to model the biological networks of drug-gene relationships. Experiments were conducted to evaluate each model's performance using accuracy, precision, recall, and F1-score metrics. Results: The network analysis details 174 nodes and 409 edges with a sparse structure, moderate connectivity, and low clustering, indicating a diverse node connection. The analysis confirms a fully connected network with efficient computation time. In comparing models, GraphSAGE outperforms GAT with higher accuracy (0.949 vs. 0.947), better macro-averaged F1 score (0.275 vs. 0.195), and higher AUC-ROC (0.780 vs. 0.514), suggesting stronger class-distinction capabilities. Both models achieve high accuracy, but GraphSAGE's superior scores in F1 and AUC-ROC indicate a more effective balance in precision and recall. The results demonstrated that both GAT and GraphSAGE effectively predicted drug-gene associations. However, GAT outperformed GraphSAGE, achieving higher accuracy and F1 scores in identifying relevant glucocorticoid interactions in the context of OSCC. Conclusion: Our findings highlight the efficacy of advanced graph-based methodologies in elucidating drug interactions in OSCC. GAT, in particular, shows promise for accurately predicting drug-gene associations, which may facilitate personalized therapeutic approaches. Future research will focus on enhancing these models and exploring additional drug compounds to understand their applicability in OSCC treatment.",
- "dateModified": "2026-12-24"
-}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinom", "name": "Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE", "author": [{"@type": "Person", "name": "Monal Yuwanati"}, {"@type": "Person", "name": "Santhanamari Thiyagarajan"}, {"@type": "Person", "name": "Kranti Kiran Reddy Ealla"}, {"@type": "Person", "name": "Yash Jain"}, {"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}, {"@type": "Person", "name": "Senthil Murugan Mullainathan"}, {"@type": "Person", "name": "Anima Nanda"}, {"@type": "Person", "name": "Samir Sahoo"}, {"@type": "Person", "name": "Daniel Ejim Uti"}], "datePublished": "2025-07-03", "isPartOf": {"@type": "Periodical", "name": "PloS one", "issn": "1932-6203"}, "url": "https://pkr2180.github.io/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/", "sameAs": "https://doi.org/10.1371/journal.pone.0327619", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1371/journal.pone.0327619"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "40608705"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC12225800"}], "keywords": "graph attention networks, GraphSAGE, drug-gene interactions, glucocorticoids, oral squamous cell carcinoma, drug repurposing, graph neural networks, precision oncology, biological network analysis", "isAccessibleForFree": true, "license": "CC BY", "abstract": "Background: The present study evaluates the effectiveness of Graph Attention Networks (GAT) and GraphSAGE in predicting drug-gene interactions for glucocorticoids in oral squamous cell carcinoma, thereby aiding in developing better treatment strategies. Materials and methods: We utilized a curated dataset containing known drug-gene interactions and corresponding molecular profiles. Both GAT and GraphSAGE were implemented to model the biological networks of drug-gene relationships. Experiments were conducted to evaluate each model's performance using accuracy, precision, recall, and F1-score metrics. Results: The network analysis details 174 nodes and 409 edges with a sparse structure, moderate connectivity, and low clustering, indicating a diverse node connection. The analysis confirms a fully connected network with efficient computation time. In comparing models, GraphSAGE outperforms GAT with higher accuracy (0.949 vs. 0.947), better macro-averaged F1 score (0.275 vs. 0.195), and higher AUC-ROC (0.780 vs. 0.514), suggesting stronger class-distinction capabilities. Both models achieve high accuracy, but GraphSAGE's superior scores in F1 and AUC-ROC indicate a more effective balance in precision and recall. The results demonstrated that both GAT and GraphSAGE effectively predicted drug-gene associations. However, GAT outperformed GraphSAGE, achieving higher accuracy and F1 scores in identifying relevant glucocorticoid interactions in the context of OSCC. Conclusion: Our findings highlight the efficacy of advanced graph-based methodologies in elucidating drug interactions in OSCC. GAT, in particular, shows promise for accurately predicting drug-gene associations, which may facilitate personalized therapeutic approaches. Future research will focus on enhancing these models and exploring additional drug compounds to understand their applicability in OSCC treatment."}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
 <h1>Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE</h1>
-<dl class="bib"><dt>Authors</dt><dd>Yuwanati M, Thiyagarajan S, Ealla KKR, Jain Y, Yadalam PK, Mullainathan SM, Nanda A, Sahoo S, Uti DE</dd><dt>Journal and year</dt><dd>PloS one 2025 20(7):e0327619</dd><dt>DOI</dt><dd><a href="https://doi.org/10.1371/journal.pone.0327619">https://doi.org/10.1371/journal.pone.0327619</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/40608705/">PMID 40608705</a> &middot; <a href="https://europepmc.org/article/PMC/PMC12225800">PMC12225800</a></dd><dt>Status</dt><dd>Comparative Study, research-article, Journal Article &mdash; open access (cc by)</dd></dl>
+<dl class="bib">
+<dt>Authors</dt><dd>Monal Yuwanati, Santhanamari Thiyagarajan, Kranti Kiran Reddy Ealla, Yash Jain, Pradeep Kumar Yadalam, Senthil Murugan Mullainathan, Anima Nanda, Samir Sahoo, Daniel Ejim Uti</dd>
+<dt>Published in</dt><dd>PloS one 2025 20(7):e0327619</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.1371/journal.pone.0327619">https://doi.org/10.1371/journal.pone.0327619</a></dd>
+<dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/40608705/">PubMed 40608705</a> &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12225800/">PMC12225800</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY</dd>
+<dt>Cited by</dt><dd>2 (OpenAlex)</dd>
+</dl>
 <h2>Abstract</h2>
 <h3>Background</h3>
 <p>The present study evaluates the effectiveness of Graph Attention Networks (GAT) and GraphSAGE in predicting drug-gene interactions for glucocorticoids in oral squamous cell carcinoma, thereby aiding in developing better treatment strategies.</p>
@@ -148,15 +97,14 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <p>The network analysis details 174 nodes and 409 edges with a sparse structure, moderate connectivity, and low clustering, indicating a diverse node connection. The analysis confirms a fully connected network with efficient computation time. In comparing models, GraphSAGE outperforms GAT with higher accuracy (0.949 vs. 0.947), better macro-averaged F1 score (0.275 vs. 0.195), and higher AUC-ROC (0.780 vs. 0.514), suggesting stronger class-distinction capabilities. Both models achieve high accuracy, but GraphSAGE&#x27;s superior scores in F1 and AUC-ROC indicate a more effective balance in precision and recall. The results demonstrated that both GAT and GraphSAGE effectively predicted drug-gene associations. However, GAT outperformed GraphSAGE, achieving higher accuracy and F1 scores in identifying relevant glucocorticoid interactions in the context of OSCC.</p>
 <h3>Conclusion</h3>
 <p>Our findings highlight the efficacy of advanced graph-based methodologies in elucidating drug interactions in OSCC. GAT, in particular, shows promise for accurately predicting drug-gene associations, which may facilitate personalized therapeutic approaches. Future research will focus on enhancing these models and exploring additional drug compounds to understand their applicability in OSCC treatment.</p>
-<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
-<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid.md</code> and rebuild.</div>
-<h2>Keywords</h2>
-<p class="meta">MeSH terms assigned by the National Library of Medicine: Humans, Carcinoma, Squamous Cell, Mouth Neoplasms, Glucocorticoids, Gene Regulatory Networks.</p>
-<h2>Materials and citation</h2>
-<ul><li><a href="https://doi.org/10.1371/journal.pone.0327619">Publisher version of record (DOI)</a></li><li><a href="https://doi.org/10.1371/journal.pone.0327619">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC12225800">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC12225800?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
-<h3>Cite this work</h3>
-<pre>@article{m2025_40608705,
-  author = {Yuwanati M and Thiyagarajan S and Ealla KKR and Jain Y and Yadalam PK and Mullainathan SM and Nanda A and Sahoo S and Uti DE},
+<p class="meta">MeSH terms: Humans, Carcinoma, Squamous Cell, Mouth Neoplasms, Glucocorticoids, Gene Regulatory Networks</p>
+<p class="meta">Topics (OpenAlex): graph attention networks, GraphSAGE, drug-gene interactions, glucocorticoids, oral squamous cell carcinoma, drug repurposing, graph neural networks, precision oncology, biological network analysis</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a> <a class="tag" href="/research/oral-oncology/">Oral cancer and oral potentially malignant disorders</a></p>
+<h2>Full text</h2><ul><li><a href="https://doi.org/10.1371/journal.pone.0327619">DOI</a></li><li><a href="https://europepmc.org/articles/PMC12225800">Europe_PMC</a></li><li><a href="https://europepmc.org/articles/PMC12225800?pdf=render">Europe_PMC</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Monal Yuwanati, Santhanamari Thiyagarajan, Kranti Kiran Reddy Ealla, Yash Jain, Pradeep Kumar Yadalam, Senthil Murugan Mullainathan et al. Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE. PloS one. 2025;20(7):e0327619. https://doi.org/10.1371/journal.pone.0327619</p>
+<pre>@article{yuwanati2025_40608705,
+  author = {Monal Yuwanati and Santhanamari Thiyagarajan and Kranti Kiran Reddy Ealla and Yash Jain and Pradeep Kumar Yadalam and Senthil Murugan Mullainathan and Anima Nanda and Samir Sahoo and Daniel Ejim Uti},
   title = {Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE},
   journal = {PloS one},
   year = {2025},
@@ -168,17 +116,12 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
   issn = {1932-6203},
 }
 </pre>
-<p><a href="/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/citation.bib">BibTeX file</a> &middot; <a href="/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/citation.ris">RIS file</a></p>
-<h2>Research themes</h2><p><a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a> <a class="tag" href="/research/oral-oncology/">Oral cancer and oral potentially malignant disorders</a></p>
-<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+<p><a href="/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/citation.bib">BibTeX</a> &middot; <a href="/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/citation.ris">RIS</a></p>
 </main>
 <footer class="site"><div class="wrap">
 <p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
 ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
-<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
-required to read any page. This site carries no hidden text and no text addressed to
-automated readers.</p>
-<p><a href="/api/publications.json">JSON</a> &middot;
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
 <a href="/api/publications.csv">CSV</a> &middot;
 <a href="/publications.bib">BibTeX</a> &middot;
 <a href="/sitemap.xml">Sitemap</a> &middot;

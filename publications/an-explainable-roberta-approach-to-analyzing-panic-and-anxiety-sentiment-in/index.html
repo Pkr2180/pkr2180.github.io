@@ -14,14 +14,22 @@ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Aria
 .wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 header.site{border-bottom:1px solid var(--line);background:#fafbfc}
 header.site .wrap{padding:1rem 1.25rem}
-nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
 h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
 a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.05rem;color:var(--mut)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
 table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4f6f8;font-weight:600}
@@ -45,10 +53,10 @@ code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
 pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
 </style>
 <meta name="citation_title" content="An explainable RoBERTa approach to analyzing panic and anxiety sentiment in oral health education YouTube comments">
-<meta name="citation_author" content="Yadalam PK">
-<meta name="citation_author" content="Thaha M">
-<meta name="citation_author" content="Natarajan PM">
-<meta name="citation_author" content="Ardila CM">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_author" content="Mohamed Thaha">
+<meta name="citation_author" content="Prabhu Manickam Natarajan">
+<meta name="citation_author" content="Carlos M. Ardila">
 <meta name="citation_journal_title" content="Scientific reports">
 <meta name="citation_journal_abbrev" content="Sci Rep">
 <meta name="citation_issn" content="2045-2322">
@@ -61,72 +69,31 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/an-explainable-roberta-approach-to-analyzing-panic-and-anxiety-sentiment-in/">
 <meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC12214889?pdf=render">
 <meta name="citation_abstract" content="Online videos are vital for health education and medical decision-making, but their comment sections often spread misinformation, causing anxiety and confusion. This study identifies stress-inducing comments in oral health education content, aiming to improve mental health outcomes, educational effectiveness, user experience, and scalability. This study uses RoBERTa, a state-of-the-art language model, to advance Natural Language Processing (NLP) research and enable real-time feedback in social media environments. The RoBERTa-base configuration, with 12 transformer blocks, attention heads, and a 50,265-token vocabulary, was fine-tuned using optimized hyperparameters. The workflow includes data ingestion, token normalization, special character handling, embedding generation, transformer encoding, classification head processing, output generation, and evaluation metrics. This framework aims to enhance online health education discourse and establish automated comment moderation systems. The RoBERTa model achieved 75.00% overall accuracy in classifying panic and anxiety-inducing comments, with 74.76% precision and 0.800 recall for positive cases. While the model performed well in identifying relevant comments, its accuracy in panic and informative categories requires improvement. This study demonstrates the potential of RoBERTa-based deep learning for classifying dental-related comments, providing clinical insights and identifying areas for refinement. Although the model shows promise in detecting anxiety-inducing content, further optimization is needed.">
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@type": "ScholarlyArticle",
- "headline": "An explainable RoBERTa approach to analyzing panic and anxiety sentiment in oral health education YouTube comments",
- "name": "An explainable RoBERTa approach to analyzing panic and anxiety sentiment in oral health education YouTube comments",
- "author": [
-  {
-   "@type": "Person",
-   "name": "Yadalam PK"
-  },
-  {
-   "@type": "Person",
-   "name": "Thaha M"
-  },
-  {
-   "@type": "Person",
-   "name": "Natarajan PM"
-  },
-  {
-   "@type": "Person",
-   "name": "Ardila CM"
-  }
- ],
- "datePublished": "2025-07-01",
- "isPartOf": {
-  "@type": "Periodical",
-  "name": "Scientific reports"
- },
- "url": "https://pkr2180.github.io/publications/an-explainable-roberta-approach-to-analyzing-panic-and-anxiety-sentiment-in/",
- "sameAs": "https://doi.org/10.1038/s41598-025-06560-2",
- "identifier": [
-  {
-   "@type": "PropertyValue",
-   "propertyID": "DOI",
-   "value": "10.1038/s41598-025-06560-2"
-  },
-  {
-   "@type": "PropertyValue",
-   "propertyID": "PMID",
-   "value": "40594864"
-  }
- ],
- "keywords": "Artificial intelligence, Education, Oral Health, Youtube, Roberta-based Approach",
- "isAccessibleForFree": true,
- "license": "cc by-nc-nd",
- "abstract": "Online videos are vital for health education and medical decision-making, but their comment sections often spread misinformation, causing anxiety and confusion. This study identifies stress-inducing comments in oral health education content, aiming to improve mental health outcomes, educational effectiveness, user experience, and scalability. This study uses RoBERTa, a state-of-the-art language model, to advance Natural Language Processing (NLP) research and enable real-time feedback in social media environments. The RoBERTa-base configuration, with 12 transformer blocks, attention heads, and a 50,265-token vocabulary, was fine-tuned using optimized hyperparameters. The workflow includes data ingestion, token normalization, special character handling, embedding generation, transformer encoding, classification head processing, output generation, and evaluation metrics. This framework aims to enhance online health education discourse and establish automated comment moderation systems. The RoBERTa model achieved 75.00% overall accuracy in classifying panic and anxiety-inducing comments, with 74.76% precision and 0.800 recall for positive cases. While the model performed well in identifying relevant comments, its accuracy in panic and informative categories requires improvement. This study demonstrates the potential of RoBERTa-based deep learning for classifying dental-related comments, providing clinical insights and identifying areas for refinement. Although the model shows promise in detecting anxiety-inducing content, further optimization is needed.",
- "dateModified": "2026-12-24"
-}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "An explainable RoBERTa approach to analyzing panic and anxiety sentiment in oral health education YouTube comm", "name": "An explainable RoBERTa approach to analyzing panic and anxiety sentiment in oral health education YouTube comments", "author": [{"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}, {"@type": "Person", "name": "Mohamed Thaha"}, {"@type": "Person", "name": "Prabhu Manickam Natarajan"}, {"@type": "Person", "name": "Carlos M. Ardila"}], "datePublished": "2025-07-01", "isPartOf": {"@type": "Periodical", "name": "Scientific reports", "issn": "2045-2322"}, "url": "https://pkr2180.github.io/publications/an-explainable-roberta-approach-to-analyzing-panic-and-anxiety-sentiment-in/", "sameAs": "https://doi.org/10.1038/s41598-025-06560-2", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1038/s41598-025-06560-2"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "40594864"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC12214889"}], "keywords": "Artificial intelligence, Education, Oral Health, Youtube, Roberta-based Approach", "isAccessibleForFree": true, "license": "CC BY-NC-ND", "abstract": "Online videos are vital for health education and medical decision-making, but their comment sections often spread misinformation, causing anxiety and confusion. This study identifies stress-inducing comments in oral health education content, aiming to improve mental health outcomes, educational effectiveness, user experience, and scalability. This study uses RoBERTa, a state-of-the-art language model, to advance Natural Language Processing (NLP) research and enable real-time feedback in social media environments. The RoBERTa-base configuration, with 12 transformer blocks, attention heads, and a 50,265-token vocabulary, was fine-tuned using optimized hyperparameters. The workflow includes data ingestion, token normalization, special character handling, embedding generation, transformer encoding, classification head processing, output generation, and evaluation metrics. This framework aims to enhance online health education discourse and establish automated comment moderation systems. The RoBERTa model achieved 75.00% overall accuracy in classifying panic and anxiety-inducing comments, with 74.76% precision and 0.800 recall for positive cases. While the model performed well in identifying relevant comments, its accuracy in panic and informative categories requires improvement. This study demonstrates the potential of RoBERTa-based deep learning for classifying dental-related comments, providing clinical insights and identifying areas for refinement. Although the model shows promise in detecting anxiety-inducing content, further optimization is needed."}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
 <h1>An explainable RoBERTa approach to analyzing panic and anxiety sentiment in oral health education YouTube comments</h1>
-<dl class="bib"><dt>Authors</dt><dd>Yadalam PK, Thaha M, Natarajan PM, Ardila CM</dd><dt>Journal and year</dt><dd>Scientific reports 2025 15(1):21737</dd><dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41598-025-06560-2">https://doi.org/10.1038/s41598-025-06560-2</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/40594864/">PMID 40594864</a> &middot; <a href="https://europepmc.org/article/PMC/PMC12214889">PMC12214889</a></dd><dt>Status</dt><dd>research-article, Journal Article &mdash; open access (cc by-nc-nd)</dd><dt>Cited by</dt><dd>2 (Europe PMC, read 2026-12-24)</dd></dl>
+<dl class="bib">
+<dt>Authors</dt><dd>Pradeep Kumar Yadalam, Mohamed Thaha, Prabhu Manickam Natarajan, Carlos M. Ardila</dd>
+<dt>Published in</dt><dd>Scientific reports 2025 15(1):21737</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41598-025-06560-2">https://doi.org/10.1038/s41598-025-06560-2</a></dd>
+<dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/40594864/">PubMed 40594864</a> &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12214889/">PMC12214889</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY-NC-ND</dd>
+<dt>Cited by</dt><dd>11 (OpenAlex), 2 (Europe PMC)</dd>
+</dl>
 <h2>Abstract</h2>
 <p>Online videos are vital for health education and medical decision-making, but their comment sections often spread misinformation, causing anxiety and confusion. This study identifies stress-inducing comments in oral health education content, aiming to improve mental health outcomes, educational effectiveness, user experience, and scalability. This study uses RoBERTa, a state-of-the-art language model, to advance Natural Language Processing (NLP) research and enable real-time feedback in social media environments. The RoBERTa-base configuration, with 12 transformer blocks, attention heads, and a 50,265-token vocabulary, was fine-tuned using optimized hyperparameters. The workflow includes data ingestion, token normalization, special character handling, embedding generation, transformer encoding, classification head processing, output generation, and evaluation metrics. This framework aims to enhance online health education discourse and establish automated comment moderation systems. The RoBERTa model achieved 75.00% overall accuracy in classifying panic and anxiety-inducing comments, with 74.76% precision and 0.800 recall for positive cases. While the model performed well in identifying relevant comments, its accuracy in panic and informative categories requires improvement. This study demonstrates the potential of RoBERTa-based deep learning for classifying dental-related comments, providing clinical insights and identifying areas for refinement. Although the model shows promise in detecting anxiety-inducing content, further optimization is needed.</p>
-<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
-<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/an-explainable-roberta-approach-to-analyzing-panic-and-anxiety-sentiment-in.md</code> and rebuild.</div>
-<h2>Keywords</h2>
-<p>Author keywords: <a class="tag" href="/publications/#kw-artificial-intelligence">Artificial intelligence</a> <a class="tag" href="/publications/#kw-education">Education</a> <a class="tag" href="/publications/#kw-oral-health">Oral Health</a> <a class="tag" href="/publications/#kw-youtube">Youtube</a> <a class="tag" href="/publications/#kw-roberta-based-approach">Roberta-based Approach</a></p>
-<p class="meta">MeSH terms assigned by the National Library of Medicine: Humans, Anxiety, Panic, Health Education, Natural Language Processing, Oral Health, Social Media.</p>
-<h2>Materials and citation</h2>
-<ul><li><a href="https://doi.org/10.1038/s41598-025-06560-2">Publisher version of record (DOI)</a></li><li><a href="https://doi.org/10.1038/s41598-025-06560-2">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC12214889">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC12214889?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
-<h3>Cite this work</h3>
-<pre>@article{pk2025_40594864,
-  author = {Yadalam PK and Thaha M and Natarajan PM and Ardila CM},
+<h2>Keywords</h2><p><a class="tag" href="/keywords/#kw-artificial-intelligence">Artificial intelligence</a> <a class="tag" href="/keywords/#kw-education">Education</a> <a class="tag" href="/keywords/#kw-oral-health">Oral Health</a> <a class="tag" href="/keywords/#kw-youtube">Youtube</a> <a class="tag" href="/keywords/#kw-roberta-based-approach">Roberta-based Approach</a></p>
+<p class="meta">MeSH terms: Humans, Anxiety, Panic, Health Education, Natural Language Processing, Oral Health, Social Media</p>
+<p class="meta">Topics (OpenAlex): oral health education, YouTube comments, RoBERTa, sentiment classification, misinformation, comment moderation, explainable NLP, social media and mental health</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a></p>
+<h2>Full text</h2><ul><li><a href="https://doi.org/10.1038/s41598-025-06560-2">DOI</a></li><li><a href="https://europepmc.org/articles/PMC12214889">Europe_PMC</a></li><li><a href="https://europepmc.org/articles/PMC12214889?pdf=render">Europe_PMC</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Pradeep Kumar Yadalam, Mohamed Thaha, Prabhu Manickam Natarajan, Carlos M. Ardila. An explainable RoBERTa approach to analyzing panic and anxiety sentiment in oral health education YouTube comments. Scientific reports. 2025;15(1):21737. https://doi.org/10.1038/s41598-025-06560-2</p>
+<pre>@article{yadalam2025_40594864,
+  author = {Pradeep Kumar Yadalam and Mohamed Thaha and Prabhu Manickam Natarajan and Carlos M. Ardila},
   title = {An explainable RoBERTa approach to analyzing panic and anxiety sentiment in oral health education YouTube comments},
   journal = {Scientific reports},
   year = {2025},
@@ -138,17 +105,12 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
   issn = {2045-2322},
 }
 </pre>
-<p><a href="/publications/an-explainable-roberta-approach-to-analyzing-panic-and-anxiety-sentiment-in/citation.bib">BibTeX file</a> &middot; <a href="/publications/an-explainable-roberta-approach-to-analyzing-panic-and-anxiety-sentiment-in/citation.ris">RIS file</a></p>
-<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a></p>
-<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+<p><a href="/publications/an-explainable-roberta-approach-to-analyzing-panic-and-anxiety-sentiment-in/citation.bib">BibTeX</a> &middot; <a href="/publications/an-explainable-roberta-approach-to-analyzing-panic-and-anxiety-sentiment-in/citation.ris">RIS</a></p>
 </main>
 <footer class="site"><div class="wrap">
 <p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
 ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
-<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
-required to read any page. This site carries no hidden text and no text addressed to
-automated readers.</p>
-<p><a href="/api/publications.json">JSON</a> &middot;
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
 <a href="/api/publications.csv">CSV</a> &middot;
 <a href="/publications.bib">BibTeX</a> &middot;
 <a href="/sitemap.xml">Sitemap</a> &middot;

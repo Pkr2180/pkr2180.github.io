@@ -1,0 +1,421 @@
+#!/usr/bin/env python3
+"""
+Build the static publication catalogue from data/works.json.
+
+    python collect_works.py          refresh data/works.json from the open sources
+    python build_site.py --check     build site/ and run the launch checks
+
+Output depends only on the data and config, so an unchanged record produces an
+unchanged site, and each page's "updated" date is the day its content changed.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+from sitelib import (abstract_blocks, abstract_html, abstract_text, bibtex, e, page,
+                     render_summary, ris, scholar_tags, slugify, write)
+
+ROOT = Path(__file__).resolve().parent
+CONFIG = ROOT / "config" / "profile.json"
+SUMMARIES = ROOT / "content" / "summaries"
+WORKS = ROOT / "data" / "works.json"
+OUT = ROOT / "site"
+SELF = re.compile(r"\bP(radeep)?\b.*\bYadalam\b|\bYadalam,?\s+(Pradeep|P\.?\s?K?)\b", re.I)
+
+
+def load():
+    d = json.loads(WORKS.read_text(encoding="utf-8"))
+    for r in d["works"]:
+        r["abstract_blocks"] = abstract_blocks(r["abstract_raw"]) if r["abstract_ok"] else []
+        r["abstract"] = abstract_text(r["abstract_blocks"])
+        r["author_string"] = ", ".join(r["authors"])
+    return d["collected"], d["works"]
+
+
+def cites(r) -> int:
+    return max(r["cited_openalex"] or 0, r["cited_epmc"] or 0)
+
+
+def cite_line(r) -> str:
+    c = [f"{n} ({s})" for n, s in ((r["cited_openalex"], "OpenAlex"), (r["cited_epmc"], "Europe PMC"))
+         if n]
+    return ", ".join(c)
+
+
+def citation_text(r) -> str:
+    a = ", ".join(r["authors"][:6]) + (" et al" if len(r["authors"]) > 6 else "")
+    v = r["volume"] + (f"({r['issue']})" if r["issue"] else "") + (f":{r['pages']}" if r["pages"] else "")
+    return (f"{a}. {r['title']}. {r['journal']}. {r['year']}" + (f";{v}" if v else "") + "."
+            + (f" https://doi.org/{r['doi']}" if r["doi"] else ""))
+
+
+def item(r, year=False) -> str:
+    bits = [e(r["journal"])] + ([e(r["year"])] if year else [])
+    if r["kind"] != "Journal article":
+        bits.append(e(r["kind"]))
+    if r["is_open_access"]:
+        bits.append("Open access")
+    if cites(r) and not r["retracted"]:
+        bits.append(f"Cited by {cites(r)}")
+    flag = '<strong class="retr">Retracted</strong> ' if r["retracted"] else ""
+    return (f'<li>{flag}<a href="/publications/{e(r["slug"])}/">{e(r["title"])}</a><br>'
+            f'<span class="meta">{" &middot; ".join(b for b in bits if b)}</span></li>')
+
+
+def build(cfg):
+    asof, works = load()
+    base = cfg["site_url"].rstrip("/")
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir(parents=True)
+    good = [r for r in works if not r["retracted"]]
+    for r in works:
+        hay = " ".join(r["keywords"] + r["mesh"] + r["topics"] + [r["title"]]).lower()
+        r["themes"] = [t["slug"] for t in cfg["themes"] if re.search(
+            r"\b(" + "|".join(map(re.escape, t["match"])) + r")(s|es)?\b", hay)]
+    theme = {t["slug"]: t for t in cfg["themes"]}
+    pages = []
+
+    person = {
+        "@context": "https://schema.org", "@type": "Person", "@id": base + "/#person",
+        "name": cfg["name"], "alternateName": cfg["name_variants"],
+        "honorificPrefix": "Dr.", "identifier": f"https://orcid.org/{cfg['orcid']}",
+        "url": base + "/", "description": cfg["bio_canonical"], "jobTitle": cfg["role_public"],
+        "knowsAbout": [t["title"] for t in cfg["themes"]],
+        "affiliation": {"@type": "Organization", "name": cfg["affiliation"],
+                        "sameAs": cfg["affiliation_ror"]},
+        "sameAs": [s["url"] for s in cfg["same_as"] if s.get("verified") and s.get("url")],
+    }
+
+    def out(path, title, body, desc, ld=None, head="", lastmod=asof):
+        write(OUT / path.strip("/") / "index.html",
+              page(cfg, path=path, title=title, body="\n".join(body), description=desc,
+                   jsonld=ld, head_extra=head, asof=asof))
+        pages.append((path, lastmod))
+
+    # ------------------------------------------------------- one page per paper
+    for r in works:
+        path = f"/publications/{r['slug']}/"
+        b = [f"<h1>{e(r['title'])}</h1>"]
+        if r["retracted"]:
+            n = next((x for x in r["notices"] if x["type"] == "retraction"), None)
+            b.append('<div class="warn"><strong>This article has been retracted by the publisher.</strong> '
+                     'It is listed for completeness and should not be cited as evidence.'
+                     + (f' <a href="https://doi.org/{e(n["doi"])}">Read the retraction notice</a>.' if n else "")
+                     + "</div>")
+        for x in r["notices"]:
+            if x["type"] != "retraction":
+                b.append(f'<div class="note">The publisher has issued a notice for this article '
+                         f'({e((x["type"] or "update").replace("_", " "))}): '
+                         f'<a href="https://doi.org/{e(x["doi"])}">read it here</a>.</div>')
+        det = r["volume"] + (f"({r['issue']})" if r["issue"] else "") + (f":{r['pages']}" if r["pages"] else "")
+        b.append('<dl class="bib">')
+        b.append(f"<dt>Authors</dt><dd>{e(r['author_string'])}</dd>")
+        b.append(f"<dt>Published in</dt><dd>{e(' '.join(x for x in (r['journal'], r['year'], det) if x))}</dd>")
+        if r["doi"]:
+            b.append(f'<dt>DOI</dt><dd><a href="https://doi.org/{e(r["doi"])}">https://doi.org/{e(r["doi"])}</a></dd>')
+        ids = []
+        if r["pmid"]:
+            ids.append(f'<a href="https://pubmed.ncbi.nlm.nih.gov/{e(r["pmid"])}/">PubMed {e(r["pmid"])}</a>')
+        if r["pmcid"]:
+            ids.append(f'<a href="https://pmc.ncbi.nlm.nih.gov/articles/{e(r["pmcid"])}/">{e(r["pmcid"])}</a>')
+        if ids:
+            b.append(f"<dt>Identifiers</dt><dd>{' &middot; '.join(ids)}</dd>")
+        acc = "Open access" if r["is_open_access"] else ""
+        b.append(f"<dt>Type</dt><dd>{e(r['kind'])}{' &middot; ' + acc if acc else ''}"
+                 f"{' &middot; ' + e(r['license']) if r['license'] else ''}</dd>")
+        if cite_line(r) and not r["retracted"]:
+            b.append(f"<dt>Cited by</dt><dd>{e(cite_line(r))}</dd>")
+        b.append("</dl>")
+
+        sf = SUMMARIES / f"{r['slug']}.md"
+        if sf.exists():
+            b.append(render_summary(sf.read_text(encoding="utf-8")))
+        if r["abstract"]:
+            b += ["<h2>Abstract</h2>", abstract_html(r["abstract_blocks"])]
+        elif r["doi"]:
+            b += ["<h2>Abstract</h2>",
+                  f'<p>Read the abstract at the <a href="https://doi.org/{e(r["doi"])}">publisher</a>.</p>']
+        if r["keywords"]:
+            b.append("<h2>Keywords</h2><p>" + " ".join(
+                f'<a class="tag" href="/keywords/#kw-{e(slugify(k))}">{e(k)}</a>' for k in r["keywords"]) + "</p>")
+        if r["mesh"]:
+            b.append(f'<p class="meta">MeSH terms: {e(", ".join(r["mesh"]))}</p>')
+        if r["topics"]:
+            b.append(f'<p class="meta">Topics (OpenAlex): {e(", ".join(r["topics"]))}</p>')
+        if r["themes"]:
+            b.append("<h2>Research themes</h2><p>" + " ".join(
+                f'<a class="tag" href="/research/{s}/">{e(theme[s]["title"])}</a>' for s in r["themes"]) + "</p>")
+        links = [f'<li><a href="{e(u["url"])}">{e(u["site"] or "Full text")}</a>'
+                 f'{" (PDF)" if u["style"].lower() == "pdf" else ""}</li>' for u in r["full_text_urls"]]
+        if links:
+            b.append("<h2>Full text</h2><ul>" + "".join(links) + "</ul>")
+        b += ["<h2>Cite this work</h2>", f"<p>{e(citation_text(r))}</p>", f"<pre>{e(bibtex(r))}</pre>",
+              f'<p><a href="{path}citation.bib">BibTeX</a> &middot; <a href="{path}citation.ris">RIS</a></p>']
+
+        ld = {k: v for k, v in {
+            "@context": "https://schema.org",
+            "@type": {"Book chapter": "Chapter", "Software": "SoftwareSourceCode"}.get(r["kind"], "ScholarlyArticle"),
+            "headline": r["title"][:110], "name": r["title"],
+            "author": [{"@type": "Person", "name": a,
+                        **({"@id": base + "/#person", "identifier": f"https://orcid.org/{cfg['orcid']}"}
+                           if SELF.search(a) else {})} for a in r["authors"]],
+            "datePublished": r["pub_date"] or r["year"],
+            "isPartOf": {"@type": "Periodical", "name": r["journal"],
+                         **({"issn": r["issn"]} if r["issn"] else {})} if r["journal"] else None,
+            "url": base + path, "sameAs": f"https://doi.org/{r['doi']}" if r["doi"] else None,
+            "identifier": [{"@type": "PropertyValue", "propertyID": p, "value": v} for p, v in
+                           (("DOI", r["doi"]), ("PMID", r["pmid"]), ("PMCID", r["pmcid"])) if v] or None,
+            "keywords": ", ".join(r["keywords"] or r["topics"]) or None,
+            "isAccessibleForFree": r["is_open_access"], "license": r["license"] or None,
+            "abstract": r["abstract"] or None,
+            "creativeWorkStatus": "Retracted" if r["retracted"] else None,
+        }.items() if v is not None}
+        desc = r["abstract"][:280] or f"{r['title']}. {r['journal']} {r['year']}."
+        out(path, ("Retracted: " if r["retracted"] else "") + f"{r['title']} | {cfg['name']}", b, desc, ld,
+            scholar_tags(cfg, r, bool(r["abstract"])), r["updated"])
+        write(OUT / path.strip("/") / "citation.bib", bibtex(r))
+        write(OUT / path.strip("/") / "citation.ris", ris(r))
+
+    # ------------------------------------------------------- publications index
+    years = sorted({r["year"] for r in works}, reverse=True)
+    n_oa = sum(r["is_open_access"] for r in good)
+    b = ["<h1>Publications</h1>",
+         f'<p class="lede">{len(works)} publications, newest first. {n_oa} are open access.</p>',
+         "<p>" + " ".join(f'<a class="tag" href="#y{y}">{y}</a>' for y in years) + "</p>",
+         '<p><a href="/keywords/">Browse by keyword</a> &middot; <a href="/research/">Browse by theme</a> &middot; '
+         '<a href="/resources/">Download the full list</a></p>']
+    for y in years:
+        L = [r for r in works if r["year"] == y]
+        b += [f'<h2 id="y{y}">{y} <span class="meta">({len(L)})</span></h2>', '<ul class="plain">',
+              *map(item, L), "</ul>"]
+    out("/publications/", f"Publications | {cfg['name']}", b,
+        f"All {len(works)} publications by {cfg['name']}, with DOIs, keywords and open-access links.",
+        {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Publications",
+         "url": base + "/publications/", "about": {"@id": base + "/#person"},
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(works), "itemListElement": [
+             {"@type": "ListItem", "position": i, "url": f"{base}/publications/{r['slug']}/", "name": r["title"]}
+             for i, r in enumerate(works, 1)]}})
+
+    # ---------------------------------------------------------------- keywords
+    kw = {}
+    for r in good:
+        for k in {x.lower(): 1 for x in r["keywords"]}:
+            kw.setdefault(k, []).append(r)
+    b = ["<h1>Keywords</h1>", f'<p class="lede">{len(kw)} author keywords and the papers that use them.</p>']
+    for k in sorted(kw):
+        b.append(f'<h3 id="kw-{e(slugify(k))}">{e(k)}</h3><ul>' + "".join(
+            f'<li><a href="/publications/{e(r["slug"])}/">{e(r["title"])}</a> ({r["year"]})</li>'
+            for r in kw[k]) + "</ul>")
+    out("/keywords/", f"Keywords | {cfg['name']}", b, f"Keyword index to the publications of {cfg['name']}.")
+
+    # ------------------------------------------------------------------ themes
+    b = ["<h1>Research themes</h1>", '<ul class="plain">']
+    for t in cfg["themes"]:
+        L = [r for r in good if t["slug"] in r["themes"]]
+        b.append(f'<li><a href="/research/{t["slug"]}/">{e(t["title"])}</a> <span class="meta">({len(L)} papers)'
+                 f'</span><br><span class="meta">{e(t["question"])}</span></li>')
+        out(f"/research/{t['slug']}/", f"{t['title']} | {cfg['name']}",
+            [f"<h1>{e(t['title'])}</h1>", f'<p class="lede">{e(t["question"])}</p>', '<ul class="plain">',
+             *(item(r, True) for r in L), "</ul>"], t["question"])
+    out("/research/", f"Research themes | {cfg['name']}", b + ["</ul>"],
+        "; ".join(t["title"] for t in cfg["themes"]) + ".")
+
+    # -------------------------------------------------------------------- home
+    recent = sorted((r for r in good if r["kind"] not in ("Software", "Letter or commentary")),
+                    key=lambda r: (r["year"], r["pub_date"]), reverse=True)
+    pinned = [r for d in cfg.get("featured_dois", []) for r in good if r["doi"] == d]
+    top = sorted(good, key=cites, reverse=True)[:8]
+    jr = len({r["journal"] for r in good if r["journal"]})
+    b = [f"<h1>Dr. {e(cfg['name'])}</h1>", f'<p class="role">{e(cfg["role_public"])}<br>{e(cfg["affiliation"])}</p>',
+         f'<p class="lede">{e(cfg["bio_canonical"])}</p>',
+         f'<ul class="stats"><li><b>{sum(r["kind"] != "Software" for r in good)}</b> publications</li><li><b>{n_oa}</b> open access</li>'
+         f'<li><b>{jr}</b> journals and books</li>'
+         f'<li><b>{sum(r["year"] == years[0] for r in good)}</b> in {years[0]}</li></ul>']
+    if pinned:
+        b += ["<h2>Featured work</h2>", '<ul class="plain">', *(item(r, True) for r in pinned), "</ul>"]
+    b += ["<h2>Latest publications</h2>", '<ul class="plain">',
+          *(item(r, True) for r in [r for r in recent if r not in pinned][:10]), "</ul>",
+          '<p><a href="/publications/">See all publications</a></p>',
+          "<h2>Most cited</h2>", '<ul class="plain">', *(item(r, True) for r in top), "</ul>",
+          "<h2>Research themes</h2><p>" + " ".join(
+              f'<a class="tag" href="/research/{t["slug"]}/">{e(t["title"])}</a>' for t in cfg["themes"]) + "</p>"]
+    out("/", f"Dr. {cfg['name']} | Periodontics and AI research", b, cfg["bio_canonical"], person)
+
+    # ------------------------------------------------------------------- about
+    out("/about/", f"About | {cfg['name']}", [
+        f"<h1>About Dr. {e(cfg['name'])}</h1>", f"<p>{e(cfg['bio_canonical'])}</p>",
+        "<table>", f"<tr><th>Name in publications</th><td>{e(cfg['name'])}; {e(cfg['name_initials_form'])}</td></tr>",
+        f"<tr><th>Affiliation</th><td>{e(cfg['affiliation'])}</td></tr>",
+        f'<tr><th>ORCID</th><td><a href="https://orcid.org/{cfg["orcid"]}">{cfg["orcid"]}</a></td></tr>', "</table>",
+        "<h2>Research areas</h2><ul>" + "".join(
+            f'<li><a href="/research/{t["slug"]}/">{e(t["title"])}</a>: {e(t["question"])}</li>'
+            for t in cfg["themes"]) + "</ul>"], cfg["bio_canonical"], person)
+
+    # --------------------------------------------------------------- resources
+    out("/resources/", f"Data downloads | {cfg['name']}", [
+        "<h1>Data downloads</h1>", '<p class="lede">The full publication list in open formats.</p>',
+        "<table><tr><th>File</th><th>Contents</th></tr>", *(
+            f'<tr><td><a href="{u}">{u}</a></td><td>{d}</td></tr>' for u, d in (
+                ("/api/publications.json", "Every publication with authors, DOI, PubMed ID, keywords, licence and links"),
+                ("/api/publications.csv", "The same list as a spreadsheet"),
+                ("/api/rag.jsonl", "One self-contained text passage per publication, for retrieval (RAG) systems"),
+                ("/llms-full.txt", "The whole catalogue as plain text"),
+                ("/api/keywords.json", "Keyword to DOI index"), ("/publications.bib", "BibTeX"),
+                ("/feed.xml", "RSS feed of new publications"))), "</table>",
+        "<p>Bibliographic data may be reused freely. Each article and abstract keeps its own licence, "
+        "shown on its page.</p>"],
+        "Publication list as JSON, CSV, BibTeX, RSS and plain text.")
+
+    # ----------------------------------------------------------------- contact
+    mail = cfg.get("contact_email")
+    out("/contact/", f"Contact | {cfg['name']}", [
+        "<h1>Contact</h1>", f"<p><strong>Dr. {e(cfg['name'])}</strong><br>{e(cfg['affiliation'])}</p>",
+        f'<p>Email: <a href="mailto:{e(mail)}">{e(mail)}</a></p>' if mail else
+        f'<p>Researcher profile: <a href="https://orcid.org/{cfg["orcid"]}">orcid.org/{cfg["orcid"]}</a></p>',
+        "<h2>Collaboration interests</h2><ul><li>Prediction of periodontal treatment outcomes</li>"
+        "<li>Validation of dental AI models</li><li>Open datasets and reproducible methods in periodontics</li></ul>"],
+        f"Contact {cfg['name']}, {cfg['affiliation']}.")
+
+    # ------------------------------------------------------------- bulk files
+    api = [{
+        "title": r["title"], "authors": r["authors"], "journal": r["journal"], "year": r["year"],
+        "publication_date": r["pub_date"], "type": r["kind"], "retracted": r["retracted"],
+        "publisher_notices": r["notices"],
+        "doi": r["doi"] or None, "doi_url": f"https://doi.org/{r['doi']}" if r["doi"] else None,
+        "pmid": r["pmid"] or None, "pmcid": r["pmcid"] or None, "volume": r["volume"], "issue": r["issue"],
+        "pages": r["pages"], "keywords": r["keywords"], "mesh_terms": r["mesh"], "openalex_topics": r["topics"],
+        "open_access": r["is_open_access"], "license": r["license"] or None,
+        "cited_by": {"openalex": r["cited_openalex"], "europe_pmc": r["cited_epmc"]},
+        "abstract": r["abstract"] or None, "full_text_urls": r["full_text_urls"], "themes": r["themes"],
+        "indexed_in": r["found_in"], "page_url": f"{base}/publications/{r['slug']}/", "updated": r["updated"],
+    } for r in works]
+    dump = lambda o: json.dumps(o, ensure_ascii=False, indent=1)
+    write(OUT / "api/publications.json", dump({
+        "updated": asof, "author": {"name": cfg["name"], "orcid": cfg["orcid"], "affiliation": cfg["affiliation"]},
+        "sources": ["ORCID", "Crossref", "OpenAlex", "Europe PMC", "PubMed", "Web of Science (export)"],
+        "count": len(api), "publications": api}))
+    with (OUT / "api/publications.csv").open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        cols = ["title", "authors", "journal", "year", "type", "retracted", "doi", "pmid", "pmcid",
+                "open_access", "license", "keywords", "page_url"]
+        w.writerow(cols)
+        for a in api:
+            w.writerow(["; ".join(a[c]) if isinstance(a[c], list) else a[c] for c in cols])
+    write(OUT / "api/keywords.json", dump({k: [r["doi"] or r["title"] for r in kw[k]] for k in sorted(kw)}))
+    write(OUT / "api/profile.json", dump({k: v for k, v in person.items() if k != "@context"}))
+    write(OUT / "publications.bib", "\n".join(bibtex(r) for r in works))
+
+    def passage(r):
+        L = [("RETRACTED BY THE PUBLISHER. " if r["retracted"] else "") + r["title"],
+             f"Authors: {r['author_string']}", f"Published: {r['journal']} {r['year']} ({r['kind']})"]
+        if r["doi"]:
+            L.append(f"DOI: https://doi.org/{r['doi']}")
+        if r["pmid"]:
+            L.append(f"PubMed: {r['pmid']}")
+        if r["keywords"] or r["topics"]:
+            L.append("Keywords: " + ", ".join(r["keywords"] or r["topics"]))
+        if r["abstract"]:
+            L.append("Abstract: " + r["abstract"])
+        return "\n".join(L + [f"Page: {base}/publications/{r['slug']}/"])
+    write(OUT / "api/rag.jsonl", "\n".join(json.dumps(
+        {"id": r["doi"] or r["slug"], "text": passage(r), "metadata": {
+            "title": r["title"], "year": r["year"], "journal": r["journal"], "doi": r["doi"] or None,
+            "retracted": r["retracted"], "license": r["license"] or None,
+            "url": f"{base}/publications/{r['slug']}/", "citation": citation_text(r)}},
+        ensure_ascii=False) for r in works) + "\n")
+    head = [f"# {cfg['name']}", "", f"> {cfg['bio_canonical']}", "",
+            f"ORCID: https://orcid.org/{cfg['orcid']}", f"Affiliation: {cfg['affiliation']}",
+            f"Publications: {len(works)} (updated {asof})", ""]
+    write(OUT / "llms-full.txt", "\n".join(head) + "\n" + "\n\n---\n\n".join(map(passage, works)) + "\n")
+    line = lambda r: f"- [{r['title']}]({base}/publications/{r['slug']}/): {r['journal']} {r['year']}"
+    write(OUT / "llms.txt", "\n".join(head + [
+        "## Full catalogue", "", f"- [Plain text]({base}/llms-full.txt): every publication with open abstracts",
+        f"- [JSON]({base}/api/publications.json): structured records",
+        f"- [RAG passages]({base}/api/rag.jsonl): one passage per publication",
+        f"- [Publications page]({base}/publications/)", f"- [Keyword index]({base}/keywords/)", "",
+        "## Latest publications", "", *map(line, recent[:20]), "", "## Most cited", "", *map(line, top), "",
+        "## Research themes", "", *(f"- [{t['title']}]({base}/research/{t['slug']}/): {t['question']}"
+                                    for t in cfg["themes"]), ""]))
+
+    bots = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "Claude-SearchBot", "Claude-User", "ClaudeBot",
+            "PerplexityBot", "Perplexity-User", "Googlebot", "Google-Extended", "bingbot", "Applebot",
+            "Applebot-Extended", "DuckDuckBot", "CCBot", "meta-externalagent", "Amazonbot"]
+    write(OUT / "robots.txt", "\n".join([f"User-agent: {x}" for x in bots] + ["Allow: /", "", "User-agent: *",
+                                        "Allow: /", "", f"Sitemap: {base}/sitemap.xml", ""]))
+    write(OUT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(
+              f"<url><loc>{base}{p}</loc><lastmod>{m}</lastmod></url>" for p, m in pages) + "\n</urlset>\n")
+    write(OUT / "feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+          f"<title>{e(cfg['name'])}: new publications</title><link>{base}/publications/</link>"
+          f"<description>{e(cfg['bio_canonical'])}</description>" + "".join(
+              f"<item><title>{e(r['title'])}</title><link>{base}/publications/{r['slug']}/</link>"
+              f'<guid isPermaLink="false">{e(r["doi"] or r["slug"])}</guid>'
+              f"<description>{e(r['journal'])} {r['year']}</description></item>" for r in recent[:40])
+          + "</channel></rss>\n")
+    if cfg.get("indexnow_key"):
+        write(OUT / f"{cfg['indexnow_key']}.txt", cfg["indexnow_key"])
+    # the old corrections page was already public; keep its address working
+    write(OUT / "corrections/index.html", '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+          f'<title>Moved</title><link rel="canonical" href="{base}/contact/">'
+          '<meta http-equiv="refresh" content="0;url=/contact/"></head><body><a href="/contact/">Contact</a></body></html>')
+    write(OUT / ".nojekyll", "")
+    write(OUT / "404.html", page(cfg, path="/404.html", title="Page not found",
+                                 body='<h1>Page not found</h1><p><a href="/publications/">See all publications</a></p>',
+                                 description="Page not found", asof=asof))
+    return works, pages
+
+
+def check(cfg, works, pages) -> int:
+    bad = []
+
+    def chk(ok, msg):
+        print(("  PASS  " if ok else "  FAIL  ") + msg)
+        if not ok:
+            bad.append(msg)
+    files = [f for f in OUT.rglob("*.html")]
+    text = {f: f.read_text(encoding="utf-8") for f in files}
+    blob = "\n".join(text.values())
+    pub = {r["slug"]: text[OUT / "publications" / r["slug"] / "index.html"] for r in works}
+    chk(blob.count("<script") == blob.count('<script type="application/ld+json">'), "no script is needed to read any page")
+    chk("noindex" not in blob, "no noindex directive")
+    sq = re.sub(r"\s", "", blob).lower()
+    chk(not any(x in sq for x in ("display:none", "visibility:hidden", "font-size:0", "text-indent:-")), "no hidden text")
+    chk(not re.search(r"config/profile|content/summaries|contact_email|not written yet|Not linked here", blob),
+        "no builder notes on public pages")
+    chk(all("citation_title" in t and 'rel="canonical"' in t for t in pub.values()), "citation tags on every paper")
+    chk(all("retracted by the publisher" in pub[r["slug"]] for r in works if r["retracted"]),
+        f"retracted papers clearly labelled ({sum(r['retracted'] for r in works)})")
+    chk(all(any(SELF.search(a) for a in r["authors"]) for r in works if r["authors"]), "author is on every paper")
+    chk(len({r["slug"] for r in works}) == len(works), "addresses are unique")
+    d = [r["doi"] for r in works if r["doi"]]
+    chk(len(set(d)) == len(d), f"no duplicate DOI ({len(d)} DOIs, {len(works) - len(d)} records without one)")
+    chk(all(json.loads(m) for t in text.values() for m in
+            re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)), "structured data parses")
+    chk(not re.search(r"&amp;(lt|gt|amp|#)", blob), "no double-escaped characters")
+    broken = {h for t in text.values() for h in re.findall(r'href="(/[^"#]*)', t)
+              if not ((OUT / h.strip("/")).is_file() or (OUT / h.strip("/") / "index.html").exists())}
+    chk(not broken, "all internal links resolve" + (f": {sorted(broken)[:5]}" if broken else ""))
+    chk((OUT / "sitemap.xml").read_text(encoding="utf-8").count("<loc>") == len(pages), f"sitemap lists all {len(pages)} pages")
+    print(f"\n{len(bad)} failed")
+    return 1 if bad else 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true")
+    a = ap.parse_args()
+    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    works, pages = build(cfg)
+    print(f"built {len(pages)} pages for {len(works)} publications")
+    return check(cfg, works, pages) if a.check else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PerioDynaCausal-GT: a dynamic causalgraph transformer for single-cell-informed transcriptomic discovery ofimmuno-epigenetic drivers of periodontalattachment loss | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Introduction Progressive periodontal attachment loss (PAL) signifies the final and irreversible stage of periodontitis. It results from the convergence of a dysbiotic microbial challenge, maladaptive innate immune escalation, and epigenetically reinforced stromal activation. Desp">
+<link rel="canonical" href="https://pkr2180.github.io/publications/periodynacausal-gt-a-dynamic-causalgraph-transformer-for-single-cell-informed/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="PerioDynaCausal-GT: a dynamic causalgraph transformer for single-cell-informed transcriptomic discovery ofimmuno-epigenetic drivers of periodontalattachment loss">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_journal_title" content="Oral &amp; Implantology">
+<meta name="citation_issn" content="2035-2468">
+<meta name="citation_volume" content="18">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="1">
+<meta name="citation_lastpage" content="24">
+<meta name="citation_publication_date" content="2026/06/15">
+<meta name="citation_doi" content="10.11138/oi.v18i1.215">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/periodynacausal-gt-a-dynamic-causalgraph-transformer-for-single-cell-informed/">
+<meta name="citation_pdf_url" content="https://oimplantology.com/index.php/oimplantology/article/download/215/154">
+<meta name="citation_abstract" content="Introduction Progressive periodontal attachment loss (PAL) signifies the final and irreversible stage of periodontitis. It results from the convergence of a dysbiotic microbial challenge, maladaptive innate immune escalation, and epigenetically reinforced stromal activation. Despite this understanding, the precise molecular hierarchy responsible for this destruction at a cellular resolution has remained undefined. We introduce PerioDynaCausal-GT, a Dynamic Causal Graph Transformer that synthesizes differential expression data, single-cell RNA sequencing deconvolution, and pathway-encoded causal graph learning. This system systematically ranks immuno-epigenetic drivers of PAL based on large-scale, multi-cohort transcriptomic evidence. Methods Applying this framework to 19,177 gene-level features across two independent gingival biopsy cohorts—GSE10334 (n=247; 183 diseased, 64 healthy) and GSE16134 (n=310; 241 diseased, 69 healthy)—we identified 1,003 concordant differentially expressed genes (DEGs; 551 upregulated, 452 downregulated) with cross-cohort log₂FC concordance of Pearson r=0.973. Bindea single-sample GSEA across 23 immune populations yielded a cross-cohort immune infiltration concordance (Pearson r=0.995; 19/23 populations FDR&lt;0.05 in both cohorts independently), establishing a reproducibility standard that far exceeds prior periodontal immunoprofiling studies. Results A four-component Driver Priority Score assessed a 94,108-cell gingival single-cell atlas, identifying CD79A, IL1B, and IRF4 as the foremost PAL effectors based on differential expression magnitude, validation, pathway load, and cell-type specificity. IL6 is ranked within the top ten (priority=9.40), primarily influenced by pathway burden (C_z=10.22; 30 pathways), despite a modest fold change, signifying its role as a significant pleiotropic regulator that may be undervalued if considering differential expression alone. Classifiers built on the 30-gene signature demonstrated high AUC values and low Brier scores when validated externally; furthermore, LM22 CIBERSORT analysis corroborated the enrichment of disease-associated T follicular helper cells (FDR=1.4×10⁻¹³), M2 macrophages (FDR=2.1×10⁻¹¹), and plasma cells (FDR=7.9×10⁻¹⁰). Conclusion Clinically, PerioDynaCausal-GT recognizes periodontal attachment loss as a reproducible immuno-stromal disorder governed by B-plasma cell proliferation, IL6/CXCL1 cytokine networks, and compromise of the epithelial barrier.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "PerioDynaCausal-GT: a dynamic causalgraph transformer for single-cell-informed transcriptomic discovery ofimmu", "name": "PerioDynaCausal-GT: a dynamic causalgraph transformer for single-cell-informed transcriptomic discovery ofimmuno-epigenetic drivers of periodontalattachment loss", "author": [{"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}], "datePublished": "2026-06-15", "isPartOf": {"@type": "Periodical", "name": "Oral & Implantology", "issn": "2035-2468"}, "url": "https://pkr2180.github.io/publications/periodynacausal-gt-a-dynamic-causalgraph-transformer-for-single-cell-informed/", "sameAs": "https://doi.org/10.11138/oi.v18i1.215", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.11138/oi.v18i1.215"}], "keywords": "periodontal attachment loss, periodontitis, immune cell infiltration, differentially expressed genes, CD79a, IL1B, IRF4, interleukin-6, T follicular helper cells, gingival biopsy", "isAccessibleForFree": true, "license": "CC BY 4.0", "abstract": "Introduction Progressive periodontal attachment loss (PAL) signifies the final and irreversible stage of periodontitis. It results from the convergence of a dysbiotic microbial challenge, maladaptive innate immune escalation, and epigenetically reinforced stromal activation. Despite this understanding, the precise molecular hierarchy responsible for this destruction at a cellular resolution has remained undefined. We introduce PerioDynaCausal-GT, a Dynamic Causal Graph Transformer that synthesizes differential expression data, single-cell RNA sequencing deconvolution, and pathway-encoded causal graph learning. This system systematically ranks immuno-epigenetic drivers of PAL based on large-scale, multi-cohort transcriptomic evidence. Methods Applying this framework to 19,177 gene-level features across two independent gingival biopsy cohorts—GSE10334 (n=247; 183 diseased, 64 healthy) and GSE16134 (n=310; 241 diseased, 69 healthy)—we identified 1,003 concordant differentially expressed genes (DEGs; 551 upregulated, 452 downregulated) with cross-cohort log₂FC concordance of Pearson r=0.973. Bindea single-sample GSEA across 23 immune populations yielded a cross-cohort immune infiltration concordance (Pearson r=0.995; 19/23 populations FDR<0.05 in both cohorts independently), establishing a reproducibility standard that far exceeds prior periodontal immunoprofiling studies. Results A four-component Driver Priority Score assessed a 94,108-cell gingival single-cell atlas, identifying CD79A, IL1B, and IRF4 as the foremost PAL effectors based on differential expression magnitude, validation, pathway load, and cell-type specificity. IL6 is ranked within the top ten (priority=9.40), primarily influenced by pathway burden (C_z=10.22; 30 pathways), despite a modest fold change, signifying its role as a significant pleiotropic regulator that may be undervalued if considering differential expression alone. Classifiers built on the 30-gene signature demonstrated high AUC values and low Brier scores when validated externally; furthermore, LM22 CIBERSORT analysis corroborated the enrichment of disease-associated T follicular helper cells (FDR=1.4×10⁻¹³), M2 macrophages (FDR=2.1×10⁻¹¹), and plasma cells (FDR=7.9×10⁻¹⁰). Conclusion Clinically, PerioDynaCausal-GT recognizes periodontal attachment loss as a reproducible immuno-stromal disorder governed by B-plasma cell proliferation, IL6/CXCL1 cytokine networks, and compromise of the epithelial barrier."}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<h1>PerioDynaCausal-GT: a dynamic causalgraph transformer for single-cell-informed transcriptomic discovery ofimmuno-epigenetic drivers of periodontalattachment loss</h1>
+<dl class="bib">
+<dt>Authors</dt><dd>Pradeep Kumar Yadalam</dd>
+<dt>Published in</dt><dd>Oral &amp; Implantology 2026 18(1):1-24</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.11138/oi.v18i1.215">https://doi.org/10.11138/oi.v18i1.215</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY 4.0</dd>
+</dl>
+<h2>Abstract</h2>
+<p>Introduction Progressive periodontal attachment loss (PAL) signifies the final and irreversible stage of periodontitis. It results from the convergence of a dysbiotic microbial challenge, maladaptive innate immune escalation, and epigenetically reinforced stromal activation. Despite this understanding, the precise molecular hierarchy responsible for this destruction at a cellular resolution has remained undefined. We introduce PerioDynaCausal-GT, a Dynamic Causal Graph Transformer that synthesizes differential expression data, single-cell RNA sequencing deconvolution, and pathway-encoded causal graph learning. This system systematically ranks immuno-epigenetic drivers of PAL based on large-scale, multi-cohort transcriptomic evidence. Methods Applying this framework to 19,177 gene-level features across two independent gingival biopsy cohorts—GSE10334 (n=247; 183 diseased, 64 healthy) and GSE16134 (n=310; 241 diseased, 69 healthy)—we identified 1,003 concordant differentially expressed genes (DEGs; 551 upregulated, 452 downregulated) with cross-cohort log₂FC concordance of Pearson r=0.973. Bindea single-sample GSEA across 23 immune populations yielded a cross-cohort immune infiltration concordance (Pearson r=0.995; 19/23 populations FDR&lt;0.05 in both cohorts independently), establishing a reproducibility standard that far exceeds prior periodontal immunoprofiling studies. Results A four-component Driver Priority Score assessed a 94,108-cell gingival single-cell atlas, identifying CD79A, IL1B, and IRF4 as the foremost PAL effectors based on differential expression magnitude, validation, pathway load, and cell-type specificity. IL6 is ranked within the top ten (priority=9.40), primarily influenced by pathway burden (C_z=10.22; 30 pathways), despite a modest fold change, signifying its role as a significant pleiotropic regulator that may be undervalued if considering differential expression alone. Classifiers built on the 30-gene signature demonstrated high AUC values and low Brier scores when validated externally; furthermore, LM22 CIBERSORT analysis corroborated the enrichment of disease-associated T follicular helper cells (FDR=1.4×10⁻¹³), M2 macrophages (FDR=2.1×10⁻¹¹), and plasma cells (FDR=7.9×10⁻¹⁰). Conclusion Clinically, PerioDynaCausal-GT recognizes periodontal attachment loss as a reproducible immuno-stromal disorder governed by B-plasma cell proliferation, IL6/CXCL1 cytokine networks, and compromise of the epithelial barrier.</p>
+<p class="meta">Topics (OpenAlex): periodontal attachment loss, periodontitis, immune cell infiltration, differentially expressed genes, CD79a, IL1B, IRF4, interleukin-6, T follicular helper cells, gingival biopsy</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a></p>
+<h2>Full text</h2><ul><li><a href="https://oimplantology.com/index.php/oimplantology/article/download/215/154">Open-access copy</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Pradeep Kumar Yadalam. PerioDynaCausal-GT: a dynamic causalgraph transformer for single-cell-informed transcriptomic discovery ofimmuno-epigenetic drivers of periodontalattachment loss. Oral &amp; Implantology. 2026;18(1):1-24. https://doi.org/10.11138/oi.v18i1.215</p>
+<pre>@article{yadalam2026_periodynacau,
+  author = {Pradeep Kumar Yadalam},
+  title = {PerioDynaCausal-GT: a dynamic causalgraph transformer for single-cell-informed transcriptomic discovery ofimmuno-epigenetic drivers of periodontalattachment loss},
+  journal = {Oral &amp; Implantology},
+  year = {2026},
+  volume = {18},
+  number = {1},
+  pages = {1-24},
+  doi = {10.11138/oi.v18i1.215},
+  issn = {2035-2468},
+}
+</pre>
+<p><a href="/publications/periodynacausal-gt-a-dynamic-causalgraph-transformer-for-single-cell-informed/citation.bib">BibTeX</a> &middot; <a href="/publications/periodynacausal-gt-a-dynamic-causalgraph-transformer-for-single-cell-informed/citation.ris">RIS</a></p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

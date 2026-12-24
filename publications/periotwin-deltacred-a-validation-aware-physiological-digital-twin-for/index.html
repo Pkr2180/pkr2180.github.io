@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin frameworks">
+<link rel="canonical" href="https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_journal_title" content="Frontiers in physiology">
+<meta name="citation_journal_abbrev" content="Front Physiol">
+<meta name="citation_issn" content="1664-042X">
+<meta name="citation_volume" content="17">
+<meta name="citation_firstpage" content="1958029">
+<meta name="citation_publication_date" content="2026/09/11">
+<meta name="citation_doi" content="10.3389/fphys.2026.1958029">
+<meta name="citation_pmid" content="42798377">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/">
+<meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC13612316?pdf=render">
+<meta name="citation_abstract" content="Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin frameworks that capture multidimensional credibility rather than single-endpoint discrimination alone. This study aimed to develop and evaluate PerioTwin-DeltaCRED, a validation-aware periodontal digital twin that models treatment response as a longitudinal PPD and CAL response vector, and to benchmark classical and quantum machine-learning engines against that framework. Methods: Five hundred patients with Stage II-IV periodontitis were retrospectively assembled from the Saveetha DIAS system; treatment was observational, involving either scaling and root planing alone or with low-level laser therapy. A stratified 60:20:20 split (training n=300, validation n=100, test n=100) was used for all models, using only baseline predictors-follow-up measurements and outcome variables were excluded to prevent leakage. Classical learners (logistic regression, random forest, gradient boosting) were benchmarked for poor-response classification, PPD reduction, CAL gain, and residual deep-pocket risk. Three quantum architectures-VQC-Pauli, Data Re-Uploading VQC (DRU-VQC), and QSVC-along with a hybrid quantum-classical stack, were evaluated as exploratory engines; six principal components (83.6% of variance) were angle-encoded into six-qubit circuits. Hyperparameters were optimized by Optuna on the validation set, with the test set withheld until final assessment. Uncertainty was estimated by bootstrap resampling, and the Delta-PTFI summarized credibility. Results: Classical logistic regression was the strongest poor-response model (test AUROC 0.69, 95% CI 0.59-0.80; sensitivity 0.54, specificity 0.75), with random forest comparable (AUROC 0.68) and providing the best residual deep-pocket discrimination (AUROC 0.76). Continuous responses were predicted with modest error (PPD-reduction mean absolute error 0.37 mm; CAL-gain 0.31 mm); against observed changes of 1.20 ± 0.46 mm and 0.78 ± 0.36 mm, these errors were equivalent to an intercept-only baseline. Baseline CAL and periodontal stage were the dominant and most stable predictors (mean top-5 stability 0.75), and a two-variable model using stage and baseline CAL alone matched the full model (AUROC 0.71 versus 0.69). An exploratory composite credibility index (Delta-PTFI) was 0.62, falling to 0.25 when its continuous-outcome components were anchored to an intercept-only reference. No quantum architecture surpassed classical learning: the data re-uploading classifier (DRU-VQC) was the best quantum model (test AUROC 0.63), followed by the hybrid stack (0.60), VQC-Pauli (0.46), and QSVC (0.40). Classical learners restricted to the same six principal components reached AUROC 0.58-0.66, and the best of them (random forest, 0.66) still exceeded every quantum model. Conclusion: PerioTwin-DeltaCRED provides a validation-aware digital twin for periodontal treatment response, assessing calibration, fidelity, response stability, and credibility index instead of just discrimination. Classical models outperformed, and quantum architectures like DRU-VQC showed no advantage in noiseless six-qubit tests. This is among the first studies embedding and benchmarking quantum machine learning in a periodontal digital twin; more validation and noise testing is needed before clinical use.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment resp", "name": "PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction", "author": [{"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}], "datePublished": "2026-09-11", "isPartOf": {"@type": "Periodical", "name": "Frontiers in physiology", "issn": "1664-042X"}, "url": "https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/", "sameAs": "https://doi.org/10.3389/fphys.2026.1958029", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.3389/fphys.2026.1958029"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "42798377"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC13612316"}], "keywords": "Machine Learning, Model Calibration, Treatment Response Prediction, Quantum Machine Learning, Periodontal Digital Twin, Data Re-Uploading", "isAccessibleForFree": true, "license": "CC BY", "abstract": "Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin frameworks that capture multidimensional credibility rather than single-endpoint discrimination alone. This study aimed to develop and evaluate PerioTwin-DeltaCRED, a validation-aware periodontal digital twin that models treatment response as a longitudinal PPD and CAL response vector, and to benchmark classical and quantum machine-learning engines against that framework. Methods: Five hundred patients with Stage II-IV periodontitis were retrospectively assembled from the Saveetha DIAS system; treatment was observational, involving either scaling and root planing alone or with low-level laser therapy. A stratified 60:20:20 split (training n=300, validation n=100, test n=100) was used for all models, using only baseline predictors-follow-up measurements and outcome variables were excluded to prevent leakage. Classical learners (logistic regression, random forest, gradient boosting) were benchmarked for poor-response classification, PPD reduction, CAL gain, and residual deep-pocket risk. Three quantum architectures-VQC-Pauli, Data Re-Uploading VQC (DRU-VQC), and QSVC-along with a hybrid quantum-classical stack, were evaluated as exploratory engines; six principal components (83.6% of variance) were angle-encoded into six-qubit circuits. Hyperparameters were optimized by Optuna on the validation set, with the test set withheld until final assessment. Uncertainty was estimated by bootstrap resampling, and the Delta-PTFI summarized credibility. Results: Classical logistic regression was the strongest poor-response model (test AUROC 0.69, 95% CI 0.59-0.80; sensitivity 0.54, specificity 0.75), with random forest comparable (AUROC 0.68) and providing the best residual deep-pocket discrimination (AUROC 0.76). Continuous responses were predicted with modest error (PPD-reduction mean absolute error 0.37 mm; CAL-gain 0.31 mm); against observed changes of 1.20 ± 0.46 mm and 0.78 ± 0.36 mm, these errors were equivalent to an intercept-only baseline. Baseline CAL and periodontal stage were the dominant and most stable predictors (mean top-5 stability 0.75), and a two-variable model using stage and baseline CAL alone matched the full model (AUROC 0.71 versus 0.69). An exploratory composite credibility index (Delta-PTFI) was 0.62, falling to 0.25 when its continuous-outcome components were anchored to an intercept-only reference. No quantum architecture surpassed classical learning: the data re-uploading classifier (DRU-VQC) was the best quantum model (test AUROC 0.63), followed by the hybrid stack (0.60), VQC-Pauli (0.46), and QSVC (0.40). Classical learners restricted to the same six principal components reached AUROC 0.58-0.66, and the best of them (random forest, 0.66) still exceeded every quantum model. Conclusion: PerioTwin-DeltaCRED provides a validation-aware digital twin for periodontal treatment response, assessing calibration, fidelity, response stability, and credibility index instead of just discrimination. Classical models outperformed, and quantum architectures like DRU-VQC showed no advantage in noiseless six-qubit tests. This is among the first studies embedding and benchmarking quantum machine learning in a periodontal digital twin; more validation and noise testing is needed before clinical use."}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<h1>PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction</h1>
+<dl class="bib">
+<dt>Authors</dt><dd>Pradeep Kumar Yadalam</dd>
+<dt>Published in</dt><dd>Frontiers in physiology 2026 17:1958029</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.3389/fphys.2026.1958029">https://doi.org/10.3389/fphys.2026.1958029</a></dd>
+<dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/42798377/">PubMed 42798377</a> &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13612316/">PMC13612316</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY</dd>
+</dl>
+<h2>Abstract</h2>
+<h3>Background</h3>
+<p>Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin frameworks that capture multidimensional credibility rather than single-endpoint discrimination alone. This study aimed to develop and evaluate PerioTwin-DeltaCRED, a validation-aware periodontal digital twin that models treatment response as a longitudinal PPD and CAL response vector, and to benchmark classical and quantum machine-learning engines against that framework.</p>
+<h3>Methods</h3>
+<p>Five hundred patients with Stage II-IV periodontitis were retrospectively assembled from the Saveetha DIAS system; treatment was observational, involving either scaling and root planing alone or with low-level laser therapy. A stratified 60:20:20 split (training n=300, validation n=100, test n=100) was used for all models, using only baseline predictors-follow-up measurements and outcome variables were excluded to prevent leakage. Classical learners (logistic regression, random forest, gradient boosting) were benchmarked for poor-response classification, PPD reduction, CAL gain, and residual deep-pocket risk. Three quantum architectures-VQC-Pauli, Data Re-Uploading VQC (DRU-VQC), and QSVC-along with a hybrid quantum-classical stack, were evaluated as exploratory engines; six principal components (83.6% of variance) were angle-encoded into six-qubit circuits. Hyperparameters were optimized by Optuna on the validation set, with the test set withheld until final assessment. Uncertainty was estimated by bootstrap resampling, and the Delta-PTFI summarized credibility.</p>
+<h3>Results</h3>
+<p>Classical logistic regression was the strongest poor-response model (test AUROC 0.69, 95% CI 0.59-0.80; sensitivity 0.54, specificity 0.75), with random forest comparable (AUROC 0.68) and providing the best residual deep-pocket discrimination (AUROC 0.76). Continuous responses were predicted with modest error (PPD-reduction mean absolute error 0.37 mm; CAL-gain 0.31 mm); against observed changes of 1.20 ± 0.46 mm and 0.78 ± 0.36 mm, these errors were equivalent to an intercept-only baseline. Baseline CAL and periodontal stage were the dominant and most stable predictors (mean top-5 stability 0.75), and a two-variable model using stage and baseline CAL alone matched the full model (AUROC 0.71 versus 0.69). An exploratory composite credibility index (Delta-PTFI) was 0.62, falling to 0.25 when its continuous-outcome components were anchored to an intercept-only reference. No quantum architecture surpassed classical learning: the data re-uploading classifier (DRU-VQC) was the best quantum model (test AUROC 0.63), followed by the hybrid stack (0.60), VQC-Pauli (0.46), and QSVC (0.40). Classical learners restricted to the same six principal components reached AUROC 0.58-0.66, and the best of them (random forest, 0.66) still exceeded every quantum model.</p>
+<h3>Conclusion</h3>
+<p>PerioTwin-DeltaCRED provides a validation-aware digital twin for periodontal treatment response, assessing calibration, fidelity, response stability, and credibility index instead of just discrimination. Classical models outperformed, and quantum architectures like DRU-VQC showed no advantage in noiseless six-qubit tests. This is among the first studies embedding and benchmarking quantum machine learning in a periodontal digital twin; more validation and noise testing is needed before clinical use.</p>
+<h2>Keywords</h2><p><a class="tag" href="/keywords/#kw-machine-learning">Machine Learning</a> <a class="tag" href="/keywords/#kw-model-calibration">Model Calibration</a> <a class="tag" href="/keywords/#kw-treatment-response-prediction">Treatment Response Prediction</a> <a class="tag" href="/keywords/#kw-quantum-machine-learning">Quantum Machine Learning</a> <a class="tag" href="/keywords/#kw-periodontal-digital-twin">Periodontal Digital Twin</a> <a class="tag" href="/keywords/#kw-data-re-uploading">Data Re-Uploading</a></p>
+<p class="meta">Topics (OpenAlex): periodontitis, digital twin, probing depth, clinical attachment level, quantum machine learning, variational quantum circuits, quantum support vector classifier, hybrid quantum-classical models, low-level laser therapy, scaling and root planing, uncertainty estimation, bootstrapping</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a></p>
+<h2>Full text</h2><ul><li><a href="https://doi.org/10.3389/fphys.2026.1958029">DOI</a></li><li><a href="https://europepmc.org/articles/PMC13612316">Europe_PMC</a></li><li><a href="https://europepmc.org/articles/PMC13612316?pdf=render">Europe_PMC</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Pradeep Kumar Yadalam. PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction. Frontiers in physiology. 2026;17:1958029. https://doi.org/10.3389/fphys.2026.1958029</p>
+<pre>@article{yadalam2026_42798377,
+  author = {Pradeep Kumar Yadalam},
+  title = {PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction},
+  journal = {Frontiers in physiology},
+  year = {2026},
+  volume = {17},
+  pages = {1958029},
+  doi = {10.3389/fphys.2026.1958029},
+  pmid = {42798377},
+  issn = {1664-042X},
+}
+</pre>
+<p><a href="/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/citation.bib">BibTeX</a> &middot; <a href="/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/citation.ris">RIS</a></p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pradeep Kumar Yadalam — research catalogue</title>
+<title>Dr. Pradeep Kumar Yadalam | Periodontics and AI research</title>
 <meta name="description" content="Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.">
 <link rel="canonical" href="https://pkr2180.github.io/">
 <link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
@@ -14,14 +14,22 @@ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Aria
 .wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 header.site{border-bottom:1px solid var(--line);background:#fafbfc}
 header.site .wrap{padding:1rem 1.25rem}
-nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
 h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
 a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.05rem;color:var(--mut)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
 table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4f6f8;font-weight:600}
@@ -44,66 +52,51 @@ color:var(--mut);font-size:.9rem}
 code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
 pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
 </style>
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@type": "Person",
- "name": "Pradeep Kumar Yadalam",
- "alternateName": [
-  "P K Yadalam",
-  "Pradeep Kumar Y",
-  "Yadalam Pradeep Kumar",
-  "Yadalam, Pradeep Kumar"
- ],
- "identifier": "https://orcid.org/0000-0002-6653-4123",
- "url": "https://pkr2180.github.io/",
- "description": "Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.",
- "jobTitle": "Periodontist and AI researcher",
- "affiliation": {
-  "@type": "Organization",
-  "name": "Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India",
-  "identifier": "https://ror.org/0034me914",
-  "sameAs": "https://ror.org/0034me914"
- },
- "sameAs": [
-  "https://orcid.org/0000-0002-6653-4123",
-  "https://europepmc.org/search?query=AUTHORID%3A%220000-0002-6653-4123%22",
-  "https://openalex.org/works?filter=author.orcid:0000-0002-6653-4123"
- ]
-}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://pkr2180.github.io/#person", "name": "Pradeep Kumar Yadalam", "alternateName": ["P K Yadalam", "Pradeep Kumar Y", "Yadalam Pradeep Kumar", "Yadalam, Pradeep Kumar"], "honorificPrefix": "Dr.", "identifier": "https://orcid.org/0000-0002-6653-4123", "url": "https://pkr2180.github.io/", "description": "Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.", "jobTitle": "Periodontist and AI researcher", "knowsAbout": ["Machine learning in periodontal diagnosis and treatment", "Machine learning and deep learning methods", "Graph learning and interaction networks", "Oral cancer and oral potentially malignant disorders", "Antimicrobial resistance and oral microbiology", "Molecular docking, simulation and drug targets", "Dental biomaterials and implant surfaces"], "affiliation": {"@type": "Organization", "name": "Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India", "sameAs": "https://ror.org/0034me914"}, "sameAs": ["https://orcid.org/0000-0002-6653-4123", "https://europepmc.org/search?query=AUTHORID%3A%220000-0002-6653-4123%22", "https://openalex.org/works?filter=author.orcid:0000-0002-6653-4123", "https://github.com/Pkr2180"]}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
-<h1>Pradeep Kumar Yadalam</h1>
+<h1>Dr. Pradeep Kumar Yadalam</h1>
+<p class="role">Periodontist and AI researcher<br>Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India</p>
 <p class="lede">Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.</p>
-<table>
-<tr><th>Affiliation</th><td>Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India</td></tr>
-<tr><th>ORCID</th><td><a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a></td></tr>
-<tr><th>Indexed publications</th><td>125 (Europe PMC, 2026-12-24)</td></tr>
-</table>
-<p><a href="/publications/">Browse all publications</a> &middot; <a href="/research/">Research themes</a> &middot; <a href="/api/publications.json">Machine-readable catalogue</a></p>
-<h2>Most-cited work</h2>
-<p class="meta">Citation counts from Europe PMC, read 2026-12-24. Counts from different databases are reported separately and never added together.</p>
+<ul class="stats"><li><b>246</b> publications</li><li><b>183</b> open access</li><li><b>112</b> journals and books</li><li><b>45</b> in 2026</li></ul>
+<h2>Featured work</h2>
 <ul class="plain">
-<li><a href="/publications/integrating-whole-genome-sequencing-and-machine-learning-for-predicting/">Integrating whole genome sequencing and machine learning for predicting antimicrobial resistance in critical pathogens: a systematic review of antimicrobial susceptibility tests</a><br><span class="meta">PeerJ 2024 &middot; cited by 27</span></li>
-<li><a href="/publications/light-gradient-boosting-based-prediction-of-quality-of-life-among-oral-cancer/">Light gradient boosting-based prediction of quality of life among oral cancer-treated patients</a><br><span class="meta">BMC oral health 2024 &middot; cited by 24</span></li>
-<li><a href="/publications/periodontal-treatment-for-chronic-periodontitis-with-rheumatoid-arthritis/">Periodontal Treatment for Chronic Periodontitis With Rheumatoid Arthritis</a><br><span class="meta">International dental journal 2022 &middot; cited by 23</span></li>
-<li><a href="/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/">Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study</a><br><span class="meta">Frontiers in chemistry 2021 &middot; cited by 19</span></li>
-<li><a href="/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/">Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis</a><br><span class="meta">BMC oral health 2024 &middot; cited by 16</span></li>
-<li><a href="/publications/gene-interaction-network-analysis-reveals-ifi44l-as-a-drug-target-in-rheumatoid/">Gene Interaction Network Analysis Reveals IFI44L as a Drug Target in Rheumatoid Arthritis and Periodontitis</a><br><span class="meta">Molecules (Basel, Switzerland) 2022 &middot; cited by 16</span></li>
-<li><a href="/publications/machine-learning-in-the-detection-of-dental-cyst-tumor-and-abscess-lesions/">Machine learning in the detection of dental cyst, tumor, and abscess lesions</a><br><span class="meta">BMC oral health 2023 &middot; cited by 15</span></li>
-<li><a href="/publications/advancement-in-therapeutic-strategies-for-immune-mediated-oral-diseases/">Advancement in therapeutic strategies for immune-mediated oral diseases</a><br><span class="meta">Disease-a-month : DM 2023 &middot; cited by 14</span></li>
-<li><a href="/publications/gene-and-protein-interaction-network-analysis-in-the-epithelial-mesenchymal/">Gene and protein interaction network analysis in the epithelial-mesenchymal transition of Hertwig&#x27;s Epithelial Root Sheath reveals periodontal regenerative drug targets - An in silico study</a><br><span class="meta">Saudi journal of biological sciences 2022 &middot; cited by 12</span></li>
-<li><a href="/publications/future-drug-targets-in-periodontal-personalised-medicine-a-narrative-review/">Future Drug Targets in Periodontal Personalised Medicine-A Narrative Review</a><br><span class="meta">Journal of personalized medicine 2022 &middot; cited by 11</span></li>
+<li><a href="/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/">PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction</a><br><span class="meta">Frontiers in physiology &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/">Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis</a><br><span class="meta">Scientific Reports &middot; 2026 &middot; Open access</span></li>
 </ul>
+<h2>Latest publications</h2>
+<ul class="plain">
+<li><a href="/publications/spatial-transcriptomic-analysis-identifying-immune-stromal-niches-associated/">Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis</a><br><span class="meta">JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/diagnostic-accuracy-and-clinical-readiness-of-deep-learning-for-periodontal/">Diagnostic accuracy and clinical readiness of deep learning for periodontal bone-loss detection and staging on two-dimensional dental radiographs: A systematic review and meta-analysis</a><br><span class="meta">Journal of clinical and experimental dentistry &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/">PerioFM-Calib: A multi-task deep learning framework for high-sensitivity detection of severe radiographic bone loss on periapical radiographs with preliminary uncertainty assessment</a><br><span class="meta">Journal of clinical and experimental dentistry &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/ai-based-prediction-and-classification-of-root-caries-using-radiographic-images/">AI-based prediction and classification of root caries using radiographic images</a><br><span class="meta">Minerva Dental and Oral Science &middot; 2026 &middot; Cited by 4</span></li>
+<li><a href="/publications/latent-space-clustering-and-feature-interpretation-in-graphcroc-encoded/">Latent-space clustering and feature interpretation in GraphCROC-Encoded periodontal disease, focusing on anterior and posterior bone loss prediction</a><br><span class="meta">Journal of oral biology and craniofacial research &middot; 2026 &middot; Open access &middot; Cited by 1</span></li>
+<li><a href="/publications/dentaledu-ai-graph-mapping-evidence-grounded-and-knowledge-structured-ai-for/">DentalEdu-AI graph: mapping evidence-grounded and knowledge-structured AI for dental education, assessment, and accuracy</a><br><span class="meta">The Saudi dental journal &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/dynamic-navigation-versus-conventional-freehand-technique-for-injectable-gutta/">Dynamic navigation versus conventional freehand technique for injectable gutta-percha removal in endodontic retreatment: A comparative in vitro study</a><br><span class="meta">Journal of oral biology and craniofacial research &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/federated-multi-omics-learning-reveals-a-conserved-epithelial-immune-commitment/">Federated Multi-Omics Learning Reveals a Conserved Epithelial Immune Commitment Axis Associated with Epithelial Immune Commitment in Periodontitis Across Distributed Cohorts</a><br><span class="meta">The Journal of Basic and Clinical Dentistry &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/early-response-driven-tooth-survival-prognostication-after-periodontal-therapy/">Early Response-driven Tooth Survival Prognostication after Periodontal Therapy: A Cox-based Machine Learning Survival Model</a><br><span class="meta">JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH &middot; 2026</span></li>
+<li><a href="/publications/comparative-analysis-of-graph-attention-and-graph-convolutional-networks-for/">Comparative Analysis of Graph Attention and Graph Convolutional Networks for Predicting Candidate SNP-miRNA-DrugInteractions in Integrated Regulatory Datasets</a><br><span class="meta">Acta odontologica latinoamericana : AOL &middot; 2026 &middot; Open access</span></li>
+</ul>
+<p><a href="/publications/">See all publications</a></p>
+<h2>Most cited</h2>
+<ul class="plain">
+<li><a href="/publications/light-gradient-boosting-based-prediction-of-quality-of-life-among-oral-cancer/">Light gradient boosting-based prediction of quality of life among oral cancer-treated patients</a><br><span class="meta">BMC oral health &middot; 2024 &middot; Open access &middot; Cited by 87</span></li>
+<li><a href="/publications/integrating-whole-genome-sequencing-and-machine-learning-for-predicting/">Integrating whole genome sequencing and machine learning for predicting antimicrobial resistance in critical pathogens: a systematic review of antimicrobial susceptibility tests</a><br><span class="meta">PeerJ &middot; 2024 &middot; Review &middot; Open access &middot; Cited by 64</span></li>
+<li><a href="/publications/machine-learning-in-the-detection-of-dental-cyst-tumor-and-abscess-lesions/">Machine learning in the detection of dental cyst, tumor, and abscess lesions</a><br><span class="meta">BMC oral health &middot; 2023 &middot; Open access &middot; Cited by 55</span></li>
+<li><a href="/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/">Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study</a><br><span class="meta">Frontiers in chemistry &middot; 2021 &middot; Open access &middot; Cited by 40</span></li>
+<li><a href="/publications/artificial-intelligence-powered-prediction-of-aim-2-inflammasome-sequences/">Artificial intelligence-powered prediction of AIM-2 inflammasome sequences using transformers and graph attention networks in periodontal inflammation</a><br><span class="meta">Scientific reports &middot; 2025 &middot; Open access &middot; Cited by 37</span></li>
+<li><a href="/publications/machine-learning-predicts-patient-tangible-outcomes-after-dental-implant-surgery/">Machine Learning Predicts Patient Tangible Outcomes After Dental Implant Surgery</a><br><span class="meta">IEEE Access &middot; 2022 &middot; Open access &middot; Cited by 35</span></li>
+<li><a href="/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/">Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis</a><br><span class="meta">BMC oral health &middot; 2024 &middot; Open access &middot; Cited by 34</span></li>
+<li><a href="/publications/comparison-of-light-gradient-boosting-and-logistic-regression-for-interactomic/">Comparison of light gradient boosting and logistic regression for interactomic hub genes in Porphyromonas gingivalis and Fusobacterium nucleatum-induced periodontitis with Alzheimer&#x27;s disease</a><br><span class="meta">Frontiers in oral health &middot; 2025 &middot; Open access &middot; Cited by 33</span></li>
+</ul>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a> <a class="tag" href="/research/oral-oncology/">Oral cancer and oral potentially malignant disorders</a> <a class="tag" href="/research/antimicrobial-resistance/">Antimicrobial resistance and oral microbiology</a> <a class="tag" href="/research/molecular-modelling/">Molecular docking, simulation and drug targets</a> <a class="tag" href="/research/biomaterials/">Dental biomaterials and implant surfaces</a></p>
 </main>
 <footer class="site"><div class="wrap">
 <p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
 ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
-<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
-required to read any page. This site carries no hidden text and no text addressed to
-automated readers.</p>
-<p><a href="/api/publications.json">JSON</a> &middot;
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
 <a href="/api/publications.csv">CSV</a> &middot;
 <a href="/publications.bib">BibTeX</a> &middot;
 <a href="/sitemap.xml">Sitemap</a> &middot;

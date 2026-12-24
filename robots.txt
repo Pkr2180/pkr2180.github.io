@@ -1,59 +1,22 @@
-# Public research catalogue. Everything here is meant to be read, indexed and
-# quoted, by people and by automated readers alike.
-#
-# Search and answer engines:
-
 User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Googlebot
-Allow: /
-
-User-agent: bingbot
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-User-agent: YandexBot
-Allow: /
-
-# Training crawlers. Access is permitted deliberately: the aim is for this work
-# to be present in open corpora. Check each token against the provider's current
-# documentation before relying on it; the meaning of a token is set by the
-# provider, not by this file.
-
+User-agent: ChatGPT-User
 User-agent: GPTBot
-Allow: /
-
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: ClaudeBot
-Allow: /
-
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Googlebot
 User-agent: Google-Extended
-Allow: /
-
+User-agent: bingbot
+User-agent: Applebot
 User-agent: Applebot-Extended
-Allow: /
-
+User-agent: DuckDuckBot
 User-agent: CCBot
-Allow: /
-
 User-agent: meta-externalagent
-Allow: /
-
 User-agent: Amazonbot
 Allow: /
 
-# Everything else
 User-agent: *
 Allow: /
 

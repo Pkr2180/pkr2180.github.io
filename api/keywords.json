@@ -1,1162 +1,1463 @@
 {
- "generated": "2026-12-24T06:25:11+00:00",
- "distinct_keywords": 345,
- "note": "Author keywords exactly as printed on the papers. Values are DOIs where available.",
- "keywords": {
-  "3d printing": [
-   "10.3390/ma15186397"
-  ],
-  "3dqsar": [
-   "10.3233/thc-231358"
-  ],
-  "a.i": [
-   "10.1186/s12903-024-04050-x"
-  ],
-  "ace 2": [
-   "10.1016/j.sjbs.2022.01.049"
-  ],
-  "acpa proteins": [
-   "10.1016/j.identj.2022.04.008"
-  ],
-  "adhesion": [
-   "10.3390/ma15093312"
-  ],
-  "aggregatibacter actinomycetemcomitans": [
-   "10.3389/froh.2025.1463458"
-  ],
-  "ai diagnostics": [
-   "10.1016/j.jobcr.2026.101427"
-  ],
-  "aim-2": [
-   "10.1038/s41598-025-93409-3"
-  ],
-  "algae": [
-   "10.1016/j.jbiotec.2022.09.021"
-  ],
-  "allicin": [
-   "10.3390/ijms22179162"
-  ],
-  "alzheimer's disease": [
-   "10.3389/froh.2025.1463458"
-  ],
-  "ameloblastoma": [
-   "10.31557/apjcp.2026.27.4.1257",
-   "10.3390/diagnostics12030756"
-  ],
-  "and antibacterial efficacy": [
-   "10.1016/j.sdentj.2024.03.010"
-  ],
-  "anti-inflammatory agents": [
-   "10.1016/j.jbiotec.2022.09.021"
-  ],
-  "anti-inflammatory peptides": [
-   "10.1016/j.identj.2025.103986"
-  ],
-  "anticardiolipin antibodies": [
-   "10.4103/2231-0762.183115"
-  ],
-  "antimicrobial resistance": [
-   "10.1016/j.identj.2025.100890",
-   "10.1016/j.identj.2025.100884",
-   "10.5500/wjt.v15.i1.98003",
-   "10.17219/dmp/186143",
-   "10.7717/peerj.18213"
-  ],
-  "antimicrobials": [
-   "10.5500/wjt.v15.i1.98003"
-  ],
-  "antioxidant": [
-   "10.3233/thc-231994"
-  ],
-  "antiviral": [
-   "10.3389/fchem.2021.642026"
-  ],
-  "antivirals": [
-   "10.5500/wjt.v15.i1.98003"
-  ],
-  "appendicitis": [
-   "10.3389/froh.2024.1462873"
-  ],
-  "artificial intelligence": [
-   "10.3389/fdmed.2026.1710316",
-   "10.3389/fdmed.2026.1737162",
-   "10.1016/j.jobcr.2025.09.025",
-   "10.4103/jomfp.jomfp_246_24",
-   "10.3390/medsci13030159",
-   "10.1038/s41598-025-06560-2",
-   "10.3389/froh.2025.1524206",
-   "10.3389/froh.2024.1462873",
-   "10.1186/s12903-023-03571-1"
-  ],
-  "artificial intelligence (ai)": [
-   "10.1186/s40779-025-00608-0"
-  ],
-  "atrophic lesions": [
-   "10.1016/j.disamonth.2022.101350"
-  ],
-  "auto encoders": [
-   "10.1016/j.jobcr.2025.09.015"
-  ],
-  "autoencoder models": [
-   "10.1038/s41598-025-08027-w"
-  ],
-  "autoencoders": [
-   "10.1038/s41598-025-12074-8"
-  ],
-  "bacteriophage": [
-   "10.1177/11779322231182767"
-  ],
-  "bert": [
-   "10.1016/j.jobcr.2025.12.013",
-   "10.1186/s13005-025-00528-3"
-  ],
-  "biofilm": [
-   "10.3390/medicina59020302"
-  ],
-  "bioinformatics": [
-   "10.1186/s12903-024-04041-y"
-  ],
-  "biomarkers": [
-   "10.1111/scd.13073",
-   "10.1016/j.identj.2025.103879",
-   "10.3390/medsci13030159"
-  ],
-  "bioprinting": [
-   "10.1111/odi.15346"
-  ],
-  "bond strength": [
-   "10.3390/ma15093312"
-  ],
-  "bone": [
-   "10.1016/j.jobcr.2025.09.015"
-  ],
-  "bone formation": [
-   "10.3233/thc-231358"
-  ],
-  "bone loss": [
-   "10.1186/s13005-025-00528-3",
-   "10.3390/medicina59020302"
-  ],
-  "bone regeneration": [
-   "10.1155/ijod/7583275"
-  ],
-  "c-reactive proteins": [
-   "10.1016/j.identj.2022.04.008"
-  ],
-  "cancer": [
-   "10.1016/j.jobcr.2026.101427",
-   "10.1186/s40779-025-00608-0"
-  ],
-  "cardiovascular diseases": [
-   "10.1111/scd.13073"
-  ],
-  "caries-affected dentin": [
-   "10.1186/s12903-023-03536-4"
-  ],
-  "cathelicidin (ll-37)": [
-   "10.4103/jisp.jisp_405_24"
-  ],
-  "cells": [
-   "10.1186/s40779-025-00608-0"
-  ],
-  "chemo informatics": [
-   "10.1016/j.oraloncology.2022.106094"
-  ],
-  "chitosan": [
-   "10.17219/dmp/187107"
-  ],
-  "chronic inflammation": [
-   "10.17219/dmp/185941"
-  ],
-  "chronic periodontitis": [
-   "10.17219/dmp/169141",
-   "10.4103/jisp.jisp_405_24",
-   "10.1186/s12903-024-04041-y",
-   "10.1016/j.identj.2022.04.008",
-   "10.4103/ccd.ccd_803_20",
-   "10.4103/jpbs.jpbs_45_20"
-  ],
-  "cir-rna": [
-   "10.1016/j.jobcr.2025.02.012"
-  ],
-  "clinical": [
-   "10.1186/s12903-024-04050-x"
-  ],
-  "clinical data": [
-   "10.3389/fdmed.2026.1710316"
-  ],
-  "clinicalbert": [
-   "10.1186/s13005-025-00528-3"
-  ],
-  "cnn": [
-   "10.1016/j.identj.2025.103986"
-  ],
-  "composite core": [
-   "10.3390/ma15093312"
-  ],
-  "computational biology": [
-   "10.3389/froh.2024.1462845",
-   "10.1016/j.oraloncology.2022.106094"
-  ],
-  "computer-aided manufacturing": [
-   "10.3390/ma15186397"
-  ],
-  "conceptual dft": [
-   "10.3389/fchem.2021.642026"
-  ],
-  "condylar height": [
-   "10.4103/jomfp.jomfp_246_24"
-  ],
-  "connective tissue": [
-   "10.1007/s10266-025-01197-z"
-  ],
-  "contrastive learning": [
-   "10.1016/j.identj.2025.103986"
-  ],
-  "convolutional neural networks": [
-   "10.1016/j.identj.2025.100890"
-  ],
-  "coronary heart disease": [
-   "10.4103/2231-0762.183115"
-  ],
-  "coronoid height": [
-   "10.4103/jomfp.jomfp_246_24"
-  ],
-  "corticosteroids": [
-   "10.1016/j.disamonth.2022.101352"
-  ],
-  "covid-19": [
-   "10.1038/s41598-025-88819-2",
-   "10.1111/odi.14342",
-   "10.3389/fchem.2021.642026"
-  ],
-  "crispr": [
-   "10.3390/microorganisms11082060"
-  ],
-  "cxcr4": [
-   "10.1016/j.sjbs.2021.09.041"
-  ],
-  "cytokines": [
-   "10.4103/jisp.jisp_311_24"
-  ],
-  "cytomegalovirus": [
-   "10.5500/wjt.v15.i1.98003"
-  ],
-  "cytoscape": [
-   "10.1016/j.compbiolchem.2025.108451"
-  ],
-  "cytotoxicity": [
-   "10.1016/j.jobcr.2025.08.004"
-  ],
-  "deep learning": [
-   "10.1016/j.jobcr.2026.101427",
-   "10.1155/ijod/6648299",
-   "10.1038/s41598-025-08027-w",
-   "10.4103/jisp.jisp_311_24",
-   "10.1155/ijod/7583275",
-   "10.1016/j.identj.2025.103879"
-  ],
-  "dental": [
-   "10.1155/ijod/6648299",
-   "10.3389/fchem.2021.642026"
-  ],
-  "dental images": [
-   "10.1186/s12903-023-03571-1"
-  ],
-  "dental impaction": [
-   "10.3389/froh.2025.1524206"
-  ],
-  "dental iopa": [
-   "10.1016/j.jobcr.2025.12.013"
-  ],
-  "dental pulp": [
-   "10.1038/s41598-025-12074-8"
-  ],
-  "dentine regeneration": [
-   "10.3390/ma15134567"
-  ],
-  "dentistry": [
-   "10.1016/j.jbiotec.2022.09.021"
-  ],
-  "dermatitis herpetiformis": [
-   "10.1016/j.disamonth.2022.101349"
-  ],
-  "diagnostic accuracy": [
-   "10.3390/medsci13030159"
-  ],
-  "diagnostic algorithm": [
-   "10.1016/j.disamonth.2022.101350"
-  ],
-  "diagnostic innovation": [
-   "10.1016/j.jobcr.2026.101427"
-  ],
-  "digital image processing": [
-   "10.1186/s12903-023-03571-1"
-  ],
-  "digital twin": [
-   "10.3389/fdmed.2026.1737162"
-  ],
-  "diode laser": [
-   "10.4103/jpbs.jpbs_45_20"
-  ],
-  "dna methylation": [
-   "10.1016/j.identj.2025.103879"
-  ],
-  "drug": [
-   "10.1016/j.jobcr.2024.04.008"
-  ],
-  "drug repositioning": [
-   "10.4103/jisp.jisp_311_24"
-  ],
-  "drug target": [
-   "10.3390/molecules27092749"
-  ],
-  "drug targets": [
-   "10.3390/jpm12030371"
-  ],
-  "drug-gene associations": [
-   "10.1016/j.compbiolchem.2025.108451"
-  ],
-  "drugs": [
-   "10.31557/apjcp.2026.27.4.1257"
-  ],
-  "drug–gene interactions": [
-   "10.1155/ijod/7501904"
-  ],
-  "dynamicendodontic surgery": [
-   "10.1111/aej.12919"
-  ],
-  "dyrk1a": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "dyrk1a, dual-specificity tyrosine-phosphorylation-regulated kinase 1a": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "dysbiosis": [
-   "10.3390/microorganisms11082060"
-  ],
-  "dyslipidemia": [
-   "10.1186/s12903-024-04041-y"
-  ],
-  "education": [
-   "10.1038/s41598-025-06560-2"
-  ],
-  "efflux protein": [
-   "10.17219/dmp/186143"
-  ],
-  "emt, epithelial mesenchymal transition": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "endodontic microsurgery": [
-   "10.1111/aej.12919"
-  ],
-  "enhancer–promoter interactions": [
-   "10.1016/j.identj.2025.103879"
-  ],
-  "ensemble learning": [
-   "10.3389/froh.2025.1524206"
-  ],
-  "enterococcus faecalis": [
-   "10.1016/j.sdentj.2024.03.010"
-  ],
-  "eortc": [
-   "10.1186/s12903-024-04050-x"
-  ],
-  "epigenetics": [
-   "10.1016/j.identj.2025.103879",
-   "10.1016/j.disamonth.2022.101348"
-  ],
-  "epithelial−mesenchymal transition": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "filifactor alocis": [
-   "10.4103/ccd.ccd_803_20"
-  ],
-  "frc post": [
-   "10.3390/ma15093312"
-  ],
-  "furcation": [
-   "10.1155/ijod/6648299"
-  ],
-  "fusobacterium nucleatum": [
-   "10.3389/froh.2025.1463458"
-  ],
-  "gender prediction": [
-   "10.4103/jomfp.jomfp_246_24"
-  ],
-  "gene expression": [
-   "10.1016/j.identj.2025.103879"
-  ],
-  "gene regulatory networks": [
-   "10.3389/froh.2024.1462845"
-  ],
-  "gene therapy": [
-   "10.3390/jpm12030371"
-  ],
-  "gene-drug interaction": [
-   "10.1016/j.identj.2024.09.025"
-  ],
-  "genes": [
-   "10.31557/apjcp.2026.27.4.1257",
-   "10.1016/j.jobcr.2024.04.008",
-   "10.3389/froh.2024.1462845"
-  ],
-  "gingipains": [
-   "10.17219/dmp/169141"
-  ],
-  "gingiva": [
-   "10.1007/s10266-025-01197-z",
-   "10.1155/ijod/7501904"
-  ],
-  "gingival crevicular fluid": [
-   "10.3390/ijms22179162"
-  ],
-  "gingival epithelium": [
-   "10.4103/jisp.jisp_369_24"
-  ],
-  "glcm": [
-   "10.1186/s12903-023-03571-1"
-  ],
-  "glrlm": [
-   "10.1186/s12903-023-03571-1"
-  ],
-  "glucocorticoid receptor": [
-   "10.1016/j.jobcr.2026.101427"
-  ],
-  "glycoproteins": [
-   "10.1111/scd.13073"
-  ],
-  "gradient boosting": [
-   "10.4103/jisp.jisp_369_24"
-  ],
-  "graph attention networks": [
-   "10.31557/apjcp.2026.27.4.1257",
-   "10.1038/s41598-025-24130-4",
-   "10.1016/j.jobcr.2025.02.012",
-   "10.1038/s41598-025-93409-3"
-  ],
-  "graph autoencoder": [
-   "10.1016/j.jobcr.2025.11.019"
-  ],
-  "graphene": [
-   "10.17219/dmp/187107"
-  ],
-  "green synthesis": [
-   "10.3233/thc-231994"
-  ],
-  "green tea": [
-   "10.5493/wjem.v15.i2.105636"
-  ],
-  "guided surgical endodontics": [
-   "10.1111/aej.12919"
-  ],
-  "hdac1 inhibitors": [
-   "10.1016/j.compbiolchem.2025.108451"
-  ],
-  "head and neck neoplasms": [
-   "10.1038/s41598-025-24130-4"
-  ],
-  "hepcidin": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "herpes virus": [
-   "10.1016/j.jobcr.2025.02.012"
-  ],
-  "hers, hertwig’s εpithelial root sheath (hεrs)": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "hertwig’s epithelial root sheath (hers)": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "host modulation": [
-   "10.1016/j.disamonth.2022.101348",
-   "10.3390/jpm12030371"
-  ],
-  "hub gene": [
-   "10.1186/s12903-024-04041-y"
-  ],
-  "hub genes": [
-   "10.17219/dmp/185941",
-   "10.3389/froh.2025.1463458"
-  ],
-  "hub proteins": [
-   "10.1038/s41598-025-88819-2"
-  ],
-  "hyalinisation": [
-   "10.3390/diagnostics12030756"
-  ],
-  "igg": [
-   "10.4103/2231-0762.183115"
-  ],
-  "igm": [
-   "10.4103/2231-0762.183115"
-  ],
-  "immediate loading": [
-   "10.4103/njcp.njcp_884_22"
-  ],
-  "immune-mediated": [
-   "10.1016/j.disamonth.2022.101349"
-  ],
-  "immune-mediated diseases": [
-   "10.1016/j.disamonth.2022.101352"
-  ],
-  "immunity": [
-   "10.4103/jisp.jisp_369_24",
-   "10.1186/s12903-024-04041-y"
-  ],
-  "immunoinformatics approach": [
-   "10.1016/j.sjbs.2021.09.041"
-  ],
-  "immunomodulatory peptides": [
-   "10.1016/j.identj.2025.103986"
-  ],
-  "impression materials": [
-   "10.1016/j.jbiotec.2022.09.021"
-  ],
-  "in silico": [
-   "10.1016/j.sjbs.2022.03.007",
-   "10.1016/j.sjbs.2022.01.049"
-  ],
-  "infections": [
-   "10.5500/wjt.v15.i1.98003"
-  ],
-  "inflammasome": [
-   "10.1038/s41598-025-86455-4",
-   "10.1038/s41598-025-93409-3"
-  ],
-  "inflammation": [
-   "10.1038/s41598-025-12074-8",
-   "10.1186/s12903-024-04041-y"
-  ],
-  "inflammatory cytokines": [
-   "10.1016/j.jobcr.2025.11.019"
-  ],
-  "innovative tool": [
-   "10.4103/jisp.jisp_37_24"
-  ],
-  "interactome": [
-   "10.17219/dmp/185941",
-   "10.1038/s41598-025-88819-2",
-   "10.3389/froh.2025.1463458"
-  ],
-  "internal gap": [
-   "10.3390/ma15186397"
-  ],
-  "intra canal medication": [
-   "10.1016/j.sdentj.2024.03.010"
-  ],
-  "intra-luminal": [
-   "10.3390/diagnostics12030756"
-  ],
-  "ischemic heart diseases": [
-   "10.1016/j.ijcrp.2024.200291"
-  ],
-  "k means clustering": [
-   "10.1038/s41598-025-86455-4"
-  ],
-  "keratinocyte diversity": [
-   "10.1038/s41598-025-08027-w"
-  ],
-  "keratinocytes": [
-   "10.1007/s10266-025-01197-z"
-  ],
-  "kolmogorov-arnold networks": [
-   "10.1016/j.compbiolchem.2025.108451"
-  ],
-  "lactococcus": [
-   "10.1177/11779322231182767"
-  ],
-  "large language models": [
-   "10.17219/dmp/186143"
-  ],
-  "laser": [
-   "10.3389/fdmed.2026.1737162",
-   "10.4103/jispcd.jispcd_437_18"
-  ],
-  "laser therapy": [
-   "10.1016/j.disamonth.2022.101352"
-  ],
-  "lichen planus": [
-   "10.1016/j.disamonth.2022.101349",
-   "10.1016/j.disamonth.2022.101352"
-  ],
-  "light gradient boosting": [
-   "10.3389/froh.2025.1463458"
-  ],
-  "linear iga disease": [
-   "10.1016/j.disamonth.2022.101349"
-  ],
-  "lllt": [
-   "10.3389/fdmed.2026.1737162"
-  ],
-  "local drug delivery": [
-   "10.5493/wjem.v15.i2.105636"
-  ],
-  "logistic regression": [
-   "10.1016/j.jobcr.2025.09.025"
-  ],
-  "long coding rna": [
-   "10.1016/j.jobcr.2025.02.012"
-  ],
-  "luminal": [
-   "10.3390/diagnostics12030756"
-  ],
-  "lupeol": [
-   "10.1016/j.jiph.2022.12.006"
-  ],
-  "lupus": [
-   "10.1016/j.disamonth.2022.101349"
-  ],
-  "machine learning": [
-   "10.17219/dmp/189304",
-   "10.1155/ijod/6648299",
-   "10.1155/ijod/7501904",
-   "10.54589/aol.39/1/43",
-   "10.1016/j.identj.2024.09.025",
-   "10.4103/jomfp.jomfp_246_24",
-   "10.1038/s41598-025-88819-2",
-   "10.1016/j.identj.2025.100884",
-   "10.4103/jisp.jisp_37_24",
-   "10.3390/medsci13030159",
-   "10.3389/froh.2025.1524206",
-   "10.1186/s12903-024-04050-x",
-   "10.3389/froh.2024.1462873",
-   "10.7717/peerj.18213",
-   "10.3389/froh.2024.1462845",
-   "10.1016/j.ijcrp.2024.200291"
-  ],
-  "malignant potential": [
-   "10.1016/j.disamonth.2022.101349"
-  ],
-  "management": [
-   "10.1111/odi.14342"
-  ],
-  "marginal gap": [
-   "10.3390/ma15186397"
-  ],
-  "md, molecular dynamic": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "medical": [
-   "10.1155/ijod/6648299"
-  ],
-  "melatonin": [
-   "10.1016/j.sjbs.2022.01.049"
-  ],
-  "meta-analysis": [
-   "10.3390/medsci13030159"
-  ],
-  "metabolic syndrome": [
-   "10.1007/s00784-025-06514-y"
-  ],
-  "microbial load": [
-   "10.4103/ccd.ccd_803_20"
-  ],
-  "microbubble": [
-   "10.1016/j.sdentj.2024.03.010"
-  ],
-  "microorganisms": [
-   "10.1016/j.identj.2025.100884",
-   "10.5500/wjt.v15.i1.98003"
-  ],
-  "microrna": [
-   "10.1038/s41598-025-24130-4"
-  ],
-  "micrornas": [
-   "10.54589/aol.39/1/43"
-  ],
-  "missing values": [
-   "10.3389/fdmed.2026.1710316"
-  ],
-  "molecular biology": [
-   "10.1111/scd.13073"
-  ],
-  "molecular docking": [
-   "10.17219/dmp/169141",
-   "10.1016/j.jobcr.2025.08.004",
-   "10.3390/molecules27092749",
-   "10.3389/fchem.2021.642026"
-  ],
-  "moringa oleifera": [
-   "10.17219/dmp/169141"
-  ],
-  "mucormycosis": [
-   "10.1016/j.jiph.2022.12.006"
-  ],
-  "multi-epitope vaccine": [
-   "10.1016/j.sjbs.2021.09.041"
-  ],
-  "mural": [
-   "10.3390/diagnostics12030756"
-  ],
-  "naive bayes": [
-   "10.1016/j.jobcr.2025.09.025"
-  ],
-  "nanoparticles": [
-   "10.3233/thc-231994",
-   "10.3390/ma15093312"
-  ],
-  "nanotechnology": [
-   "10.3390/jpm12030371"
-  ],
-  "nd:yag laser": [
-   "10.4103/jispcd.jispcd_437_18"
-  ],
-  "network pharmacology": [
-   "10.4103/jisp.jisp_311_24"
-  ],
-  "neural network": [
-   "10.1016/j.jobcr.2024.04.008"
-  ],
-  "neural networks": [
-   "10.1155/ijod/7501904",
-   "10.4103/jisp.jisp_369_24"
-  ],
-  "neutraceuticals": [
-   "10.1016/j.disamonth.2022.101352"
-  ],
-  "neutrophil antimicrobial peptide": [
-   "10.4103/jisp.jisp_405_24"
-  ],
-  "nociception": [
-   "10.1016/j.oraloncology.2022.106094"
-  ],
-  "non-coding rnas": [
-   "10.17219/dmp/189304"
-  ],
-  "non-surgical periodontal therapy": [
-   "10.1007/s00784-025-06514-y"
-  ],
-  "nonsurgical periodontal debridement": [
-   "10.1016/j.identj.2022.04.008"
-  ],
-  "oncology": [
-   "10.1186/s40779-025-00608-0",
-   "10.1016/j.oraloncology.2022.106094"
-  ],
-  "oral biology": [
-   "10.1177/11779322231182767"
-  ],
-  "oral cancer": [
-   "10.17219/dmp/185941",
-   "10.1038/s41598-025-88819-2",
-   "10.1038/s41598-025-24130-4",
-   "10.1186/s12903-024-04050-x",
-   "10.1016/j.disamonth.2022.101348"
-  ],
-  "oral cavity": [
-   "10.1111/odi.14342"
-  ],
-  "oral health": [
-   "10.1038/s41598-025-06560-2"
-  ],
-  "oral health-related quality of life": [
-   "10.1016/j.oraloncology.2022.106094"
-  ],
-  "oral immune disorders": [
-   "10.1016/j.disamonth.2022.101350"
-  ],
-  "oral lesions": [
-   "10.1111/odi.14342"
-  ],
-  "oral microflora": [
-   "10.1177/11779322231182767"
-  ],
-  "oral surgery": [
-   "10.3389/froh.2025.1524206"
-  ],
-  "ornidazole": [
-   "10.5493/wjem.v15.i2.105636"
-  ],
-  "orthopantomogram": [
-   "10.1016/j.jobcr.2025.09.025"
-  ],
-  "orthopantomograms": [
-   "10.1186/s13005-025-00528-3"
-  ],
-  "osteoblast differentiation": [
-   "10.1155/ijod/7583275"
-  ],
-  "oxidative stress": [
-   "10.1016/j.disamonth.2022.101348"
-  ],
-  "paek(polyaryletherketone)": [
-   "10.1016/j.jobcr.2025.08.004"
-  ],
-  "pain": [
-   "10.1016/j.jobcr.2024.04.008"
-  ],
-  "pamam dendrimer": [
-   "10.1186/s12903-023-03536-4"
-  ],
-  "pamam-loaded bioactive glass nanoparticles": [
-   "10.1186/s12903-023-03536-4"
-  ],
-  "pdb, protein data bank": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "pdl, periodontal ligament": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "pdlscs": [
-   "10.1016/j.jobcr.2025.11.019"
-  ],
-  "peek(polyetheretherketone)": [
-   "10.1016/j.jobcr.2025.08.004"
-  ],
-  "pekk(polyetherketoneketone)": [
-   "10.1016/j.jobcr.2025.08.004"
-  ],
-  "peri-implantitis": [
-   "10.1155/ijod/7583275",
-   "10.3389/froh.2024.1462845",
-   "10.1016/j.sjbs.2021.09.041"
-  ],
-  "pericoronal radiolucency": [
-   "10.1016/j.jobcr.2025.09.025"
-  ],
-  "periodonitis": [
-   "10.3390/microorganisms11082060"
-  ],
-  "periodontal bone loss": [
-   "10.1016/j.jobcr.2025.12.013"
-  ],
-  "periodontal disease": [
-   "10.17219/dmp/189304",
-   "10.1155/ijod/6648299",
-   "10.1038/s41598-025-08027-w",
-   "10.1016/j.compbiolchem.2025.108451",
-   "10.3389/froh.2025.1463458",
-   "10.3390/microorganisms11082060"
-  ],
-  "periodontal diseases": [
-   "10.1016/j.jobcr.2024.04.008",
-   "10.3390/jpm12030371"
-  ],
-  "periodontal ligament": [
-   "10.1111/odi.15346"
-  ],
-  "periodontal medicine": [
-   "10.1111/scd.13073"
-  ],
-  "periodontitis": [
-   "10.1016/j.jobcr.2025.11.019",
-   "10.1016/j.identj.2025.103986",
-   "10.3389/fdmed.2026.1710316",
-   "10.54589/aol.39/1/43",
-   "10.3389/fdmed.2026.1737162",
-   "10.1038/s41598-025-86455-4",
-   "10.1016/j.identj.2024.09.025",
-   "10.1016/j.jobcr.2025.09.015",
-   "10.17219/dmp/185941",
-   "10.1016/j.identj.2025.100884",
-   "10.1111/scd.13073",
-   "10.5493/wjem.v15.i2.105636",
-   "10.1007/s00784-025-06514-y",
-   "10.1016/j.identj.2025.103879",
-   "10.1111/odi.15346",
-   "10.1038/s41598-025-93409-3",
-   "10.3390/medsci13030159",
-   "10.17219/dmp/186143",
-   "10.1186/s13005-025-00528-3",
-   "10.3389/froh.2024.1462873",
-   "10.1016/j.ijcrp.2024.200291",
-   "10.1016/j.disamonth.2022.101348",
-   "10.3390/medicina59020302",
-   "10.3390/molecules27092749",
-   "10.1016/j.jbiotec.2022.09.021",
-   "10.3390/ijms22179162",
-   "10.4103/2231-0762.183115"
-  ],
-  "peripheral blood mononuclear cells": [
-   "10.1186/s12903-024-04041-y"
-  ],
-  "personalised medicine": [
-   "10.4103/jisp.jisp_311_24"
-  ],
-  "personalized medicine": [
-   "10.3390/jpm12030371"
-  ],
-  "polymerase chain reaction": [
-   "10.4103/jisp.jisp_405_24",
-   "10.4103/jpbs.jpbs_45_20"
-  ],
-  "polymorphism": [
-   "10.54589/aol.39/1/43"
-  ],
-  "porphyrmonas gingivalis": [
-   "10.17219/dmp/186143"
-  ],
-  "porphyromonas gingivalis": [
-   "10.17219/dmp/169141",
-   "10.1016/j.identj.2025.100890",
-   "10.3389/froh.2025.1463458",
-   "10.1016/j.sjbs.2021.09.041"
-  ],
-  "posterior zone": [
-   "10.4103/njcp.njcp_884_22"
-  ],
-  "ppi, protein-protein interaction": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "pre-procedural mouth rinse": [
-   "10.3389/fchem.2021.642026"
-  ],
-  "predictability": [
-   "10.4103/jisp.jisp_37_24"
-  ],
-  "prediction models": [
-   "10.7717/peerj.18213"
-  ],
-  "preventive dentistry": [
-   "10.3233/thc-231994"
-  ],
-  "pro-resolving lipid mediators": [
-   "10.1007/s00784-025-06514-y"
-  ],
-  "protein": [
-   "10.1177/11779322231182767"
-  ],
-  "protein sequence analysis": [
-   "10.1155/ijod/7583275"
-  ],
-  "protein sequences": [
-   "10.1016/j.identj.2025.100890"
-  ],
-  "proteomics": [
-   "10.3390/jpm12030371"
-  ],
-  "public health": [
-   "10.3390/medicina59020302"
-  ],
-  "purinergic p2x receptor antagonists": [
-   "10.1016/j.jobcr.2024.04.008"
-  ],
-  "quality of life": [
-   "10.1186/s12903-024-04050-x",
-   "10.17219/dmp/187107"
-  ],
-  "quantum computing": [
-   "10.1016/j.identj.2024.09.025"
-  ],
-  "quantum machine learning": [
-   "10.1016/j.jobcr.2025.09.015"
-  ],
-  "quercetin": [
-   "10.1016/j.jiph.2022.12.006"
-  ],
-  "radiograph interpretation": [
-   "10.1016/j.jobcr.2025.12.013"
-  ],
-  "random forest": [
-   "10.4103/jomfp.jomfp_246_24"
-  ],
-  "real-time quantitative polymerase chain reaction": [
-   "10.4103/ccd.ccd_803_20"
-  ],
-  "recurrence": [
-   "10.3390/diagnostics12030756"
-  ],
-  "red complex": [
-   "10.3390/medicina59020302"
-  ],
-  "red complex bacteria": [
-   "10.3390/microorganisms11082060"
-  ],
-  "red-complex pathogens": [
-   "10.4103/jpbs.jpbs_45_20"
-  ],
-  "regeneration": [
-   "10.1038/s41598-025-12074-8"
-  ],
-  "remineralizing demineralized dentin": [
-   "10.1186/s12903-023-03536-4"
-  ],
-  "replica technique": [
-   "10.3390/ma15186397"
-  ],
-  "review": [
-   "10.1007/s10266-025-01197-z"
-  ],
-  "rheumatoid arthritis": [
-   "10.1016/j.identj.2022.04.008",
-   "10.3390/molecules27092749"
-  ],
-  "rheumatoid factor": [
-   "10.1016/j.identj.2022.04.008"
-  ],
-  "rhizopus oryzae": [
-   "10.1016/j.jiph.2022.12.006"
-  ],
-  "risk score": [
-   "10.7717/peerj.18213"
-  ],
-  "rmsd, root mean square deviation": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "rnn-cnn": [
-   "10.1038/s41598-025-93409-3"
-  ],
-  "roberta-based approach": [
-   "10.1038/s41598-025-06560-2"
-  ],
-  "runx2": [
-   "10.1016/j.jobcr.2025.11.019"
-  ],
-  "saliva": [
-   "10.3390/medsci13030159"
-  ],
-  "sars-cov-2": [
-   "10.1111/odi.14342",
-   "10.1016/j.sjbs.2022.01.049",
-   "10.3389/fchem.2021.642026"
-  ],
-  "scanning electron microscopy": [
-   "10.4103/jispcd.jispcd_437_18"
-  ],
-  "sclerostin": [
-   "10.3233/thc-231358"
-  ],
-  "scoping review": [
-   "10.1111/aej.12919"
-  ],
-  "silver": [
-   "10.17219/dmp/187107"
-  ],
-  "single implant": [
-   "10.4103/njcp.njcp_884_22"
-  ],
-  "single nucleotide": [
-   "10.54589/aol.39/1/43"
-  ],
-  "single-cell rna sequencing": [
-   "10.1038/s41598-025-08027-w"
-  ],
-  "sjogren's syndrome": [
-   "10.1016/j.disamonth.2022.101349"
-  ],
-  "smoking": [
-   "10.4103/2231-0762.183115"
-  ],
-  "snail, zinc-finger e-box-binding (zeb)": [
-   "10.1016/j.sjbs.2022.03.007"
-  ],
-  "solasodine": [
-   "10.1016/j.jiph.2022.12.006"
-  ],
-  "solid organ transplant recipients": [
-   "10.5500/wjt.v15.i1.98003"
-  ],
-  "spike protein": [
-   "10.1016/j.sjbs.2022.01.049"
-  ],
-  "subgingival curettage": [
-   "10.4103/jisp.jisp_405_24"
-  ],
-  "synthetic data": [
-   "10.3389/fdmed.2026.1710316"
-  ],
-  "synthetic transcriptomics": [
-   "10.1016/j.jobcr.2025.11.019"
-  ],
-  "systematic review": [
-   "10.3390/medsci13030159"
-  ],
-  "systemic diseases": [
-   "10.3389/froh.2024.1462873"
-  ],
-  "t lymphocytes": [
-   "10.3390/ijms22179162"
-  ],
-  "text classification": [
-   "10.1186/s13005-025-00528-3"
-  ],
-  "tideglusib-bgnps": [
-   "10.3390/ma15134567"
-  ],
-  "titanium": [
-   "10.17219/dmp/187107"
-  ],
-  "titanium dioxide": [
-   "10.3233/thc-231994",
-   "10.3390/ma15093312"
-  ],
-  "tooth loss": [
-   "10.4103/jisp.jisp_37_24"
-  ],
-  "tooth mobility": [
-   "10.4103/jisp.jisp_37_24"
-  ],
-  "topical calcineurin inhibitors": [
-   "10.1016/j.disamonth.2022.101352"
-  ],
-  "transcriptomics": [
-   "10.17219/dmp/189304",
-   "10.1038/s41598-025-12074-8",
-   "10.1038/s41598-025-08027-w"
-  ],
-  "transformer models": [
-   "10.1016/j.jobcr.2026.101427"
-  ],
-  "transformer-gan": [
-   "10.1016/j.identj.2025.103879"
-  ],
-  "transformers": [
-   "10.1038/s41598-025-93409-3"
-  ],
-  "treatment": [
-   "10.5493/wjem.v15.i2.105636"
-  ],
-  "treponema denticola": [
-   "10.1016/j.identj.2025.100884"
-  ],
-  "tricalcium silicate-based cement": [
-   "10.3390/ma15134567"
-  ],
-  "triple antibiotic paste": [
-   "10.1016/j.sdentj.2024.03.010"
-  ],
-  "type 2 diabetes mellitus": [
-   "10.1186/s12903-024-04041-y"
-  ],
-  "type 4 collagen": [
-   "10.1155/ijod/7501904"
-  ],
-  "unicystic": [
-   "10.3390/diagnostics12030756"
-  ],
-  "universal adhesive": [
-   "10.1186/s12903-023-03536-4"
-  ],
-  "vaccine": [
-   "10.1111/odi.14342"
-  ],
-  "vaccines": [
-   "10.3390/jpm12030371"
-  ],
-  "variational autoencoders": [
-   "10.1038/s41598-025-86455-4"
-  ],
-  "vemurafenib": [
-   "10.3390/molecules27092749"
-  ],
-  "vesiculobullous lesion": [
-   "10.1016/j.disamonth.2022.101350"
-  ],
-  "weighted gene co-expression network analysis": [
-   "10.4103/jisp.jisp_369_24"
-  ],
-  "whole genome sequencing": [
-   "10.7717/peerj.18213"
-  ],
-  "wnt signaling pathway": [
-   "10.1016/j.identj.2024.09.025"
-  ],
-  "yag laser": [
-   "10.4103/jispcd.jispcd_437_18"
-  ],
-  "youtube": [
-   "10.1038/s41598-025-06560-2"
-  ]
- }
+ "3d printing": [
+  "10.3390/ma15186397"
+ ],
+ "3dqsar": [
+  "10.3233/thc-231358"
+ ],
+ "a.i": [
+  "10.1186/s12903-024-04050-x"
+ ],
+ "ace 2": [
+  "10.1016/j.sjbs.2022.01.049"
+ ],
+ "acpa proteins": [
+  "10.1016/j.identj.2022.04.008"
+ ],
+ "adhesion": [
+  "10.3390/ma15093312"
+ ],
+ "aggregatibacter actinomycetemcomitans": [
+  "10.3389/froh.2025.1463458"
+ ],
+ "ai diagnostics": [
+  "10.1016/j.jobcr.2026.101427"
+ ],
+ "aim-2": [
+  "10.1038/s41598-025-93409-3"
+ ],
+ "akba": [
+  "10.7759/cureus.68300"
+ ],
+ "algae": [
+  "10.1016/j.jbiotec.2022.09.021"
+ ],
+ "algorithms": [
+  "10.7759/cureus.49541"
+ ],
+ "allicin": [
+  "10.3390/ijms22179162"
+ ],
+ "alveolar bone resorption": [
+  "10.7759/cureus.65886"
+ ],
+ "alzheimer's disease": [
+  "10.3389/froh.2025.1463458"
+ ],
+ "ameloblastoma": [
+  "10.31557/apjcp.2026.27.4.1257",
+  "10.3390/diagnostics12030756"
+ ],
+ "anaemia": [
+  "10.7759/cureus.62792"
+ ],
+ "and antibacterial efficacy": [
+  "10.1016/j.sdentj.2024.03.010"
+ ],
+ "anti-inflammatory agents": [
+  "10.1016/j.jbiotec.2022.09.021"
+ ],
+ "anti-inflammatory peptides": [
+  "10.1016/j.identj.2025.103986"
+ ],
+ "anticardiolipin antibodies": [
+  "10.4103/2231-0762.183115"
+ ],
+ "anticonvulsants": [
+  "10.7759/cureus.58934"
+ ],
+ "antimicrobial resistance": [
+  "10.1016/j.identj.2025.100884",
+  "10.1016/j.identj.2025.100890",
+  "10.5500/wjt.v15.i1.98003",
+  "10.17219/dmp/186143",
+  "10.7717/peerj.18213",
+  "10.7759/cureus.68082"
+ ],
+ "antimicrobials": [
+  "10.5500/wjt.v15.i1.98003"
+ ],
+ "antiviral": [
+  "10.3389/fchem.2021.642026"
+ ],
+ "antivirals": [
+  "10.5500/wjt.v15.i1.98003"
+ ],
+ "apoptosis": [
+  "10.7759/cureus.70858",
+  "10.1177/11795972241277639"
+ ],
+ "appendicitis": [
+  "10.3389/froh.2024.1462873"
+ ],
+ "artificial intelligence": [
+  "10.18502/fid.v23i14.21568",
+  "10.3389/fdmed.2026.1710316",
+  "10.3389/fdmed.2026.1737162",
+  "10.1016/j.jobcr.2025.09.025",
+  "10.3390/medsci13030159",
+  "10.1038/s41598-025-06560-2",
+  "10.3389/froh.2025.1524206",
+  "10.4103/jomfp.jomfp_246_24",
+  "10.12998/wjcc.v12.i32.6559",
+  "10.3389/froh.2024.1462873",
+  "10.1177/11795972241277081",
+  "10.7759/cureus.67207",
+  "10.7759/cureus.62792",
+  "10.7759/cureus.58934",
+  "10.7759/cureus.49541",
+  "10.1186/s12903-023-03571-1"
+ ],
+ "artificial intelligence (ai)": [
+  "10.1186/s40779-025-00608-0"
+ ],
+ "atrophic lesions": [
+  "10.1016/j.disamonth.2022.101350"
+ ],
+ "attention networks": [
+  "10.7759/cureus.68849"
+ ],
+ "auto encoders": [
+  "10.1016/j.jobcr.2025.09.015"
+ ],
+ "autoencoder models": [
+  "10.1038/s41598-025-08027-w"
+ ],
+ "autoencoders": [
+  "10.1016/j.jobcr.2026.101529",
+  "10.4103/jisp.jisp_566_25",
+  "10.1038/s41598-025-12074-8"
+ ],
+ "automatic clinical diagnosis": [
+  "10.7759/cureus.62792"
+ ],
+ "bacteriophage": [
+  "10.1177/11779322231182767"
+ ],
+ "bert": [
+  "10.1016/j.jobcr.2025.12.013",
+  "10.1186/s13005-025-00528-3"
+ ],
+ "beta-catenin": [
+  "10.7759/cureus.68669"
+ ],
+ "beta-lactamase": [
+  "10.7759/cureus.68082"
+ ],
+ "biofilm": [
+  "10.3390/medicina59020302"
+ ],
+ "bioinformatics": [
+  "10.1186/s12903-024-04041-y"
+ ],
+ "biomarkers": [
+  "10.1016/j.identj.2025.103879",
+  "10.3390/medsci13030159",
+  "10.1111/scd.13073",
+  "10.1177/11795972241277639",
+  "10.7759/cureus.63510"
+ ],
+ "bioprinting": [
+  "10.1111/odi.15346"
+ ],
+ "bond strength": [
+  "10.3390/ma15093312"
+ ],
+ "bone": [
+  "10.1016/j.jobcr.2025.09.015",
+  "10.7759/cureus.68669"
+ ],
+ "bone formation": [
+  "10.7759/cureus.68849",
+  "10.7759/cureus.67207",
+  "10.7759/cureus.63510",
+  "10.3233/thc-231358"
+ ],
+ "bone loss": [
+  "10.1016/j.jobcr.2026.101529",
+  "10.1186/s13005-025-00528-3",
+  "10.3390/medicina59020302"
+ ],
+ "bone regeneration": [
+  "10.1155/ijod/7583275"
+ ],
+ "boswellia": [
+  "10.7759/cureus.68300"
+ ],
+ "boswellic acid": [
+  "10.7759/cureus.68300"
+ ],
+ "c-reactive proteins": [
+  "10.1016/j.identj.2022.04.008"
+ ],
+ "cancer": [
+  "10.1016/j.jobcr.2026.101427",
+  "10.1186/s40779-025-00608-0"
+ ],
+ "candidiasis": [
+  "10.18502/fid.v23i14.21568"
+ ],
+ "cardiovascular diseases": [
+  "10.1111/scd.13073"
+ ],
+ "caries-affected dentin": [
+  "10.1186/s12903-023-03536-4"
+ ],
+ "cathelicidin (ll-37)": [
+  "10.4103/jisp.jisp_405_24"
+ ],
+ "cells": [
+  "10.1186/s40779-025-00608-0"
+ ],
+ "chemo informatics": [
+  "10.1016/j.oraloncology.2022.106094"
+ ],
+ "chitosan": [
+  "10.17219/dmp/187107"
+ ],
+ "chronic inflammation": [
+  "10.17219/dmp/185941"
+ ],
+ "chronic periodontitis": [
+  "10.17219/dmp/169141",
+  "10.4103/jisp.jisp_405_24",
+  "10.1186/s12903-024-04041-y",
+  "10.1016/j.identj.2022.04.008",
+  "10.4103/ccd.ccd_803_20",
+  "10.4103/jpbs.jpbs_45_20"
+ ],
+ "cir-rna": [
+  "10.1016/j.jobcr.2025.02.012"
+ ],
+ "clinical": [
+  "10.1186/s12903-024-04050-x"
+ ],
+ "clinical data": [
+  "10.3389/fdmed.2026.1710316"
+ ],
+ "clinicalbert": [
+  "10.1186/s13005-025-00528-3"
+ ],
+ "clustering": [
+  "10.1016/j.jobcr.2026.101529"
+ ],
+ "cnn": [
+  "10.1016/j.identj.2025.103986"
+ ],
+ "composite core": [
+  "10.3390/ma15093312"
+ ],
+ "computational biology": [
+  "10.3389/froh.2024.1462845",
+  "10.1016/j.oraloncology.2022.106094"
+ ],
+ "computer-aided manufacturing": [
+  "10.3390/ma15186397"
+ ],
+ "conceptual dft": [
+  "10.3389/fchem.2021.642026"
+ ],
+ "condylar height": [
+  "10.4103/jomfp.jomfp_246_24"
+ ],
+ "connective tissue": [
+  "10.1007/s10266-025-01197-z"
+ ],
+ "contrastive learning": [
+  "10.1016/j.identj.2025.103986"
+ ],
+ "convolutional neural network": [
+  "10.1016/j.jobcr.2026.101449"
+ ],
+ "convolutional neural networks": [
+  "10.1016/j.identj.2025.100890"
+ ],
+ "coronary heart disease": [
+  "10.4103/2231-0762.183115"
+ ],
+ "coronoid height": [
+  "10.4103/jomfp.jomfp_246_24"
+ ],
+ "corticosteroids": [
+  "10.1016/j.disamonth.2022.101352"
+ ],
+ "covid-19": [
+  "10.1038/s41598-025-88819-2",
+  "10.1111/odi.14342",
+  "10.3389/fchem.2021.642026"
+ ],
+ "crispr": [
+  "10.3390/microorganisms11082060"
+ ],
+ "cuscuta reflexa": [
+  "10.7759/cureus.63727"
+ ],
+ "cuscutin": [
+  "10.7759/cureus.63727"
+ ],
+ "cxcr4": [
+  "10.1016/j.sjbs.2021.09.041"
+ ],
+ "cytokines": [
+  "10.4103/jisp.jisp_311_24"
+ ],
+ "cytomegalovirus": [
+  "10.5500/wjt.v15.i1.98003"
+ ],
+ "cytoscape": [
+  "10.1016/j.compbiolchem.2025.108451"
+ ],
+ "cytotoxicity": [
+  "10.1016/j.jobcr.2025.08.004"
+ ],
+ "data re-uploading": [
+  "10.3389/fphys.2026.1958029"
+ ],
+ "deep learning": [
+  "10.4317/jced.64651",
+  "10.4317/jced.64735",
+  "10.1016/j.jobcr.2026.101529",
+  "10.1016/j.jobcr.2026.101449",
+  "10.1155/ijod/6648299",
+  "10.1016/j.jobcr.2026.101427",
+  "10.1016/j.identj.2025.103879",
+  "10.1038/s41598-025-08027-w",
+  "10.1155/ijod/7583275",
+  "10.4103/jisp.jisp_311_24",
+  "10.1177/11795972241277639",
+  "10.1177/11795972241277081",
+  "10.7759/cureus.62792"
+ ],
+ "dental": [
+  "10.1155/ijod/6648299",
+  "10.7759/cureus.62792",
+  "10.3389/fchem.2021.642026"
+ ],
+ "dental diagnosis": [
+  "10.12998/wjcc.v12.i32.6559"
+ ],
+ "dental images": [
+  "10.1186/s12903-023-03571-1"
+ ],
+ "dental impaction": [
+  "10.3389/froh.2025.1524206"
+ ],
+ "dental iopa": [
+  "10.1016/j.jobcr.2025.12.013"
+ ],
+ "dental pulp": [
+  "10.1038/s41598-025-12074-8"
+ ],
+ "dental radiography": [
+  "10.12998/wjcc.v12.i32.6559"
+ ],
+ "dentine regeneration": [
+  "10.3390/ma15134567"
+ ],
+ "dentistry": [
+  "10.1016/j.jbiotec.2022.09.021"
+ ],
+ "dermatitis herpetiformis": [
+  "10.1016/j.disamonth.2022.101349"
+ ],
+ "diagnostic accuracy": [
+  "10.4317/jced.64651",
+  "10.3390/medsci13030159"
+ ],
+ "diagnostic algorithm": [
+  "10.1016/j.disamonth.2022.101350"
+ ],
+ "diagnostic innovation": [
+  "10.1016/j.jobcr.2026.101427"
+ ],
+ "digital image processing": [
+  "10.1186/s12903-023-03571-1"
+ ],
+ "digital twin": [
+  "10.3389/fdmed.2026.1737162"
+ ],
+ "diode laser": [
+  "10.4103/jpbs.jpbs_45_20"
+ ],
+ "dna methylation": [
+  "10.1016/j.identj.2025.103879"
+ ],
+ "drug": [
+  "10.7759/cureus.68082",
+  "10.1016/j.jobcr.2024.04.008"
+ ],
+ "drug repositioning": [
+  "10.4103/jisp.jisp_311_24"
+ ],
+ "drug target": [
+  "10.3390/molecules27092749"
+ ],
+ "drug targets": [
+  "10.3390/jpm12030371"
+ ],
+ "drug-gene": [
+  "10.7759/cureus.68669"
+ ],
+ "drug-gene associations": [
+  "10.1016/j.compbiolchem.2025.108451"
+ ],
+ "drug-gene interactions": [
+  "10.7759/cureus.70858"
+ ],
+ "drugs": [
+  "10.31557/apjcp.2026.27.4.1257",
+  "10.7759/cureus.68764",
+  "10.7759/cureus.65886"
+ ],
+ "drug–gene interactions": [
+  "10.1155/ijod/7501904"
+ ],
+ "dynamic navigation system": [
+  "10.1016/j.jobcr.2026.101521"
+ ],
+ "dynamicendodontic surgery": [
+  "10.1111/aej.12919"
+ ],
+ "dyrk1a": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "dyrk1a, dual-specificity tyrosine-phosphorylation-regulated kinase 1a": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "dysbiosis": [
+  "10.3390/microorganisms11082060"
+ ],
+ "dyslipidemia": [
+  "10.1186/s12903-024-04041-y"
+ ],
+ "eagle's syndrome": [
+  "10.7759/cureus.49541"
+ ],
+ "education": [
+  "10.1038/s41598-025-06560-2"
+ ],
+ "efflux protein": [
+  "10.17219/dmp/186143"
+ ],
+ "emt, epithelial mesenchymal transition": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "endodontic microsurgery": [
+  "10.1111/aej.12919"
+ ],
+ "endodontic retreatment": [
+  "10.1016/j.jobcr.2026.101521"
+ ],
+ "enhancer–promoter interactions": [
+  "10.1016/j.identj.2025.103879"
+ ],
+ "ensemble learning": [
+  "10.3389/froh.2025.1524206"
+ ],
+ "enterococcus faecalis": [
+  "10.1016/j.sdentj.2024.03.010"
+ ],
+ "eortc": [
+  "10.1186/s12903-024-04050-x"
+ ],
+ "epigenetics": [
+  "10.1016/j.identj.2025.103879",
+  "10.1016/j.disamonth.2022.101348"
+ ],
+ "epithelial−mesenchymal transition": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "epithelium breach": [
+  "10.1016/j.jobcr.2026.101449"
+ ],
+ "erythroplasia": [
+  "10.18502/fid.v23i14.21568"
+ ],
+ "filifactor alocis": [
+  "10.4103/ccd.ccd_803_20"
+ ],
+ "frankincense": [
+  "10.7759/cureus.68300"
+ ],
+ "frc post": [
+  "10.3390/ma15093312"
+ ],
+ "furcation": [
+  "10.1155/ijod/6648299"
+ ],
+ "fusobacterium nucleatum": [
+  "10.18502/fid.v23i15.21618",
+  "10.3389/froh.2025.1463458"
+ ],
+ "gender prediction": [
+  "10.4103/jomfp.jomfp_246_24"
+ ],
+ "gene": [
+  "10.7759/cureus.68082",
+  "10.7759/cureus.67207"
+ ],
+ "gene expression": [
+  "10.1016/j.identj.2025.103879"
+ ],
+ "gene regulatory networks": [
+  "10.3389/froh.2024.1462845"
+ ],
+ "gene therapy": [
+  "10.3390/jpm12030371"
+ ],
+ "gene-drug interaction": [
+  "10.1016/j.identj.2024.09.025"
+ ],
+ "genes": [
+  "10.31557/apjcp.2026.27.4.1257",
+  "10.3389/froh.2024.1462845",
+  "10.7759/cureus.68764",
+  "10.7759/cureus.65886",
+  "10.1016/j.jobcr.2024.04.008"
+ ],
+ "gingipains": [
+  "10.17219/dmp/169141"
+ ],
+ "gingiva": [
+  "10.1155/ijod/7501904",
+  "10.1007/s10266-025-01197-z",
+  "10.7759/cureus.62792"
+ ],
+ "gingival crevicular fluid": [
+  "10.3390/ijms22179162"
+ ],
+ "gingival epithelium": [
+  "10.4103/jisp.jisp_369_24"
+ ],
+ "glcm": [
+  "10.1186/s12903-023-03571-1"
+ ],
+ "glrlm": [
+  "10.1186/s12903-023-03571-1"
+ ],
+ "glucocorticoid receptor": [
+  "10.1016/j.jobcr.2026.101427"
+ ],
+ "glycoproteins": [
+  "10.1111/scd.13073"
+ ],
+ "gradient boosting": [
+  "10.4103/jisp.jisp_369_24"
+ ],
+ "graph attention": [
+  "10.4103/jisp.jisp_566_25"
+ ],
+ "graph attention networks": [
+  "10.31557/apjcp.2026.27.4.1257",
+  "10.1038/s41598-025-24130-4",
+  "10.1038/s41598-025-93409-3",
+  "10.1016/j.jobcr.2025.02.012",
+  "10.7759/cureus.68764"
+ ],
+ "graph autoencoder": [
+  "10.1016/j.jobcr.2025.11.019"
+ ],
+ "graph neural networks": [
+  "10.1016/j.jobcr.2026.101529",
+  "10.7759/cureus.68669",
+  "10.7759/cureus.68082"
+ ],
+ "graphene": [
+  "10.17219/dmp/187107"
+ ],
+ "green tea": [
+  "10.5493/wjem.v15.i2.105636"
+ ],
+ "guided endodontics": [
+  "10.1016/j.jobcr.2026.101521"
+ ],
+ "guided surgical endodontics": [
+  "10.1111/aej.12919"
+ ],
+ "gutta-percha removal": [
+  "10.1016/j.jobcr.2026.101521"
+ ],
+ "hdac1 inhibitors": [
+  "10.1016/j.compbiolchem.2025.108451"
+ ],
+ "head and neck neoplasms": [
+  "10.1038/s41598-025-24130-4"
+ ],
+ "hepcidin": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "herpes virus": [
+  "10.1016/j.jobcr.2025.02.012"
+ ],
+ "hers, hertwig’s εpithelial root sheath (hεrs)": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "hertwig’s epithelial root sheath (hers)": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "histopathology": [
+  "10.1016/j.jobcr.2026.101449"
+ ],
+ "host modulation": [
+  "10.1016/j.disamonth.2022.101348",
+  "10.3390/jpm12030371"
+ ],
+ "hub gene": [
+  "10.7759/cureus.63639",
+  "10.7759/cureus.63510",
+  "10.1186/s12903-024-04041-y"
+ ],
+ "hub genes": [
+  "10.17219/dmp/185941",
+  "10.3389/froh.2025.1463458"
+ ],
+ "hub proteins": [
+  "10.1038/s41598-025-88819-2"
+ ],
+ "hyalinisation": [
+  "10.3390/diagnostics12030756"
+ ],
+ "igg": [
+  "10.4103/2231-0762.183115"
+ ],
+ "igm": [
+  "10.4103/2231-0762.183115"
+ ],
+ "image classification": [
+  "10.1016/j.jobcr.2026.101449"
+ ],
+ "image segmentation": [
+  "10.12998/wjcc.v12.i32.6559"
+ ],
+ "immediate loading": [
+  "10.4103/njcp.njcp_884_22"
+ ],
+ "immune-mediated": [
+  "10.1016/j.disamonth.2022.101349"
+ ],
+ "immune-mediated diseases": [
+  "10.1016/j.disamonth.2022.101352"
+ ],
+ "immunity": [
+  "10.4103/jisp.jisp_369_24",
+  "10.1186/s12903-024-04041-y"
+ ],
+ "immunoinformatics approach": [
+  "10.1016/j.sjbs.2021.09.041"
+ ],
+ "immunology": [
+  "10.18502/fid.v23i15.21618"
+ ],
+ "immunomodulatory peptides": [
+  "10.1016/j.identj.2025.103986"
+ ],
+ "impression materials": [
+  "10.1016/j.jbiotec.2022.09.021"
+ ],
+ "in silico": [
+  "10.1016/j.sjbs.2022.03.007",
+  "10.1016/j.sjbs.2022.01.049"
+ ],
+ "infections": [
+  "10.5500/wjt.v15.i1.98003"
+ ],
+ "inflammasome": [
+  "10.1038/s41598-025-93409-3",
+  "10.1038/s41598-025-86455-4"
+ ],
+ "inflammation": [
+  "10.1038/s41598-025-12074-8",
+  "10.1177/11795972241277081",
+  "10.1186/s12903-024-04041-y"
+ ],
+ "inflammatory cytokines": [
+  "10.1016/j.jobcr.2025.11.019"
+ ],
+ "innovative": [
+  "10.7759/cureus.62792"
+ ],
+ "innovative tool": [
+  "10.4103/jisp.jisp_37_24"
+ ],
+ "interactome": [
+  "10.17219/dmp/185941",
+  "10.3389/froh.2025.1463458",
+  "10.1038/s41598-025-88819-2"
+ ],
+ "internal gap": [
+  "10.3390/ma15186397"
+ ],
+ "intra canal medication": [
+  "10.1016/j.sdentj.2024.03.010"
+ ],
+ "intra-luminal": [
+  "10.3390/diagnostics12030756"
+ ],
+ "ischemic heart diseases": [
+  "10.1016/j.ijcrp.2024.200291"
+ ],
+ "k means clustering": [
+  "10.1038/s41598-025-86455-4"
+ ],
+ "keratinocyte diversity": [
+  "10.1038/s41598-025-08027-w"
+ ],
+ "keratinocytes": [
+  "10.1007/s10266-025-01197-z"
+ ],
+ "kolmogorov-arnold networks": [
+  "10.1016/j.compbiolchem.2025.108451"
+ ],
+ "lactococcus": [
+  "10.1177/11779322231182767"
+ ],
+ "large language models": [
+  "10.17219/dmp/186143"
+ ],
+ "laser": [
+  "10.3389/fdmed.2026.1737162",
+  "10.4103/jispcd.jispcd_437_18"
+ ],
+ "laser therapy": [
+  "10.1016/j.disamonth.2022.101352"
+ ],
+ "latent space": [
+  "10.1016/j.jobcr.2026.101529"
+ ],
+ "leukoplakia": [
+  "10.18502/fid.v23i14.21568"
+ ],
+ "lichen planus": [
+  "10.1016/j.disamonth.2022.101352",
+  "10.1016/j.disamonth.2022.101349"
+ ],
+ "light gradient boosting": [
+  "10.3389/froh.2025.1463458"
+ ],
+ "linear iga disease": [
+  "10.1016/j.disamonth.2022.101349"
+ ],
+ "lllt": [
+  "10.3389/fdmed.2026.1737162"
+ ],
+ "local drug delivery": [
+  "10.5493/wjem.v15.i2.105636"
+ ],
+ "logistic regression": [
+  "10.1016/j.jobcr.2025.09.025"
+ ],
+ "long coding rna": [
+  "10.1016/j.jobcr.2025.02.012"
+ ],
+ "luminal": [
+  "10.3390/diagnostics12030756"
+ ],
+ "lupeol": [
+  "10.1016/j.jiph.2022.12.006"
+ ],
+ "lupus": [
+  "10.1016/j.disamonth.2022.101349"
+ ],
+ "machine learning": [
+  "10.3389/fphys.2026.1958029",
+  "10.54589/aol.39/1/43",
+  "10.1155/ijod/6648299",
+  "10.1155/ijod/7501904",
+  "10.17219/dmp/189304",
+  "10.3390/medsci13030159",
+  "10.1016/j.identj.2025.100884",
+  "10.3389/froh.2025.1524206",
+  "10.4103/jomfp.jomfp_246_24",
+  "10.1038/s41598-025-88819-2",
+  "10.4103/jisp.jisp_37_24",
+  "10.1016/j.identj.2024.09.025",
+  "10.3389/froh.2024.1462845",
+  "10.7717/peerj.18213",
+  "10.7759/cureus.70858",
+  "10.3389/froh.2024.1462873",
+  "10.1016/j.ijcrp.2024.200291",
+  "10.7759/cureus.58934",
+  "10.1186/s12903-024-04050-x",
+  "10.7759/cureus.49541"
+ ],
+ "malignant potential": [
+  "10.1016/j.disamonth.2022.101349"
+ ],
+ "management": [
+  "10.1111/odi.14342"
+ ],
+ "marginal gap": [
+  "10.3390/ma15186397"
+ ],
+ "masticatory myofascial pain": [
+  "10.7759/cureus.68300"
+ ],
+ "md simulation": [
+  "10.7759/cureus.63727"
+ ],
+ "md, molecular dynamic": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "medical": [
+  "10.1155/ijod/6648299"
+ ],
+ "medical image interpretation": [
+  "10.12998/wjcc.v12.i32.6559"
+ ],
+ "melatonin": [
+  "10.1016/j.sjbs.2022.01.049"
+ ],
+ "meta-analysis": [
+  "10.4317/jced.64651",
+  "10.3390/medsci13030159"
+ ],
+ "meta-learning": [
+  "10.12998/wjcc.v12.i32.6559"
+ ],
+ "metabolic syndrome": [
+  "10.1007/s00784-025-06514-y"
+ ],
+ "micro-rna": [
+  "10.1177/11795972241277639"
+ ],
+ "microbial load": [
+  "10.4103/ccd.ccd_803_20"
+ ],
+ "microbubble": [
+  "10.1016/j.sdentj.2024.03.010"
+ ],
+ "microorganisms": [
+  "10.1016/j.identj.2025.100884",
+  "10.5500/wjt.v15.i1.98003"
+ ],
+ "microrna": [
+  "10.4103/jisp.jisp_566_25",
+  "10.1038/s41598-025-24130-4"
+ ],
+ "micrornas": [
+  "10.54589/aol.39/1/43"
+ ],
+ "missing values": [
+  "10.3389/fdmed.2026.1710316"
+ ],
+ "model calibration": [
+  "10.3389/fphys.2026.1958029"
+ ],
+ "molecular biology": [
+  "10.1111/scd.13073"
+ ],
+ "molecular docking": [
+  "10.17219/dmp/169141",
+  "10.1016/j.jobcr.2025.08.004",
+  "10.7759/cureus.68300",
+  "10.3390/molecules27092749",
+  "10.3389/fchem.2021.642026"
+ ],
+ "molecular dynamic simulations (mds)": [
+  "10.7759/cureus.63727"
+ ],
+ "moringa oleifera": [
+  "10.17219/dmp/169141"
+ ],
+ "mucormycosis": [
+  "10.1016/j.jiph.2022.12.006"
+ ],
+ "multi-epitope vaccine": [
+  "10.1016/j.sjbs.2021.09.041"
+ ],
+ "multi-task learning": [
+  "10.4317/jced.64735"
+ ],
+ "mural": [
+  "10.3390/diagnostics12030756"
+ ],
+ "myofascial pain disorder": [
+  "10.7759/cureus.68300"
+ ],
+ "naive bayes": [
+  "10.1016/j.jobcr.2025.09.025"
+ ],
+ "nanoparticles": [
+  "10.3390/ma15093312"
+ ],
+ "nanotechnology": [
+  "10.3390/jpm12030371"
+ ],
+ "nd:yag laser": [
+  "10.4103/jispcd.jispcd_437_18"
+ ],
+ "nerve growth factor": [
+  "10.7759/cureus.63727"
+ ],
+ "network pharmacology": [
+  "10.4103/jisp.jisp_311_24"
+ ],
+ "neural network": [
+  "10.1016/j.jobcr.2024.04.008"
+ ],
+ "neural networks": [
+  "10.1155/ijod/7501904",
+  "10.4103/jisp.jisp_369_24"
+ ],
+ "neuralgia": [
+  "10.7759/cureus.58934"
+ ],
+ "neutraceuticals": [
+  "10.1016/j.disamonth.2022.101352"
+ ],
+ "neutrophil antimicrobial peptide": [
+  "10.4103/jisp.jisp_405_24"
+ ],
+ "nigella sativa": [
+  "10.7759/cureus.63727"
+ ],
+ "nociception": [
+  "10.1016/j.oraloncology.2022.106094"
+ ],
+ "non-coding rnas": [
+  "10.17219/dmp/189304"
+ ],
+ "non-surgical periodontal therapy": [
+  "10.1007/s00784-025-06514-y"
+ ],
+ "non-surgical root canal retreatment": [
+  "10.1016/j.jobcr.2026.101521"
+ ],
+ "nonsurgical periodontal debridement": [
+  "10.1016/j.identj.2022.04.008"
+ ],
+ "oncology": [
+  "10.1186/s40779-025-00608-0",
+  "10.1016/j.oraloncology.2022.106094"
+ ],
+ "oral biology": [
+  "10.1177/11779322231182767"
+ ],
+ "oral cancer": [
+  "10.1038/s41598-025-24130-4",
+  "10.17219/dmp/185941",
+  "10.1038/s41598-025-88819-2",
+  "10.1186/s12903-024-04050-x",
+  "10.1016/j.disamonth.2022.101348"
+ ],
+ "oral cancers": [
+  "10.7759/cureus.63727"
+ ],
+ "oral cavity": [
+  "10.1111/odi.14342"
+ ],
+ "oral health": [
+  "10.1038/s41598-025-06560-2"
+ ],
+ "oral health-related quality of life": [
+  "10.1016/j.oraloncology.2022.106094"
+ ],
+ "oral immune disorders": [
+  "10.1016/j.disamonth.2022.101350"
+ ],
+ "oral lesions": [
+  "10.1111/odi.14342"
+ ],
+ "oral microflora": [
+  "10.1177/11779322231182767"
+ ],
+ "oral squamous cell carcinoma": [
+  "10.1016/j.jobcr.2026.101449"
+ ],
+ "oral submucous fibrosis": [
+  "10.18502/fid.v23i14.21568"
+ ],
+ "oral surgery": [
+  "10.3389/froh.2025.1524206"
+ ],
+ "ornidazole": [
+  "10.5493/wjem.v15.i2.105636"
+ ],
+ "orofacial neuropathic pain": [
+  "10.7759/cureus.58934"
+ ],
+ "orthopantomogram": [
+  "10.1016/j.jobcr.2025.09.025"
+ ],
+ "orthopantomograms": [
+  "10.1186/s13005-025-00528-3"
+ ],
+ "osteoblast differentiation": [
+  "10.1155/ijod/7583275"
+ ],
+ "oxidative stress": [
+  "10.1016/j.disamonth.2022.101348"
+ ],
+ "p. gingivalis": [
+  "10.1177/11795972241277081"
+ ],
+ "paek(polyaryletherketone)": [
+  "10.1016/j.jobcr.2025.08.004"
+ ],
+ "pain": [
+  "10.7759/cureus.63727",
+  "10.1016/j.jobcr.2024.04.008"
+ ],
+ "pamam dendrimer": [
+  "10.1186/s12903-023-03536-4"
+ ],
+ "pamam-loaded bioactive glass nanoparticles": [
+  "10.1186/s12903-023-03536-4"
+ ],
+ "panoramic": [
+  "10.7759/cureus.49541"
+ ],
+ "panoramic radiograph": [
+  "10.4317/jced.64651"
+ ],
+ "pdb, protein data bank": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "pdl, periodontal ligament": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "pdlscs": [
+  "10.1016/j.jobcr.2025.11.019"
+ ],
+ "peek(polyetheretherketone)": [
+  "10.1016/j.jobcr.2025.08.004"
+ ],
+ "pekk(polyetherketoneketone)": [
+  "10.1016/j.jobcr.2025.08.004"
+ ],
+ "peptides": [
+  "10.7759/cureus.68849"
+ ],
+ "peri-implantitis": [
+  "10.1155/ijod/7583275",
+  "10.3389/froh.2024.1462845",
+  "10.1016/j.sjbs.2021.09.041"
+ ],
+ "periapical radiography": [
+  "10.4317/jced.64735"
+ ],
+ "pericoronal radiolucency": [
+  "10.1016/j.jobcr.2025.09.025"
+ ],
+ "periodonitis": [
+  "10.3390/microorganisms11082060"
+ ],
+ "periodontal bone loss": [
+  "10.4317/jced.64651",
+  "10.1016/j.jobcr.2025.12.013"
+ ],
+ "periodontal digital twin": [
+  "10.3389/fphys.2026.1958029"
+ ],
+ "periodontal disease": [
+  "10.1016/j.jobcr.2026.101529",
+  "10.1155/ijod/6648299",
+  "10.17219/dmp/189304",
+  "10.1038/s41598-025-08027-w",
+  "10.1016/j.compbiolchem.2025.108451",
+  "10.3389/froh.2025.1463458",
+  "10.3390/microorganisms11082060"
+ ],
+ "periodontal diseases": [
+  "10.1016/j.jobcr.2024.04.008",
+  "10.3390/jpm12030371"
+ ],
+ "periodontal inflammation": [
+  "10.7759/cureus.68764"
+ ],
+ "periodontal ligament": [
+  "10.1111/odi.15346",
+  "10.7759/cureus.63639"
+ ],
+ "periodontal medicine": [
+  "10.1111/scd.13073"
+ ],
+ "periodontal regeneration": [
+  "10.7759/cureus.68764"
+ ],
+ "periodontal therapy": [
+  "10.7759/cureus.68849"
+ ],
+ "periodontitis": [
+  "10.54589/aol.39/1/43",
+  "10.18502/fid.v23i15.21618",
+  "10.3389/fdmed.2026.1710316",
+  "10.3389/fdmed.2026.1737162",
+  "10.1016/j.jobcr.2025.11.019",
+  "10.1016/j.identj.2025.103986",
+  "10.17219/dmp/185941",
+  "10.1016/j.jobcr.2025.09.015",
+  "10.1007/s00784-025-06514-y",
+  "10.1016/j.identj.2025.103879",
+  "10.3390/medsci13030159",
+  "10.1016/j.identj.2025.100884",
+  "10.1186/s13005-025-00528-3",
+  "10.5493/wjem.v15.i2.105636",
+  "10.1111/odi.15346",
+  "10.1038/s41598-025-93409-3",
+  "10.17219/dmp/186143",
+  "10.1038/s41598-025-86455-4",
+  "10.1111/scd.13073",
+  "10.1016/j.identj.2024.09.025",
+  "10.7759/cureus.70858",
+  "10.3389/froh.2024.1462873",
+  "10.7759/cureus.65886",
+  "10.1016/j.ijcrp.2024.200291",
+  "10.3390/medicina59020302",
+  "10.1016/j.disamonth.2022.101348",
+  "10.1016/j.jbiotec.2022.09.021",
+  "10.3390/molecules27092749",
+  "10.3390/ijms22179162",
+  "10.4103/2231-0762.183115"
+ ],
+ "periodontium": [
+  "10.1177/11795972241277639"
+ ],
+ "peripheral blood mononuclear cells": [
+  "10.1186/s12903-024-04041-y"
+ ],
+ "personalised medicine": [
+  "10.4103/jisp.jisp_311_24"
+ ],
+ "personalized medicine": [
+  "10.3390/jpm12030371"
+ ],
+ "phytochemicals": [
+  "10.7759/cureus.63727"
+ ],
+ "polymerase chain reaction": [
+  "10.4103/jisp.jisp_405_24",
+  "10.4103/jpbs.jpbs_45_20"
+ ],
+ "polymorphism": [
+  "10.54589/aol.39/1/43"
+ ],
+ "porphyrmonas gingivalis": [
+  "10.17219/dmp/186143"
+ ],
+ "porphyromonas gingivalis": [
+  "10.17219/dmp/169141",
+  "10.1016/j.identj.2025.100890",
+  "10.3389/froh.2025.1463458",
+  "10.1016/j.sjbs.2021.09.041"
+ ],
+ "posterior zone": [
+  "10.4103/njcp.njcp_884_22"
+ ],
+ "ppi, protein-protein interaction": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "pre-procedural mouth rinse": [
+  "10.3389/fchem.2021.642026"
+ ],
+ "predictability": [
+  "10.4103/jisp.jisp_37_24"
+ ],
+ "prediction models": [
+  "10.7717/peerj.18213"
+ ],
+ "predictive models": [
+  "10.7759/cureus.70858"
+ ],
+ "pro-resolving lipid mediators": [
+  "10.1007/s00784-025-06514-y"
+ ],
+ "protein": [
+  "10.1177/11795972241277081",
+  "10.1177/11779322231182767"
+ ],
+ "protein sequence analysis": [
+  "10.1155/ijod/7583275"
+ ],
+ "protein sequences": [
+  "10.1016/j.identj.2025.100890"
+ ],
+ "proteomics": [
+  "10.3390/jpm12030371"
+ ],
+ "public health": [
+  "10.3390/medicina59020302"
+ ],
+ "purinergic p2x receptor antagonists": [
+  "10.1016/j.jobcr.2024.04.008"
+ ],
+ "quality of life": [
+  "10.17219/dmp/187107",
+  "10.1186/s12903-024-04050-x"
+ ],
+ "quantum computing": [
+  "10.1016/j.identj.2024.09.025"
+ ],
+ "quantum machine learning": [
+  "10.3389/fphys.2026.1958029",
+  "10.1016/j.jobcr.2025.09.015"
+ ],
+ "quercetin": [
+  "10.1016/j.jiph.2022.12.006"
+ ],
+ "radiograph interpretation": [
+  "10.1016/j.jobcr.2025.12.013"
+ ],
+ "radiographic bone loss": [
+  "10.4317/jced.64735"
+ ],
+ "radiography": [
+  "10.7759/cureus.49541"
+ ],
+ "random forest": [
+  "10.4103/jomfp.jomfp_246_24"
+ ],
+ "real-time quantitative polymerase chain reaction": [
+  "10.4103/ccd.ccd_803_20"
+ ],
+ "recurrence": [
+  "10.3390/diagnostics12030756"
+ ],
+ "red complex": [
+  "10.3390/medicina59020302"
+ ],
+ "red complex bacteria": [
+  "10.3390/microorganisms11082060"
+ ],
+ "red-complex pathogens": [
+  "10.4103/jpbs.jpbs_45_20"
+ ],
+ "regeneration": [
+  "10.1038/s41598-025-12074-8",
+  "10.7759/cureus.68849",
+  "10.7759/cureus.63639"
+ ],
+ "remineralizing demineralized dentin": [
+  "10.1186/s12903-023-03536-4"
+ ],
+ "replica technique": [
+  "10.3390/ma15186397"
+ ],
+ "review": [
+  "10.1007/s10266-025-01197-z"
+ ],
+ "rheumatoid arthritis": [
+  "10.1016/j.identj.2022.04.008",
+  "10.3390/molecules27092749"
+ ],
+ "rheumatoid factor": [
+  "10.1016/j.identj.2022.04.008"
+ ],
+ "rhizopus oryzae": [
+  "10.1016/j.jiph.2022.12.006"
+ ],
+ "risk score": [
+  "10.7717/peerj.18213"
+ ],
+ "rmsd, root mean square deviation": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "rnn-cnn": [
+  "10.1038/s41598-025-93409-3"
+ ],
+ "roberta-based approach": [
+  "10.1038/s41598-025-06560-2"
+ ],
+ "runx2": [
+  "10.1016/j.jobcr.2025.11.019"
+ ],
+ "saliva": [
+  "10.3390/medsci13030159"
+ ],
+ "sars-cov-2": [
+  "10.1111/odi.14342",
+  "10.1016/j.sjbs.2022.01.049",
+  "10.3389/fchem.2021.642026"
+ ],
+ "scanning electron microscopy": [
+  "10.4103/jispcd.jispcd_437_18"
+ ],
+ "sclerostin": [
+  "10.3233/thc-231358"
+ ],
+ "scoping review": [
+  "10.1111/aej.12919"
+ ],
+ "silver": [
+  "10.17219/dmp/187107"
+ ],
+ "single implant": [
+  "10.4103/njcp.njcp_884_22"
+ ],
+ "single nucleotide": [
+  "10.54589/aol.39/1/43"
+ ],
+ "single-cell rna sequencing": [
+  "10.1038/s41598-025-08027-w"
+ ],
+ "sjogren's syndrome": [
+  "10.1016/j.disamonth.2022.101349"
+ ],
+ "smoking": [
+  "10.4103/2231-0762.183115"
+ ],
+ "snail, zinc-finger e-box-binding (zeb)": [
+  "10.1016/j.sjbs.2022.03.007"
+ ],
+ "solasodine": [
+  "10.1016/j.jiph.2022.12.006"
+ ],
+ "solid organ transplant recipients": [
+  "10.5500/wjt.v15.i1.98003"
+ ],
+ "spike protein": [
+  "10.1016/j.sjbs.2022.01.049"
+ ],
+ "staphylococcus": [
+  "10.4103/jisp.jisp_566_25"
+ ],
+ "subgingival curettage": [
+  "10.4103/jisp.jisp_405_24"
+ ],
+ "synthetic data": [
+  "10.3389/fdmed.2026.1710316"
+ ],
+ "synthetic transcriptomics": [
+  "10.1016/j.jobcr.2025.11.019"
+ ],
+ "systematic review": [
+  "10.4317/jced.64651",
+  "10.3390/medsci13030159"
+ ],
+ "systemic diseases": [
+  "10.3389/froh.2024.1462873"
+ ],
+ "t lymphocytes": [
+  "10.3390/ijms22179162"
+ ],
+ "technology": [
+  "10.7759/cureus.49541"
+ ],
+ "text classification": [
+  "10.1186/s13005-025-00528-3"
+ ],
+ "thymoquinone": [
+  "10.7759/cureus.63727"
+ ],
+ "tideglusib-bgnps": [
+  "10.3390/ma15134567"
+ ],
+ "titanium": [
+  "10.17219/dmp/187107"
+ ],
+ "titanium dioxide": [
+  "10.3390/ma15093312"
+ ],
+ "tooth loss": [
+  "10.4103/jisp.jisp_37_24"
+ ],
+ "tooth mobility": [
+  "10.4103/jisp.jisp_37_24"
+ ],
+ "topical calcineurin inhibitors": [
+  "10.1016/j.disamonth.2022.101352"
+ ],
+ "transcriptomics": [
+  "10.17219/dmp/189304",
+  "10.1038/s41598-025-12074-8",
+  "10.1038/s41598-025-08027-w"
+ ],
+ "transfer learning": [
+  "10.1016/j.jobcr.2026.101449"
+ ],
+ "transformer models": [
+  "10.1016/j.jobcr.2026.101427"
+ ],
+ "transformer-gan": [
+  "10.1016/j.identj.2025.103879"
+ ],
+ "transformers": [
+  "10.1038/s41598-025-93409-3"
+ ],
+ "treatment": [
+  "10.5493/wjem.v15.i2.105636"
+ ],
+ "treatment response prediction": [
+  "10.3389/fphys.2026.1958029"
+ ],
+ "treponema denticola": [
+  "10.1016/j.identj.2025.100884"
+ ],
+ "tricalcium silicate-based cement": [
+  "10.3390/ma15134567"
+ ],
+ "triple antibiotic paste": [
+  "10.1016/j.sdentj.2024.03.010"
+ ],
+ "type 2 diabetes mellitus": [
+  "10.1186/s12903-024-04041-y"
+ ],
+ "type 4 collagen": [
+  "10.1155/ijod/7501904"
+ ],
+ "uncertainty quantification": [
+  "10.4317/jced.64735"
+ ],
+ "unicystic": [
+  "10.3390/diagnostics12030756"
+ ],
+ "universal adhesive": [
+  "10.1186/s12903-023-03536-4"
+ ],
+ "vaccination": [
+  "10.18502/fid.v23i15.21618"
+ ],
+ "vaccine": [
+  "10.1111/odi.14342"
+ ],
+ "vaccines": [
+  "10.3390/jpm12030371"
+ ],
+ "variational autoencoders": [
+  "10.1038/s41598-025-86455-4",
+  "10.7759/cureus.65886"
+ ],
+ "vemurafenib": [
+  "10.3390/molecules27092749"
+ ],
+ "vesiculobullous lesion": [
+  "10.1016/j.disamonth.2022.101350"
+ ],
+ "wavelet analysis": [
+  "10.18502/fid.v23i14.21568"
+ ],
+ "weighted co-expression network analysis": [
+  "10.7759/cureus.67207"
+ ],
+ "weighted gene co-expression network analysis": [
+  "10.4103/jisp.jisp_369_24"
+ ],
+ "wgcna": [
+  "10.7759/cureus.63639",
+  "10.7759/cureus.63510"
+ ],
+ "whole genome sequencing": [
+  "10.7717/peerj.18213"
+ ],
+ "wnt": [
+  "10.7759/cureus.68669"
+ ],
+ "wnt pathway": [
+  "10.7759/cureus.67207"
+ ],
+ "wnt signaling": [
+  "10.7759/cureus.63510"
+ ],
+ "wnt signaling pathway": [
+  "10.1016/j.identj.2024.09.025"
+ ],
+ "wnt signalling": [
+  "10.7759/cureus.63639"
+ ],
+ "yag laser": [
+  "10.4103/jispcd.jispcd_437_18"
+ ],
+ "youtube": [
+  "10.1038/s41598-025-06560-2"
+ ]
 }

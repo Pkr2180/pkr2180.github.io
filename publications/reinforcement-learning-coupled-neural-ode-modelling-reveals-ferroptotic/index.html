@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis | Pradeep Kumar Yadalam</title>
+<meta name="description" content="The molecular axis underlying the epidemiologically established association between periodontitis and coronary heart disease (CHD) remains undefined at mechanistic, systems-level resolution. Classical comparative transcriptomics captures correlational gene lists but cannot recons">
+<link rel="canonical" href="https://pkr2180.github.io/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_author" content="Roshan Noor Mohamed">
+<meta name="citation_author" content="Sakeenabi Basha">
+<meta name="citation_author" content="Mohammed Sharique Ahmed Quadri">
+<meta name="citation_author" content="Mohmed Isaqali Karobari">
+<meta name="citation_journal_title" content="Scientific Reports">
+<meta name="citation_journal_abbrev" content="Sci Rep">
+<meta name="citation_issn" content="2045-2322">
+<meta name="citation_volume" content="16">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="34720">
+<meta name="citation_publication_date" content="2026/10/05">
+<meta name="citation_doi" content="10.1038/s41598-026-74393-8">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/">
+<meta name="citation_pdf_url" content="https://www.nature.com/articles/s41598-026-74393-8_reference.pdf">
+<meta name="citation_abstract" content="The molecular axis underlying the epidemiologically established association between periodontitis and coronary heart disease (CHD) remains undefined at mechanistic, systems-level resolution. Classical comparative transcriptomics captures correlational gene lists but cannot reconstruct directional disease-state dynamics or locate the point along a disease-state ordering at which inflammatory resolution fails. ReNODE-Ferro integrates three public bulk transcriptomic datasets (GSE16134, periodontitis, n = 310; GSE28829, CHD staged, n = 29; GSE100927, CHD plaque, n = 104) through a nine-module biologically curated feature space (123 genes), a fully connected latent encoder, a Neural Ordinary Differential Equation (latent dim = 12) learning continuous disease-state dynamics across six biologically defined states (S0–S5), and a model-based reinforcement learning (RL) controller identifying optimal biological intervention policies in latent space. Twenty-four genes were concordantly dysregulated (FDR &lt; 0.05) across all three datasets. Cross-disease fold-change concordance was significant (Spearman r = 0.473, p = 3.29 × 10 − 8, periodontitis vs. CHD staged). Ferroptotic vulnerability and coronary coupling co-varied with r = 0.830 ( p = 3.89 × 10 − 114). Neural ODE tipping-point analysis identified the S2→S3 metabolic strain-to-ferroptosis-primed transition as the transition carrying the highest modelled velocity, although under a held-out validation scheme the velocity profile proved comparatively flat and the location of the maximum unstable across bootstrap refits. S2 was the least responsive state to single-step intervention (3.7%), but it contains only six specimens and was the least stable cluster on resampling. RL policy optimization identified antioxidant restoration, mitochondrial quality enhancement, and pro-resolution amplification as the universal intervention triad (mean reward improvement = 0.583). Robustness analyses added at revision support and delimit these findings. Tissue of origin explained no measurable variance in the nine-module space (PERMANOVA R² &lt; 0.001, p = 1.00) whereas disease status explained 14.0% ( p &lt; 1 × 10⁻⁴), and the ferroptotic vulnerability–coronary coupling association persisted after adjustment for estimated cellular composition (ρ = 0.764) and within every cohort analysed separately (ρ = 0.77–0.89). An independent diffusion-pseudotime ordering reproduced the state sequence (ρ = 0.872) and placed S2 before S3 ( p = 2.4 × 10⁻¹⁰), and leave-one-cohort-out re-derivation recovered the same structure in all three folds. Against 5,000 size-matched random gene panels the curated feature space was strongly informative (empirical p = 2.0 × 10⁻⁴), although an uncurated transcriptome-wide analysis showed the ferroptotic axis to be one of several concordant programmes rather than a uniquely dominant one. Periodontitis and coronary atherogenesis share a conserved ferroptotic-metabolic resolution failure trajectory. ReNODE-Ferro provides a mechanistically grounded, interventionally actionable map of this continuum, establishing ferroptotic vulnerability as a principal and unusually tightly coupled molecular axis of this shared programme. Because all three cohorts are cross-sectional, the reconstructed trajectory is a statistical ordering rather than a demonstrated temporal or causal sequence.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamic", "name": "Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis", "author": [{"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}, {"@type": "Person", "name": "Roshan Noor Mohamed"}, {"@type": "Person", "name": "Sakeenabi Basha"}, {"@type": "Person", "name": "Mohammed Sharique Ahmed Quadri"}, {"@type": "Person", "name": "Mohmed Isaqali Karobari"}], "datePublished": "2026-10-05", "isPartOf": {"@type": "Periodical", "name": "Scientific Reports", "issn": "2045-2322"}, "url": "https://pkr2180.github.io/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/", "sameAs": "https://doi.org/10.1038/s41598-026-74393-8", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1038/s41598-026-74393-8"}], "keywords": "periodontitis, coronary artery disease, ferroptosis, neural ordinary differential equations, reinforcement learning, atherosclerotic plaque, antioxidant intervention, mitochondrial quality, transcriptomic data integration, tipping point analysis", "isAccessibleForFree": true, "license": "CC BY-NC-ND 4.0", "abstract": "The molecular axis underlying the epidemiologically established association between periodontitis and coronary heart disease (CHD) remains undefined at mechanistic, systems-level resolution. Classical comparative transcriptomics captures correlational gene lists but cannot reconstruct directional disease-state dynamics or locate the point along a disease-state ordering at which inflammatory resolution fails. ReNODE-Ferro integrates three public bulk transcriptomic datasets (GSE16134, periodontitis, n = 310; GSE28829, CHD staged, n = 29; GSE100927, CHD plaque, n = 104) through a nine-module biologically curated feature space (123 genes), a fully connected latent encoder, a Neural Ordinary Differential Equation (latent dim = 12) learning continuous disease-state dynamics across six biologically defined states (S0–S5), and a model-based reinforcement learning (RL) controller identifying optimal biological intervention policies in latent space. Twenty-four genes were concordantly dysregulated (FDR < 0.05) across all three datasets. Cross-disease fold-change concordance was significant (Spearman r = 0.473, p = 3.29 × 10 − 8, periodontitis vs. CHD staged). Ferroptotic vulnerability and coronary coupling co-varied with r = 0.830 ( p = 3.89 × 10 − 114). Neural ODE tipping-point analysis identified the S2→S3 metabolic strain-to-ferroptosis-primed transition as the transition carrying the highest modelled velocity, although under a held-out validation scheme the velocity profile proved comparatively flat and the location of the maximum unstable across bootstrap refits. S2 was the least responsive state to single-step intervention (3.7%), but it contains only six specimens and was the least stable cluster on resampling. RL policy optimization identified antioxidant restoration, mitochondrial quality enhancement, and pro-resolution amplification as the universal intervention triad (mean reward improvement = 0.583). Robustness analyses added at revision support and delimit these findings. Tissue of origin explained no measurable variance in the nine-module space (PERMANOVA R² < 0.001, p = 1.00) whereas disease status explained 14.0% ( p < 1 × 10⁻⁴), and the ferroptotic vulnerability–coronary coupling association persisted after adjustment for estimated cellular composition (ρ = 0.764) and within every cohort analysed separately (ρ = 0.77–0.89). An independent diffusion-pseudotime ordering reproduced the state sequence (ρ = 0.872) and placed S2 before S3 ( p = 2.4 × 10⁻¹⁰), and leave-one-cohort-out re-derivation recovered the same structure in all three folds. Against 5,000 size-matched random gene panels the curated feature space was strongly informative (empirical p = 2.0 × 10⁻⁴), although an uncurated transcriptome-wide analysis showed the ferroptotic axis to be one of several concordant programmes rather than a uniquely dominant one. Periodontitis and coronary atherogenesis share a conserved ferroptotic-metabolic resolution failure trajectory. ReNODE-Ferro provides a mechanistically grounded, interventionally actionable map of this continuum, establishing ferroptotic vulnerability as a principal and unusually tightly coupled molecular axis of this shared programme. Because all three cohorts are cross-sectional, the reconstructed trajectory is a statistical ordering rather than a demonstrated temporal or causal sequence."}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<h1>Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis</h1>
+<dl class="bib">
+<dt>Authors</dt><dd>Pradeep Kumar Yadalam, Roshan Noor Mohamed, Sakeenabi Basha, Mohammed Sharique Ahmed Quadri, Mohmed Isaqali Karobari</dd>
+<dt>Published in</dt><dd>Scientific Reports 2026 16(1):34720</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41598-026-74393-8">https://doi.org/10.1038/s41598-026-74393-8</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY-NC-ND 4.0</dd>
+</dl>
+<h2>Abstract</h2>
+<p>The molecular axis underlying the epidemiologically established association between periodontitis and coronary heart disease (CHD) remains undefined at mechanistic, systems-level resolution. Classical comparative transcriptomics captures correlational gene lists but cannot reconstruct directional disease-state dynamics or locate the point along a disease-state ordering at which inflammatory resolution fails. ReNODE-Ferro integrates three public bulk transcriptomic datasets (GSE16134, periodontitis, n = 310; GSE28829, CHD staged, n = 29; GSE100927, CHD plaque, n = 104) through a nine-module biologically curated feature space (123 genes), a fully connected latent encoder, a Neural Ordinary Differential Equation (latent dim = 12) learning continuous disease-state dynamics across six biologically defined states (S0–S5), and a model-based reinforcement learning (RL) controller identifying optimal biological intervention policies in latent space. Twenty-four genes were concordantly dysregulated (FDR &lt; 0.05) across all three datasets. Cross-disease fold-change concordance was significant (Spearman r = 0.473, p = 3.29 × 10 − 8, periodontitis vs. CHD staged). Ferroptotic vulnerability and coronary coupling co-varied with r = 0.830 ( p = 3.89 × 10 − 114). Neural ODE tipping-point analysis identified the S2→S3 metabolic strain-to-ferroptosis-primed transition as the transition carrying the highest modelled velocity, although under a held-out validation scheme the velocity profile proved comparatively flat and the location of the maximum unstable across bootstrap refits. S2 was the least responsive state to single-step intervention (3.7%), but it contains only six specimens and was the least stable cluster on resampling. RL policy optimization identified antioxidant restoration, mitochondrial quality enhancement, and pro-resolution amplification as the universal intervention triad (mean reward improvement = 0.583). Robustness analyses added at revision support and delimit these findings. Tissue of origin explained no measurable variance in the nine-module space (PERMANOVA R² &lt; 0.001, p = 1.00) whereas disease status explained 14.0% ( p &lt; 1 × 10⁻⁴), and the ferroptotic vulnerability–coronary coupling association persisted after adjustment for estimated cellular composition (ρ = 0.764) and within every cohort analysed separately (ρ = 0.77–0.89). An independent diffusion-pseudotime ordering reproduced the state sequence (ρ = 0.872) and placed S2 before S3 ( p = 2.4 × 10⁻¹⁰), and leave-one-cohort-out re-derivation recovered the same structure in all three folds. Against 5,000 size-matched random gene panels the curated feature space was strongly informative (empirical p = 2.0 × 10⁻⁴), although an uncurated transcriptome-wide analysis showed the ferroptotic axis to be one of several concordant programmes rather than a uniquely dominant one. Periodontitis and coronary atherogenesis share a conserved ferroptotic-metabolic resolution failure trajectory. ReNODE-Ferro provides a mechanistically grounded, interventionally actionable map of this continuum, establishing ferroptotic vulnerability as a principal and unusually tightly coupled molecular axis of this shared programme. Because all three cohorts are cross-sectional, the reconstructed trajectory is a statistical ordering rather than a demonstrated temporal or causal sequence.</p>
+<p class="meta">Topics (OpenAlex): periodontitis, coronary artery disease, ferroptosis, neural ordinary differential equations, reinforcement learning, atherosclerotic plaque, antioxidant intervention, mitochondrial quality, transcriptomic data integration, tipping point analysis</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a></p>
+<h2>Full text</h2><ul><li><a href="https://www.nature.com/articles/s41598-026-74393-8_reference.pdf">Open-access copy</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Pradeep Kumar Yadalam, Roshan Noor Mohamed, Sakeenabi Basha, Mohammed Sharique Ahmed Quadri, Mohmed Isaqali Karobari. Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis. Scientific Reports. 2026;16(1):34720. https://doi.org/10.1038/s41598-026-74393-8</p>
+<pre>@article{yadalam2026_reinforcemen,
+  author = {Pradeep Kumar Yadalam and Roshan Noor Mohamed and Sakeenabi Basha and Mohammed Sharique Ahmed Quadri and Mohmed Isaqali Karobari},
+  title = {Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis},
+  journal = {Scientific Reports},
+  year = {2026},
+  volume = {16},
+  number = {1},
+  pages = {34720},
+  doi = {10.1038/s41598-026-74393-8},
+  issn = {2045-2322},
+}
+</pre>
+<p><a href="/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/citation.bib">BibTeX</a> &middot; <a href="/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/citation.ris">RIS</a></p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

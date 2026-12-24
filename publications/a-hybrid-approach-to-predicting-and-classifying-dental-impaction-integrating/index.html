@@ -14,14 +14,22 @@ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Aria
 .wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 header.site{border-bottom:1px solid var(--line);background:#fafbfc}
 header.site .wrap{padding:1rem 1.25rem}
-nav a{margin-right:1rem;color:var(--acc);text-decoration:none;font-weight:500}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
 h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
 a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.05rem;color:var(--mut)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
 table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4f6f8;font-weight:600}
@@ -45,15 +53,15 @@ code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
 pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
 </style>
 <meta name="citation_title" content="A hybrid approach to predicting and classifying dental impaction: integrating regularized regression and XG boost methods">
-<meta name="citation_author" content="Mathew A">
-<meta name="citation_author" content="Yadalam PK">
-<meta name="citation_author" content="Radeideh A">
-<meta name="citation_author" content="Hadi S">
-<meta name="citation_author" content="Swed R">
-<meta name="citation_author" content="Cheema R">
-<meta name="citation_author" content="Mousa Al-Mohammad M">
-<meta name="citation_author" content="Alsaegh M">
-<meta name="citation_author" content="Shetty SR">
+<meta name="citation_author" content="Asok Mathew">
+<meta name="citation_author" content="Pradeep K. Yadalam">
+<meta name="citation_author" content="Ahmed Radeideh">
+<meta name="citation_author" content="Shrouk Hady">
+<meta name="citation_author" content="Rona Swed">
+<meta name="citation_author" content="Reyyan Cheema">
+<meta name="citation_author" content="Majd Mousa AL-Mohammad">
+<meta name="citation_author" content="Mohammed Alsaegh">
+<meta name="citation_author" content="SR Shetty">
 <meta name="citation_journal_title" content="Frontiers in oral health">
 <meta name="citation_journal_abbrev" content="Front Oral Health">
 <meta name="citation_issn" content="2673-4842">
@@ -65,80 +73,20 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/a-hybrid-approach-to-predicting-and-classifying-dental-impaction-integrating/">
 <meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC12066611?pdf=render">
 <meta name="citation_abstract" content="Introduction: Dental impaction is a significant clinical challenge that requires advanced predictive modeling and healthcare analytics approaches. Impaction, a tooth alignment issue, is diagnosed using radiographic measurements like panoramic radiographs and CBCT. Artificial Intelligence (AI) is improving the accuracy of predicting dental impaction. Advanced predictive models like logistic Regression and XGBoost analyze critical variables, identify patterns, and perform predictive analysis. These models can identify potential impactions, assess impaction type, and develop treatment plans. Integrating AI into radiographic assessments is expected to enhance further the precision and risk-minimizing capabilities of surgical planning in dentistry. This study presents a hybrid approach combining regularized regression and ensemble methods to enhance the classification and prediction of dental impaction outcomes. By leveraging machine learning and statistical learning techniques, we aim to develop a robust clinical decision support system for dental practitioners. Methods: This research aims to predict the eruption of 3rd molars in the mandible by analyzing three parameters: the distance from the lower 2nd molar to the anterior border, the mesiodistal width of the third molar, and the distance from the apex of the root to the inferior border of the mandible. The study is quantitative, observational, and cross-sectional retrospective. The distance from the lower 2nd molar to the anterior border determines the importance of space available for eruption. The distance from the root apex to the lower border addresses natural eruptive forces and resistance during the eruption. The study aims to find a correlation between eruption and distance from the root apex to the lower border of the mandible. Our feature selection process utilizes ensemble learning algorithms integrated with regularized regression techniques to analyze various parameters. This data analysis framework combines multiple predictive modeling approaches to achieve optimal results. Results: The horizontal type of impaction has the lowest S/W ratio (0.9267), indicating the least available distal to 2nd molar space. This suggests a low potential for future eruptions. The regression equation calculates the S/W ratio using impacted molar width and distal space. A ratio greater than 1.1 indicates a good probability of lower 3rd molar eruption, while a below 0.8 indicates no eruption. The algorithm development process demonstrated the effectiveness of our hybrid approach in dental health analytics. The study improved impaction prediction accuracy to a rate of 78%, with horizontal class predictions achieving a precision of 0.72 and an error rate of 28.1%. Additionally, the regularized logistic regression model attained 75% accuracy for classification and prediction. Conclusion: The study aims to improve dental research by predicting the eruption behavior of lower molars, enabling dental practitioners to make more concise treatment plans. The study identifies the most significant parameters for establishing the space/width ratio: Distance from the second molar to the anterior ramus border and the third molar&#x27;s mesiodistal width. Enhancing data quality, refining feature selection, and using advanced modeling techniques are crucial for improving predictive capabilities. The findings can help practitioners optimize treatments and reduce potential complications.">
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@type": "ScholarlyArticle",
- "headline": "A hybrid approach to predicting and classifying dental impaction: integrating regularized regression and XG boost methods",
- "name": "A hybrid approach to predicting and classifying dental impaction: integrating regularized regression and XG boost methods",
- "author": [
-  {
-   "@type": "Person",
-   "name": "Mathew A"
-  },
-  {
-   "@type": "Person",
-   "name": "Yadalam PK"
-  },
-  {
-   "@type": "Person",
-   "name": "Radeideh A"
-  },
-  {
-   "@type": "Person",
-   "name": "Hadi S"
-  },
-  {
-   "@type": "Person",
-   "name": "Swed R"
-  },
-  {
-   "@type": "Person",
-   "name": "Cheema R"
-  },
-  {
-   "@type": "Person",
-   "name": "Mousa Al-Mohammad M"
-  },
-  {
-   "@type": "Person",
-   "name": "Alsaegh M"
-  },
-  {
-   "@type": "Person",
-   "name": "Shetty SR"
-  }
- ],
- "datePublished": "2025-04-28",
- "isPartOf": {
-  "@type": "Periodical",
-  "name": "Frontiers in oral health"
- },
- "url": "https://pkr2180.github.io/publications/a-hybrid-approach-to-predicting-and-classifying-dental-impaction-integrating/",
- "sameAs": "https://doi.org/10.3389/froh.2025.1524206",
- "identifier": [
-  {
-   "@type": "PropertyValue",
-   "propertyID": "DOI",
-   "value": "10.3389/froh.2025.1524206"
-  },
-  {
-   "@type": "PropertyValue",
-   "propertyID": "PMID",
-   "value": "40356852"
-  }
- ],
- "keywords": "Artificial intelligence, Oral Surgery, Machine Learning, Ensemble Learning, Dental Impaction",
- "isAccessibleForFree": true,
- "license": "cc by",
- "abstract": "Introduction: Dental impaction is a significant clinical challenge that requires advanced predictive modeling and healthcare analytics approaches. Impaction, a tooth alignment issue, is diagnosed using radiographic measurements like panoramic radiographs and CBCT. Artificial Intelligence (AI) is improving the accuracy of predicting dental impaction. Advanced predictive models like logistic Regression and XGBoost analyze critical variables, identify patterns, and perform predictive analysis. These models can identify potential impactions, assess impaction type, and develop treatment plans. Integrating AI into radiographic assessments is expected to enhance further the precision and risk-minimizing capabilities of surgical planning in dentistry. This study presents a hybrid approach combining regularized regression and ensemble methods to enhance the classification and prediction of dental impaction outcomes. By leveraging machine learning and statistical learning techniques, we aim to develop a robust clinical decision support system for dental practitioners. Methods: This research aims to predict the eruption of 3rd molars in the mandible by analyzing three parameters: the distance from the lower 2nd molar to the anterior border, the mesiodistal width of the third molar, and the distance from the apex of the root to the inferior border of the mandible. The study is quantitative, observational, and cross-sectional retrospective. The distance from the lower 2nd molar to the anterior border determines the importance of space available for eruption. The distance from the root apex to the lower border addresses natural eruptive forces and resistance during the eruption. The study aims to find a correlation between eruption and distance from the root apex to the lower border of the mandible. Our feature selection process utilizes ensemble learning algorithms integrated with regularized regression techniques to analyze various parameters. This data analysis framework combines multiple predictive modeling approaches to achieve optimal results. Results: The horizontal type of impaction has the lowest S/W ratio (0.9267), indicating the least available distal to 2nd molar space. This suggests a low potential for future eruptions. The regression equation calculates the S/W ratio using impacted molar width and distal space. A ratio greater than 1.1 indicates a good probability of lower 3rd molar eruption, while a below 0.8 indicates no eruption. The algorithm development process demonstrated the effectiveness of our hybrid approach in dental health analytics. The study improved impaction prediction accuracy to a rate of 78%, with horizontal class predictions achieving a precision of 0.72 and an error rate of 28.1%. Additionally, the regularized logistic regression model attained 75% accuracy for classification and prediction. Conclusion: The study aims to improve dental research by predicting the eruption behavior of lower molars, enabling dental practitioners to make more concise treatment plans. The study identifies the most significant parameters for establishing the space/width ratio: Distance from the second molar to the anterior ramus border and the third molar's mesiodistal width. Enhancing data quality, refining feature selection, and using advanced modeling techniques are crucial for improving predictive capabilities. The findings can help practitioners optimize treatments and reduce potential complications.",
- "dateModified": "2026-12-24"
-}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "A hybrid approach to predicting and classifying dental impaction: integrating regularized regression and XG bo", "name": "A hybrid approach to predicting and classifying dental impaction: integrating regularized regression and XG boost methods", "author": [{"@type": "Person", "name": "Asok Mathew"}, {"@type": "Person", "name": "Pradeep K. Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}, {"@type": "Person", "name": "Ahmed Radeideh"}, {"@type": "Person", "name": "Shrouk Hady"}, {"@type": "Person", "name": "Rona Swed"}, {"@type": "Person", "name": "Reyyan Cheema"}, {"@type": "Person", "name": "Majd Mousa AL-Mohammad"}, {"@type": "Person", "name": "Mohammed Alsaegh"}, {"@type": "Person", "name": "SR Shetty"}], "datePublished": "2025-04-28", "isPartOf": {"@type": "Periodical", "name": "Frontiers in oral health", "issn": "2673-4842"}, "url": "https://pkr2180.github.io/publications/a-hybrid-approach-to-predicting-and-classifying-dental-impaction-integrating/", "sameAs": "https://doi.org/10.3389/froh.2025.1524206", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.3389/froh.2025.1524206"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "40356852"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC12066611"}], "keywords": "Artificial intelligence, Oral Surgery, Machine Learning, Ensemble Learning, Dental Impaction", "isAccessibleForFree": true, "license": "CC BY", "abstract": "Introduction: Dental impaction is a significant clinical challenge that requires advanced predictive modeling and healthcare analytics approaches. Impaction, a tooth alignment issue, is diagnosed using radiographic measurements like panoramic radiographs and CBCT. Artificial Intelligence (AI) is improving the accuracy of predicting dental impaction. Advanced predictive models like logistic Regression and XGBoost analyze critical variables, identify patterns, and perform predictive analysis. These models can identify potential impactions, assess impaction type, and develop treatment plans. Integrating AI into radiographic assessments is expected to enhance further the precision and risk-minimizing capabilities of surgical planning in dentistry. This study presents a hybrid approach combining regularized regression and ensemble methods to enhance the classification and prediction of dental impaction outcomes. By leveraging machine learning and statistical learning techniques, we aim to develop a robust clinical decision support system for dental practitioners. Methods: This research aims to predict the eruption of 3rd molars in the mandible by analyzing three parameters: the distance from the lower 2nd molar to the anterior border, the mesiodistal width of the third molar, and the distance from the apex of the root to the inferior border of the mandible. The study is quantitative, observational, and cross-sectional retrospective. The distance from the lower 2nd molar to the anterior border determines the importance of space available for eruption. The distance from the root apex to the lower border addresses natural eruptive forces and resistance during the eruption. The study aims to find a correlation between eruption and distance from the root apex to the lower border of the mandible. Our feature selection process utilizes ensemble learning algorithms integrated with regularized regression techniques to analyze various parameters. This data analysis framework combines multiple predictive modeling approaches to achieve optimal results. Results: The horizontal type of impaction has the lowest S/W ratio (0.9267), indicating the least available distal to 2nd molar space. This suggests a low potential for future eruptions. The regression equation calculates the S/W ratio using impacted molar width and distal space. A ratio greater than 1.1 indicates a good probability of lower 3rd molar eruption, while a below 0.8 indicates no eruption. The algorithm development process demonstrated the effectiveness of our hybrid approach in dental health analytics. The study improved impaction prediction accuracy to a rate of 78%, with horizontal class predictions achieving a precision of 0.72 and an error rate of 28.1%. Additionally, the regularized logistic regression model attained 75% accuracy for classification and prediction. Conclusion: The study aims to improve dental research by predicting the eruption behavior of lower molars, enabling dental practitioners to make more concise treatment plans. The study identifies the most significant parameters for establishing the space/width ratio: Distance from the second molar to the anterior ramus border and the third molar's mesiodistal width. Enhancing data quality, refining feature selection, and using advanced modeling techniques are crucial for improving predictive capabilities. The findings can help practitioners optimize treatments and reduce potential complications."}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/about/">About</a><a href="/publications/">Publications</a><a href="/research/">Research themes</a><a href="/resources/">Data &amp; code</a><a href="/contact/">Contact</a><a href="/corrections/">Corrections</a></nav></div></header>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
 <h1>A hybrid approach to predicting and classifying dental impaction: integrating regularized regression and XG boost methods</h1>
-<dl class="bib"><dt>Authors</dt><dd>Mathew A, Yadalam PK, Radeideh A, Hadi S, Swed R, Cheema R, Mousa Al-Mohammad M, Alsaegh M, Shetty SR</dd><dt>Journal and year</dt><dd>Frontiers in oral health 2025 6:1524206</dd><dt>DOI</dt><dd><a href="https://doi.org/10.3389/froh.2025.1524206">https://doi.org/10.3389/froh.2025.1524206</a></dd><dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/40356852/">PMID 40356852</a> &middot; <a href="https://europepmc.org/article/PMC/PMC12066611">PMC12066611</a></dd><dt>Status</dt><dd>research-article, Journal Article &mdash; open access (cc by)</dd><dt>Cited by</dt><dd>1 (Europe PMC, read 2026-12-24)</dd></dl>
+<dl class="bib">
+<dt>Authors</dt><dd>Asok Mathew, Pradeep K. Yadalam, Ahmed Radeideh, Shrouk Hady, Rona Swed, Reyyan Cheema, Majd Mousa AL-Mohammad, Mohammed Alsaegh, SR Shetty</dd>
+<dt>Published in</dt><dd>Frontiers in oral health 2025 6:1524206</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.3389/froh.2025.1524206">https://doi.org/10.3389/froh.2025.1524206</a></dd>
+<dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/40356852/">PubMed 40356852</a> &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12066611/">PMC12066611</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY</dd>
+<dt>Cited by</dt><dd>7 (OpenAlex), 1 (Europe PMC)</dd>
+</dl>
 <h2>Abstract</h2>
 <h3>Introduction</h3>
 <p>Dental impaction is a significant clinical challenge that requires advanced predictive modeling and healthcare analytics approaches. Impaction, a tooth alignment issue, is diagnosed using radiographic measurements like panoramic radiographs and CBCT. Artificial Intelligence (AI) is improving the accuracy of predicting dental impaction. Advanced predictive models like logistic Regression and XGBoost analyze critical variables, identify patterns, and perform predictive analysis. These models can identify potential impactions, assess impaction type, and develop treatment plans. Integrating AI into radiographic assessments is expected to enhance further the precision and risk-minimizing capabilities of surgical planning in dentistry. This study presents a hybrid approach combining regularized regression and ensemble methods to enhance the classification and prediction of dental impaction outcomes. By leveraging machine learning and statistical learning techniques, we aim to develop a robust clinical decision support system for dental practitioners.</p>
@@ -148,15 +96,14 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <p>The horizontal type of impaction has the lowest S/W ratio (0.9267), indicating the least available distal to 2nd molar space. This suggests a low potential for future eruptions. The regression equation calculates the S/W ratio using impacted molar width and distal space. A ratio greater than 1.1 indicates a good probability of lower 3rd molar eruption, while a below 0.8 indicates no eruption. The algorithm development process demonstrated the effectiveness of our hybrid approach in dental health analytics. The study improved impaction prediction accuracy to a rate of 78%, with horizontal class predictions achieving a precision of 0.72 and an error rate of 28.1%. Additionally, the regularized logistic regression model attained 75% accuracy for classification and prediction.</p>
 <h3>Conclusion</h3>
 <p>The study aims to improve dental research by predicting the eruption behavior of lower molars, enabling dental practitioners to make more concise treatment plans. The study identifies the most significant parameters for establishing the space/width ratio: Distance from the second molar to the anterior ramus border and the third molar&#x27;s mesiodistal width. Enhancing data quality, refining feature selection, and using advanced modeling techniques are crucial for improving predictive capabilities. The findings can help practitioners optimize treatments and reduce potential complications.</p>
-<p class="meta">Author abstract, reproduced from the open-access record. The publisher version of record is linked above.</p>
-<div class="note"><strong>Plain-language summary: not written yet.</strong> This page carries verified bibliographic metadata and, where the licence allows, the author abstract. The study question, methods, findings and limitations are left blank rather than generated, because they have to be read off the paper itself. To add them, create <code>content/summaries/a-hybrid-approach-to-predicting-and-classifying-dental-impaction-integrating.md</code> and rebuild.</div>
-<h2>Keywords</h2>
-<p>Author keywords: <a class="tag" href="/publications/#kw-artificial-intelligence">Artificial intelligence</a> <a class="tag" href="/publications/#kw-oral-surgery">Oral Surgery</a> <a class="tag" href="/publications/#kw-machine-learning">Machine Learning</a> <a class="tag" href="/publications/#kw-ensemble-learning">Ensemble Learning</a> <a class="tag" href="/publications/#kw-dental-impaction">Dental Impaction</a></p>
-<h2>Materials and citation</h2>
-<ul><li><a href="https://doi.org/10.3389/froh.2025.1524206">Publisher version of record (DOI)</a></li><li><a href="https://doi.org/10.3389/froh.2025.1524206">DOI</a> &mdash; Subscription required</li><li><a href="https://europepmc.org/articles/PMC12066611">Europe_PMC</a> &mdash; Open access</li><li><a href="https://europepmc.org/articles/PMC12066611?pdf=render">Europe_PMC</a> &mdash; Open access</li></ul>
-<h3>Cite this work</h3>
-<pre>@article{a2025_40356852,
-  author = {Mathew A and Yadalam PK and Radeideh A and Hadi S and Swed R and Cheema R and Mousa Al-Mohammad M and Alsaegh M and Shetty SR},
+<h2>Keywords</h2><p><a class="tag" href="/keywords/#kw-artificial-intelligence">Artificial intelligence</a> <a class="tag" href="/keywords/#kw-oral-surgery">Oral Surgery</a> <a class="tag" href="/keywords/#kw-machine-learning">Machine Learning</a> <a class="tag" href="/keywords/#kw-ensemble-learning">Ensemble Learning</a> <a class="tag" href="/keywords/#kw-dental-impaction">Dental Impaction</a></p>
+<p class="meta">Topics (OpenAlex): impacted teeth, impacted mandibular third molar, regularized logistic regression, XGBoost, hybrid machine learning, clinical decision support systems, radiographic measurement, mesiodistal width, panoramic radiography, cone-beam computed tomography, surgical planning</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a></p>
+<h2>Full text</h2><ul><li><a href="https://doi.org/10.3389/froh.2025.1524206">DOI</a></li><li><a href="https://europepmc.org/articles/PMC12066611">Europe_PMC</a></li><li><a href="https://europepmc.org/articles/PMC12066611?pdf=render">Europe_PMC</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Asok Mathew, Pradeep K. Yadalam, Ahmed Radeideh, Shrouk Hady, Rona Swed, Reyyan Cheema et al. A hybrid approach to predicting and classifying dental impaction: integrating regularized regression and XG boost methods. Frontiers in oral health. 2025;6:1524206. https://doi.org/10.3389/froh.2025.1524206</p>
+<pre>@article{mathew2025_40356852,
+  author = {Asok Mathew and Pradeep K. Yadalam and Ahmed Radeideh and Shrouk Hady and Rona Swed and Reyyan Cheema and Majd Mousa AL-Mohammad and Mohammed Alsaegh and SR Shetty},
   title = {A hybrid approach to predicting and classifying dental impaction: integrating regularized regression and XG boost methods},
   journal = {Frontiers in oral health},
   year = {2025},
@@ -167,17 +114,12 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
   issn = {2673-4842},
 }
 </pre>
-<p><a href="/publications/a-hybrid-approach-to-predicting-and-classifying-dental-impaction-integrating/citation.bib">BibTeX file</a> &middot; <a href="/publications/a-hybrid-approach-to-predicting-and-classifying-dental-impaction-integrating/citation.ris">RIS file</a></p>
-<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a></p>
-<p class="meta">Theme assignment is automatic, by matching author keywords, MeSH terms and the title against the term lists in the site configuration. It is a navigation aid, not a statement by the author about this paper.</p>
+<p><a href="/publications/a-hybrid-approach-to-predicting-and-classifying-dental-impaction-integrating/citation.bib">BibTeX</a> &middot; <a href="/publications/a-hybrid-approach-to-predicting-and-classifying-dental-impaction-integrating/citation.ris">RIS</a></p>
 </main>
 <footer class="site"><div class="wrap">
 <p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
 ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
-<p>Catalogue generated 2026-12-24 from Europe PMC records. Static HTML: no script is
-required to read any page. This site carries no hidden text and no text addressed to
-automated readers.</p>
-<p><a href="/api/publications.json">JSON</a> &middot;
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
 <a href="/api/publications.csv">CSV</a> &middot;
 <a href="/publications.bib">BibTeX</a> &middot;
 <a href="/sitemap.xml">Sitemap</a> &middot;

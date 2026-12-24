@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparing Regularized Logistic Regression and Stochastic Gradient Descent in Predicting Drug-Gene Interactions of Inhibitors of Apoptosis Proteins in Periodontitis | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Objective: Periodontitis, characterized by inflammation linked to apoptosis dysregulation, underscores the role of inhibitors of apoptosis proteins (IAPs) like survivin and cIAP1, implicated in disease progression and treatment resistance across various conditions. Our study aims">
+<link rel="canonical" href="https://pkr2180.github.io/publications/comparing-regularized-logistic-regression-and-stochastic-gradient-descent-in/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);background:#fafbfc}
+header.site .wrap{padding:1rem 1.25rem}
+pre,dd,td{overflow-wrap:anywhere}
+pre{white-space:pre-wrap}
+nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
+nav a{color:var(--acc);text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
+a{color:var(--acc)}
+.meta{color:var(--mut);font-size:.93rem}
+.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#a3260f}
+ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
+ul.stats li{color:var(--mut)}
+ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
+table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4f6f8;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
+padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
+text-decoration:none}
+.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
+font-size:.94rem}
+dl.bib{margin:1rem 0}
+dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
+letter-spacing:.03em;margin-top:.7rem}
+dl.bib dd{margin:.15rem 0 0}
+footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
+color:var(--mut);font-size:.9rem}
+code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
+pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+</style>
+<meta name="citation_title" content="Comparing Regularized Logistic Regression and Stochastic Gradient Descent in Predicting Drug-Gene Interactions of Inhibitors of Apoptosis Proteins in Periodontitis">
+<meta name="citation_author" content="Johnisha Harris">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_author" content="Carlos M Ardila">
+<meta name="citation_journal_title" content="Cureus">
+<meta name="citation_journal_abbrev" content="Cureus">
+<meta name="citation_issn" content="2168-8184">
+<meta name="citation_volume" content="16">
+<meta name="citation_issue" content="10">
+<meta name="citation_firstpage" content="e70858">
+<meta name="citation_publication_date" content="2024/10/04">
+<meta name="citation_doi" content="10.7759/cureus.70858">
+<meta name="citation_pmid" content="39493178">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/comparing-regularized-logistic-regression-and-stochastic-gradient-descent-in/">
+<meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC11531857?pdf=render">
+<meta name="citation_abstract" content="Objective: Periodontitis, characterized by inflammation linked to apoptosis dysregulation, underscores the role of inhibitors of apoptosis proteins (IAPs) like survivin and cIAP1, implicated in disease progression and treatment resistance across various conditions. Our study aims to analyze the prediction of drug-gene interactions by machine learning techniques, combining regularized logistic regression and stochastic gradient descent (SGD) for efficient classification. Methods: Data from Probes-Drugs.org on IAP-based drug-protein interactions underwent rigorous annotation and outlier removal. A data robot tool trained machine learning models, regularized logistic regression and SGD (https://app.datarobot.com/new). Network analysis employed Cytoscape to construct and analyze the IAP network, identifying key hub nodes crucial in periodontitis pathogenesis. Results: The constructed IAP network comprised 376 nodes and 556 edges, revealing intricate drug-gene interactions with an average of 2957 neighbors per node. Ten hub nodes were identified as pivotal in regulating biological processes specific to periodontitis, suggesting their potential as therapeutic targets and biomarkers. Predictive models demonstrated high accuracy, with gradient descent achieving 93% and regularized logistic regression achieving 92% in identifying drug-gene interactions within the IAP network. Conclusions: These findings highlight the utility of computational methods in elucidating molecular mechanisms underlying periodontitis, offering insights into potential therapeutic strategies targeting IAP-related pathways. Future research should focus on validating hub genes experimentally and integrating multi-omics data to advance precision medicine approaches in periodontitis treatment.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Comparing Regularized Logistic Regression and Stochastic Gradient Descent in Predicting Drug-Gene Interactions", "name": "Comparing Regularized Logistic Regression and Stochastic Gradient Descent in Predicting Drug-Gene Interactions of Inhibitors of Apoptosis Proteins in Periodontitis", "author": [{"@type": "Person", "name": "Johnisha Harris"}, {"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}, {"@type": "Person", "name": "Carlos M Ardila"}], "datePublished": "2024-10-04", "isPartOf": {"@type": "Periodical", "name": "Cureus", "issn": "2168-8184"}, "url": "https://pkr2180.github.io/publications/comparing-regularized-logistic-regression-and-stochastic-gradient-descent-in/", "sameAs": "https://doi.org/10.7759/cureus.70858", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.7759/cureus.70858"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "39493178"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC11531857"}], "keywords": "Apoptosis, Predictive models, Periodontitis, Machine Learning, Drug-gene Interactions", "isAccessibleForFree": true, "license": "CC BY", "abstract": "Objective: Periodontitis, characterized by inflammation linked to apoptosis dysregulation, underscores the role of inhibitors of apoptosis proteins (IAPs) like survivin and cIAP1, implicated in disease progression and treatment resistance across various conditions. Our study aims to analyze the prediction of drug-gene interactions by machine learning techniques, combining regularized logistic regression and stochastic gradient descent (SGD) for efficient classification. Methods: Data from Probes-Drugs.org on IAP-based drug-protein interactions underwent rigorous annotation and outlier removal. A data robot tool trained machine learning models, regularized logistic regression and SGD (https://app.datarobot.com/new). Network analysis employed Cytoscape to construct and analyze the IAP network, identifying key hub nodes crucial in periodontitis pathogenesis. Results: The constructed IAP network comprised 376 nodes and 556 edges, revealing intricate drug-gene interactions with an average of 2957 neighbors per node. Ten hub nodes were identified as pivotal in regulating biological processes specific to periodontitis, suggesting their potential as therapeutic targets and biomarkers. Predictive models demonstrated high accuracy, with gradient descent achieving 93% and regularized logistic regression achieving 92% in identifying drug-gene interactions within the IAP network. Conclusions: These findings highlight the utility of computational methods in elucidating molecular mechanisms underlying periodontitis, offering insights into potential therapeutic strategies targeting IAP-related pathways. Future research should focus on validating hub genes experimentally and integrating multi-omics data to advance precision medicine approaches in periodontitis treatment."}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/keywords/">Keywords</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<h1>Comparing Regularized Logistic Regression and Stochastic Gradient Descent in Predicting Drug-Gene Interactions of Inhibitors of Apoptosis Proteins in Periodontitis</h1>
+<dl class="bib">
+<dt>Authors</dt><dd>Johnisha Harris, Pradeep Kumar Yadalam, Carlos M Ardila</dd>
+<dt>Published in</dt><dd>Cureus 2024 16(10):e70858</dd>
+<dt>DOI</dt><dd><a href="https://doi.org/10.7759/cureus.70858">https://doi.org/10.7759/cureus.70858</a></dd>
+<dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/39493178/">PubMed 39493178</a> &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11531857/">PMC11531857</a></dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY</dd>
+<dt>Cited by</dt><dd>2 (OpenAlex)</dd>
+</dl>
+<h2>Abstract</h2>
+<h3>Objective</h3>
+<p>Periodontitis, characterized by inflammation linked to apoptosis dysregulation, underscores the role of inhibitors of apoptosis proteins (IAPs) like survivin and cIAP1, implicated in disease progression and treatment resistance across various conditions. Our study aims to analyze the prediction of drug-gene interactions by machine learning techniques, combining regularized logistic regression and stochastic gradient descent (SGD) for efficient classification.</p>
+<h3>Methods</h3>
+<p>Data from Probes-Drugs.org on IAP-based drug-protein interactions underwent rigorous annotation and outlier removal. A data robot tool trained machine learning models, regularized logistic regression and SGD (https://app.datarobot.com/new). Network analysis employed Cytoscape to construct and analyze the IAP network, identifying key hub nodes crucial in periodontitis pathogenesis.</p>
+<h3>Results</h3>
+<p>The constructed IAP network comprised 376 nodes and 556 edges, revealing intricate drug-gene interactions with an average of 2957 neighbors per node. Ten hub nodes were identified as pivotal in regulating biological processes specific to periodontitis, suggesting their potential as therapeutic targets and biomarkers. Predictive models demonstrated high accuracy, with gradient descent achieving 93% and regularized logistic regression achieving 92% in identifying drug-gene interactions within the IAP network.</p>
+<h3>Conclusions</h3>
+<p>These findings highlight the utility of computational methods in elucidating molecular mechanisms underlying periodontitis, offering insights into potential therapeutic strategies targeting IAP-related pathways. Future research should focus on validating hub genes experimentally and integrating multi-omics data to advance precision medicine approaches in periodontitis treatment.</p>
+<h2>Keywords</h2><p><a class="tag" href="/keywords/#kw-apoptosis">Apoptosis</a> <a class="tag" href="/keywords/#kw-predictive-models">Predictive models</a> <a class="tag" href="/keywords/#kw-periodontitis">Periodontitis</a> <a class="tag" href="/keywords/#kw-machine-learning">Machine Learning</a> <a class="tag" href="/keywords/#kw-drug-gene-interactions">Drug-gene Interactions</a></p>
+<p class="meta">Topics (OpenAlex): periodontitis, inhibitor of apoptosis proteins, drug-gene interactions, survivin, cIAP1, hub genes, therapeutic target, biomarkers, drug-protein interactions</p>
+<h2>Research themes</h2><p><a class="tag" href="/research/periodontal-ai/">Machine learning in periodontal diagnosis and treatment</a> <a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a> <a class="tag" href="/research/graph-learning/">Graph learning and interaction networks</a> <a class="tag" href="/research/molecular-modelling/">Molecular docking, simulation and drug targets</a></p>
+<h2>Full text</h2><ul><li><a href="https://doi.org/10.7759/cureus.70858">DOI</a></li><li><a href="https://europepmc.org/articles/PMC11531857">Europe_PMC</a></li><li><a href="https://europepmc.org/articles/PMC11531857?pdf=render">Europe_PMC</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Johnisha Harris, Pradeep Kumar Yadalam, Carlos M Ardila. Comparing Regularized Logistic Regression and Stochastic Gradient Descent in Predicting Drug-Gene Interactions of Inhibitors of Apoptosis Proteins in Periodontitis. Cureus. 2024;16(10):e70858. https://doi.org/10.7759/cureus.70858</p>
+<pre>@article{harris2024_39493178,
+  author = {Johnisha Harris and Pradeep Kumar Yadalam and Carlos M Ardila},
+  title = {Comparing Regularized Logistic Regression and Stochastic Gradient Descent in Predicting Drug-Gene Interactions of Inhibitors of Apoptosis Proteins in Periodontitis},
+  journal = {Cureus},
+  year = {2024},
+  volume = {16},
+  number = {10},
+  pages = {e70858},
+  doi = {10.7759/cureus.70858},
+  pmid = {39493178},
+  issn = {2168-8184},
+}
+</pre>
+<p><a href="/publications/comparing-regularized-logistic-regression-and-stochastic-gradient-descent-in/citation.bib">BibTeX</a> &middot; <a href="/publications/comparing-regularized-logistic-regression-and-stochastic-gradient-descent-in/citation.ris">RIS</a></p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-24. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

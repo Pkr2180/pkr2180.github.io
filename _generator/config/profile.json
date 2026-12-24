@@ -1,0 +1,154 @@
+{
+  "site_url": "https://pkr2180.github.io",
+  "name": "Pradeep Kumar Yadalam",
+  "name_initials_form": "Yadalam PK",
+  "name_variants": [
+    "P K Yadalam",
+    "Pradeep Kumar Y",
+    "Yadalam Pradeep Kumar",
+    "Yadalam, Pradeep Kumar"
+  ],
+  "orcid": "0000-0002-6653-4123",
+  "role_public": "Periodontist and AI researcher",
+  "affiliation": "Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India",
+  "affiliation_ror": "https://ror.org/0034me914",
+  "lab_name": "Periodontal AI Lab",
+  "bio_canonical": "Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.",
+  "contact_email": "",
+  "themes": [
+    {
+      "slug": "periodontal-ai",
+      "title": "Machine learning in periodontal diagnosis and treatment",
+      "question": "Can routinely recorded periodontal measurements and molecular data be used to predict disease state and treatment response?",
+      "match": [
+        "periodontitis",
+        "periodontal disease",
+        "chronic periodontitis",
+        "periodontal",
+        "gingivitis",
+        "peri-implantitis",
+        "periodontal regeneration"
+      ]
+    },
+    {
+      "slug": "machine-learning-methods",
+      "title": "Machine learning and deep learning methods",
+      "question": "Which model families and training strategies actually help on small, imbalanced dental datasets?",
+      "match": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "neural network",
+        "random forest",
+        "gradient boosting",
+        "xgboost",
+        "transformer",
+        "large language model",
+        "convolutional neural network"
+      ]
+    },
+    {
+      "slug": "graph-learning",
+      "title": "Graph learning and interaction networks",
+      "question": "What do gene, protein and drug interaction graphs reveal about periodontal and oral disease?",
+      "match": [
+        "graph attention networks",
+        "graph neural network",
+        "interactome",
+        "network analysis",
+        "protein-protein interaction",
+        "hub genes",
+        "graph"
+      ]
+    },
+    {
+      "slug": "oral-oncology",
+      "title": "Oral cancer and oral potentially malignant disorders",
+      "question": "Can outcomes and quality of life after oral cancer treatment be predicted from routine clinical data?",
+      "match": [
+        "oral cancer",
+        "oral squamous cell carcinoma",
+        "head and neck",
+        "quality of life",
+        "oral potentially malignant",
+        "leukoplakia",
+        "carcinoma"
+      ]
+    },
+    {
+      "slug": "antimicrobial-resistance",
+      "title": "Antimicrobial resistance and oral microbiology",
+      "question": "Can resistance and virulence be predicted from sequence data in oral and critical pathogens?",
+      "match": [
+        "antimicrobial resistance",
+        "porphyromonas gingivalis",
+        "microbiome",
+        "whole genome sequencing",
+        "bacteria",
+        "virulence",
+        "crispr",
+        "phage",
+        "fusobacterium"
+      ]
+    },
+    {
+      "slug": "molecular-modelling",
+      "title": "Molecular docking, simulation and drug targets",
+      "question": "Which molecules and targets are worth testing for periodontal and oral disease?",
+      "match": [
+        "molecular docking",
+        "molecular dynamics",
+        "drug target",
+        "docking",
+        "simulation",
+        "vaccine",
+        "immunoinformatics",
+        "biomarkers"
+      ]
+    },
+    {
+      "slug": "biomaterials",
+      "title": "Dental biomaterials and implant surfaces",
+      "question": "How do surface coatings and nanoparticle-loaded materials behave in dental applications?",
+      "match": [
+        "bioactive glass",
+        "implant",
+        "titanium",
+        "nanoparticle",
+        "graphene",
+        "chitosan",
+        "coating",
+        "adhesive",
+        "dentin",
+        "biomaterial"
+      ]
+    }
+  ],
+  "same_as": [
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-6653-4123",
+      "verified": true
+    },
+    {
+      "label": "Europe PMC author search",
+      "url": "https://europepmc.org/search?query=AUTHORID%3A%220000-0002-6653-4123%22",
+      "verified": true
+    },
+    {
+      "label": "OpenAlex",
+      "url": "https://openalex.org/works?filter=author.orcid:0000-0002-6653-4123",
+      "verified": true
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Pkr2180",
+      "verified": true
+    }
+  ],
+  "featured_dois": [
+    "10.3389/fphys.2026.1958029",
+    "10.1038/s41598-026-74393-8"
+  ],
+  "indexnow_key": "4d3bb70009336ca056c2a663949114d9"
+}

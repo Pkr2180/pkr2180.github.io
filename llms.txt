@@ -2,54 +2,58 @@
 
 > Pradeep Kumar Yadalam is a periodontist and AI researcher at Saveetha Dental College, SIMATS, Chennai, working on machine-learning prediction of periodontal treatment outcomes from clinical measures such as probing pocket depth, clinical attachment level and bleeding on probing.
 
-ORCID: 0000-0002-6653-4123 (https://orcid.org/0000-0002-6653-4123)
+ORCID: https://orcid.org/0000-0002-6653-4123
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Catalogue: 125 publications indexed in PubMed/PMC, retrieved from Europe PMC on 2026-12-24.
+Publications: 248 (updated 2026-12-24)
 
-This file is a navigation aid. Everything it points to is ordinary HTML that needs no
-script to read, and the same data is available in bulk as JSON, CSV and BibTeX.
+## Full catalogue
 
-## Bulk data
+- [Plain text](https://pkr2180.github.io/llms-full.txt): every publication with open abstracts
+- [JSON](https://pkr2180.github.io/api/publications.json): structured records
+- [RAG passages](https://pkr2180.github.io/api/rag.jsonl): one passage per publication
+- [Publications page](https://pkr2180.github.io/publications/)
+- [Keyword index](https://pkr2180.github.io/keywords/)
 
-- [All publications, JSON](https://pkr2180.github.io/api/publications.json): full records with DOIs, keywords, MeSH terms, licence and open-access status
-- [All publications, CSV](https://pkr2180.github.io/api/publications.csv): one row per publication
-- [Keyword index, JSON](https://pkr2180.github.io/api/keywords.json): author keyword to DOI list
-- [Identity record, JSON](https://pkr2180.github.io/api/profile.json): canonical name, older name forms, ORCID, profile links
-- [BibTeX](https://pkr2180.github.io/publications.bib): the whole catalogue
+## Latest publications
 
-## Pages
+- [Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis](https://pkr2180.github.io/publications/spatial-transcriptomic-analysis-identifying-immune-stromal-niches-associated/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
+- [Diagnostic accuracy and clinical readiness of deep learning for periodontal bone-loss detection and staging on two-dimensional dental radiographs: A systematic review and meta-analysis](https://pkr2180.github.io/publications/diagnostic-accuracy-and-clinical-readiness-of-deep-learning-for-periodontal/): Journal of clinical and experimental dentistry 2026
+- [PerioFM-Calib: A multi-task deep learning framework for high-sensitivity detection of severe radiographic bone loss on periapical radiographs with preliminary uncertainty assessment](https://pkr2180.github.io/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/): Journal of clinical and experimental dentistry 2026
+- [Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis](https://pkr2180.github.io/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/): Scientific Reports 2026
+- [AI-based prediction and classification of root caries using radiographic images](https://pkr2180.github.io/publications/ai-based-prediction-and-classification-of-root-caries-using-radiographic-images/): Minerva Dental and Oral Science 2026
+- [PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction](https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/): Frontiers in physiology 2026
+- [Latent-space clustering and feature interpretation in GraphCROC-Encoded periodontal disease, focusing on anterior and posterior bone loss prediction](https://pkr2180.github.io/publications/latent-space-clustering-and-feature-interpretation-in-graphcroc-encoded/): Journal of oral biology and craniofacial research 2026
+- [DentalEdu-AI graph: mapping evidence-grounded and knowledge-structured AI for dental education, assessment, and accuracy](https://pkr2180.github.io/publications/dentaledu-ai-graph-mapping-evidence-grounded-and-knowledge-structured-ai-for/): The Saudi dental journal 2026
+- [Dynamic navigation versus conventional freehand technique for injectable gutta-percha removal in endodontic retreatment: A comparative in vitro study](https://pkr2180.github.io/publications/dynamic-navigation-versus-conventional-freehand-technique-for-injectable-gutta/): Journal of oral biology and craniofacial research 2026
+- [Federated Multi-Omics Learning Reveals a Conserved Epithelial Immune Commitment Axis Associated with Epithelial Immune Commitment in Periodontitis Across Distributed Cohorts](https://pkr2180.github.io/publications/federated-multi-omics-learning-reveals-a-conserved-epithelial-immune-commitment/): The Journal of Basic and Clinical Dentistry 2026
+- [Early Response-driven Tooth Survival Prognostication after Periodontal Therapy: A Cox-based Machine Learning Survival Model](https://pkr2180.github.io/publications/early-response-driven-tooth-survival-prognostication-after-periodontal-therapy/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
+- [Comparative Analysis of Graph Attention and Graph Convolutional Networks for Predicting Candidate SNP-miRNA-DrugInteractions in Integrated Regulatory Datasets](https://pkr2180.github.io/publications/comparative-analysis-of-graph-attention-and-graph-convolutional-networks-for/): Acta odontologica latinoamericana : AOL 2026
+- [PerioDynaCausal-GT: a dynamic causalgraph transformer for single-cell-informed transcriptomic discovery ofimmuno-epigenetic drivers of periodontalattachment loss](https://pkr2180.github.io/publications/periodynacausal-gt-a-dynamic-causalgraph-transformer-for-single-cell-informed/): Oral & Implantology 2026
+- [GraphMAE-based Embedding of 3′ UTR ClinVar Variants Reveals MicroRNA-gene Regulatory Disruption in Periodontitis Pathogenesis: An In-silico Computational Modelling Study](https://pkr2180.github.io/publications/graphmae-based-embedding-of-3-utr-clinvar-variants-reveals-microrna-gene/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
+- [Graph attention network-based prediction of oral multi-drug resistance efflux protein sequence](https://pkr2180.github.io/publications/graph-attention-network-based-prediction-of-oral-multi-drug-resistance-efflux/): Minerva dental and oral science 2026
+- [Agent-based Multimodal Periodontal Disease Simulator: An In-silico Study of Bone Loss Dynamics](https://pkr2180.github.io/publications/agent-based-multimodal-periodontal-disease-simulator-an-in-silico-study-of-bone/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
+- [Explainable Artificial Intelligence-based Graph Variational Autoencoders for Drug–Gene Association in the Wnt Pathway Related to Bone Formation](https://pkr2180.github.io/publications/explainable-artificial-intelligence-based-graph-variational-autoencoders-for/): Journal of Interdisciplinary Dentistry 2026
+- [Comparing polynomial regression and exponential growth model in predicting recession gain based on clinical gingival recession](https://pkr2180.github.io/publications/comparing-polynomial-regression-and-exponential-growth-model-in-predicting/): Minerva Dental and Oral Science 2026
+- [Enhanced Hierarchical Attention Network-Based Drug-Gene Association for Angiotensin Receptors in Periodontal Inflammation](https://pkr2180.github.io/publications/enhanced-hierarchical-attention-network-based-drug-gene-association-for/): Odovtos - International Journal of Dental Sciences 2026
+- [Automated detection of basement-membrane breaches in oral squamous cell carcinoma : A comparative study of convolutional neural network architectures](https://pkr2180.github.io/publications/automated-detection-of-basement-membrane-breaches-in-oral-squamous-cell/): Journal of oral biology and craniofacial research 2026
 
-- [Publications](https://pkr2180.github.io/publications/): every record by year, plus a keyword index
-- [Research themes](https://pkr2180.github.io/research/): subject routes into the catalogue
-- [About](https://pkr2180.github.io/about/): identity, older name forms, and the citation record reported per database
-- [Data and code](https://pkr2180.github.io/resources/): bulk downloads and reuse terms
+## Most cited
 
-## Most-cited work
+- [Light gradient boosting-based prediction of quality of life among oral cancer-treated patients](https://pkr2180.github.io/publications/light-gradient-boosting-based-prediction-of-quality-of-life-among-oral-cancer/): BMC oral health 2024
+- [Integrating whole genome sequencing and machine learning for predicting antimicrobial resistance in critical pathogens: a systematic review of antimicrobial susceptibility tests](https://pkr2180.github.io/publications/integrating-whole-genome-sequencing-and-machine-learning-for-predicting/): PeerJ 2024
+- [Machine learning in the detection of dental cyst, tumor, and abscess lesions](https://pkr2180.github.io/publications/machine-learning-in-the-detection-of-dental-cyst-tumor-and-abscess-lesions/): BMC oral health 2023
+- [Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study](https://pkr2180.github.io/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/): Frontiers in chemistry 2021
+- [Artificial intelligence-powered prediction of AIM-2 inflammasome sequences using transformers and graph attention networks in periodontal inflammation](https://pkr2180.github.io/publications/artificial-intelligence-powered-prediction-of-aim-2-inflammasome-sequences/): Scientific reports 2025
+- [Machine Learning Predicts Patient Tangible Outcomes After Dental Implant Surgery](https://pkr2180.github.io/publications/machine-learning-predicts-patient-tangible-outcomes-after-dental-implant-surgery/): IEEE Access 2022
+- [Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis](https://pkr2180.github.io/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/): BMC oral health 2024
+- [Comparison of light gradient boosting and logistic regression for interactomic hub genes in Porphyromonas gingivalis and Fusobacterium nucleatum-induced periodontitis with Alzheimer's disease](https://pkr2180.github.io/publications/comparison-of-light-gradient-boosting-and-logistic-regression-for-interactomic/): Frontiers in oral health 2025
 
-- [Integrating whole genome sequencing and machine learning for predicting antimicrobial resistance in critical pathogens: a systematic review of antimicrobial susceptibility tests](https://pkr2180.github.io/publications/integrating-whole-genome-sequencing-and-machine-learning-for-predicting/): PeerJ 2024, cited by 27 (Europe PMC 2026-12-24), DOI 10.7717/peerj.18213
-- [Light gradient boosting-based prediction of quality of life among oral cancer-treated patients](https://pkr2180.github.io/publications/light-gradient-boosting-based-prediction-of-quality-of-life-among-oral-cancer/): BMC oral health 2024, cited by 24 (Europe PMC 2026-12-24), DOI 10.1186/s12903-024-04050-x
-- [Periodontal Treatment for Chronic Periodontitis With Rheumatoid Arthritis](https://pkr2180.github.io/publications/periodontal-treatment-for-chronic-periodontitis-with-rheumatoid-arthritis/): International dental journal 2022, cited by 23 (Europe PMC 2026-12-24), DOI 10.1016/j.identj.2022.04.008
-- [Antiviral Essential Oil Components Against SARS-CoV-2 in Pre-procedural Mouth Rinses for Dental Settings During COVID-19: A Computational Study](https://pkr2180.github.io/publications/antiviral-essential-oil-components-against-sars-cov-2-in-pre-procedural-mouth/): Frontiers in chemistry 2021, cited by 19 (Europe PMC 2026-12-24), DOI 10.3389/fchem.2021.642026
-- [Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis](https://pkr2180.github.io/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/): BMC oral health 2024, cited by 16 (Europe PMC 2026-12-24), DOI 10.1186/s12903-024-04041-y
-- [Gene Interaction Network Analysis Reveals IFI44L as a Drug Target in Rheumatoid Arthritis and Periodontitis](https://pkr2180.github.io/publications/gene-interaction-network-analysis-reveals-ifi44l-as-a-drug-target-in-rheumatoid/): Molecules (Basel, Switzerland) 2022, cited by 16 (Europe PMC 2026-12-24), DOI 10.3390/molecules27092749
-- [Machine learning in the detection of dental cyst, tumor, and abscess lesions](https://pkr2180.github.io/publications/machine-learning-in-the-detection-of-dental-cyst-tumor-and-abscess-lesions/): BMC oral health 2023, cited by 15 (Europe PMC 2026-12-24), DOI 10.1186/s12903-023-03571-1
-- [Advancement in therapeutic strategies for immune-mediated oral diseases](https://pkr2180.github.io/publications/advancement-in-therapeutic-strategies-for-immune-mediated-oral-diseases/): Disease-a-month : DM 2023, cited by 14 (Europe PMC 2026-12-24), DOI 10.1016/j.disamonth.2022.101352
-- [Gene and protein interaction network analysis in the epithelial-mesenchymal transition of Hertwig's Epithelial Root Sheath reveals periodontal regenerative drug targets - An in silico study](https://pkr2180.github.io/publications/gene-and-protein-interaction-network-analysis-in-the-epithelial-mesenchymal/): Saudi journal of biological sciences 2022, cited by 12 (Europe PMC 2026-12-24), DOI 10.1016/j.sjbs.2022.03.007
-- [Future Drug Targets in Periodontal Personalised Medicine-A Narrative Review](https://pkr2180.github.io/publications/future-drug-targets-in-periodontal-personalised-medicine-a-narrative-review/): Journal of personalized medicine 2022, cited by 11 (Europe PMC 2026-12-24), DOI 10.3390/jpm12030371
-- [Allicin May Promote Reversal of T-Cell Dysfunction in Periodontitis via the PD-1 Pathway](https://pkr2180.github.io/publications/allicin-may-promote-reversal-of-t-cell-dysfunction-in-periodontitis-via-the-pd/): International journal of molecular sciences 2021, cited by 11 (Europe PMC 2026-12-24), DOI 10.3390/ijms22179162
-- [Development, characterization, and biocompatibility and corrosion analyses of a silver-decorated graphene oxide and chitosan surface coating for titanium dental implants: A preliminary report](https://pkr2180.github.io/publications/development-characterization-and-biocompatibility-and-corrosion-analyses-of-a/): Dental and medical problems 2024, cited by 10 (Europe PMC 2026-12-24), DOI 10.17219/dmp/187107
-- [Inhibitory effect of lupeol, quercetin, and solasodine on Rhizopus oryzae: A molecular docking and dynamic simulation study](https://pkr2180.github.io/publications/inhibitory-effect-of-lupeol-quercetin-and-solasodine-on-rhizopus-oryzae-a/): Journal of infection and public health 2023, cited by 10 (Europe PMC 2026-12-24), DOI 10.1016/j.jiph.2022.12.006
-- [Evaluating the Effect of Tideglusib-Loaded Bioactive Glass Nanoparticles as a Potential Dentine Regenerative Material](https://pkr2180.github.io/publications/evaluating-the-effect-of-tideglusib-loaded-bioactive-glass-nanoparticles-as-a/): Materials (Basel, Switzerland) 2022, cited by 10 (Europe PMC 2026-12-24), DOI 10.3390/ma15134567
-- [Evaluating the effect of poly (amidoamine) treated bioactive glass nanoparticle incorporated in universal adhesive on bonding to artificially induced caries affected dentin](https://pkr2180.github.io/publications/evaluating-the-effect-of-poly-amidoamine-treated-bioactive-glass-nanoparticle/): BMC oral health 2023, cited by 9 (Europe PMC 2026-12-24), DOI 10.1186/s12903-023-03536-4
-- [Assessing the therapeutic potential of agomelatine, ramelteon, and melatonin against SARS-CoV-2](https://pkr2180.github.io/publications/assessing-the-therapeutic-potential-of-agomelatine-ramelteon-and-melatonin/): Saudi journal of biological sciences 2022, cited by 9 (Europe PMC 2026-12-24), DOI 10.1016/j.sjbs.2022.01.049
-- [Artificial intelligence-powered prediction of AIM-2 inflammasome sequences using transformers and graph attention networks in periodontal inflammation](https://pkr2180.github.io/publications/artificial-intelligence-powered-prediction-of-aim-2-inflammasome-sequences/): Scientific reports 2025, cited by 8 (Europe PMC 2026-12-24), DOI 10.1038/s41598-025-93409-3
-- [Graph neural networks-based prediction of drug gene association of P2X receptors in periodontal pain](https://pkr2180.github.io/publications/graph-neural-networks-based-prediction-of-drug-gene-association-of-p2x/): Journal of oral biology and craniofacial research 2024, cited by 8 (Europe PMC 2026-12-24), DOI 10.1016/j.jobcr.2024.04.008
-- [CRISPR-Cas-Based Adaptive Immunity Mediates Phage Resistance in Periodontal Red Complex Pathogens](https://pkr2180.github.io/publications/crispr-cas-based-adaptive-immunity-mediates-phage-resistance-in-periodontal-red/): Microorganisms 2023, cited by 8 (Europe PMC 2026-12-24), DOI 10.3390/microorganisms11082060
-- [Designing an immunoinformatic vaccine for peri -implantitis using a structural biology approach](https://pkr2180.github.io/publications/designing-an-immunoinformatic-vaccine-for-peri-implantitis-using-a-structural/): Saudi journal of biological sciences 2022, cited by 8 (Europe PMC 2026-12-24), DOI 10.1016/j.sjbs.2021.09.041
+## Research themes
 
-## Notes for automated readers
-
-- Citation counts here are Europe PMC counts on the stated date. Scopus and Web of Science counts are reported separately on the About page and are not added to these.
-- Author abstracts are reproduced only where the record is open access or carries a Creative Commons licence; otherwise the page links to the publisher instead.
-- Where a plain-language summary has not been written for a paper, that paper's page says so rather than carrying generated text.
-- Theme labels are assigned by keyword matching, not by the author.
+- [Machine learning in periodontal diagnosis and treatment](https://pkr2180.github.io/research/periodontal-ai/): Can routinely recorded periodontal measurements and molecular data be used to predict disease state and treatment response?
+- [Machine learning and deep learning methods](https://pkr2180.github.io/research/machine-learning-methods/): Which model families and training strategies actually help on small, imbalanced dental datasets?
+- [Graph learning and interaction networks](https://pkr2180.github.io/research/graph-learning/): What do gene, protein and drug interaction graphs reveal about periodontal and oral disease?
+- [Oral cancer and oral potentially malignant disorders](https://pkr2180.github.io/research/oral-oncology/): Can outcomes and quality of life after oral cancer treatment be predicted from routine clinical data?
+- [Antimicrobial resistance and oral microbiology](https://pkr2180.github.io/research/antimicrobial-resistance/): Can resistance and virulence be predicted from sequence data in oral and critical pathogens?
+- [Molecular docking, simulation and drug targets](https://pkr2180.github.io/research/molecular-modelling/): Which molecules and targets are worth testing for periodontal and oral disease?
+- [Dental biomaterials and implant surfaces](https://pkr2180.github.io/research/biomaterials/): How do surface coatings and nanoparticle-loaded materials behave in dental applications?
