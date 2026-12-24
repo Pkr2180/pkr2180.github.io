@@ -199,7 +199,7 @@ def crossref_details(dois):
         m = get("https://api.crossref.org/works",
                 {"filter": ",".join(f"doi:{d}" for d in c), "rows": 100})
         return [slim(i) for i in m["message"]["items"]]
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(2) as ex:
         return [i for part in ex.map(one, chunks) for i in part]
 
 
