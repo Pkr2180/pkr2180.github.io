@@ -2192,7 +2192,7 @@
    "open_access": true,
    "license": "CC BY",
    "cited_by": {
-    "openalex": 0,
+    "openalex": 1,
     "europe_pmc": 1
    },
    "abstract": "Objective: This study aims to compare the predictive abilities of neural networks and Naive Bayes in forecasting drug-gene interactions of type 4 collagenase in gingival epithelialization. Materials and methods: This study examines drug-gene interactions in type 4 collagen using a dataset encompassing drugs, genes, biochemical activity, mode of action, and molecular activity. Data normalization and handling of missing values are conducted to minimize the influence of larger variables. Machine learning algorithms such as neural networks and Naïve Bayes forecast or categorize drug-gene interactions. The neural network architecture, featuring 10 hidden layers, the ReLU activation function, the Adam optimizer, regularization, and a maximum of 100 iterations, is adept at solving complex problems. Results: Naive Bayes demonstrates a high area under the curve of 0.995 and notable classification accuracy (CA), but registers low overall accuracy and F1 score. It outperforms the Neural Network model in accuracy, precision, F1 score, and recall, but exhibits low specificity, potentially leading to elevated false-positive rates. Conclusion: Predictions of drug-gene interactions for type 4 collagen hold promise for understanding biological pathways, identifying drug targets, designing targeted therapies, understanding disease mechanisms, and facilitating personalized medicine. The predictive models employed provide potential applications in personalized medicine, facilitating targeted therapies and disease management strategies. By elucidating biological pathways and drug targets, this research holds promise for advancing clinical interventions and improving patient outcomes in oral health care.",
@@ -13284,7 +13284,7 @@
     "Pradeep Kumar Yadalam",
     "Ramya Ramadoss",
     "Seyed Ali Mosaddad",
-    "Artak Heboyan"
+    "Artak G. Heboyan"
    ],
    "journal": "Oral Surgery",
    "year": "2024",
@@ -13326,12 +13326,11 @@
     "machine-learning-methods"
    ],
    "indexed_in": [
-    "Crossref",
     "ORCID",
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/classification-and-prediction-of-smoker-melanosis-in-gingiva-using-squeezenet/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "title": "Advanced machine learning for estimating vascular occlusion percentage in patients with ischemic heart disease and periodontitis",
@@ -14982,7 +14981,7 @@
    "open_access": true,
    "license": "CC BY",
    "cited_by": {
-    "openalex": 22,
+    "openalex": 23,
     "europe_pmc": 8
    },
    "abstract": "Periodontal diseases are polymicrobial immune-inflammatory diseases that can severely destroy tooth-supporting structures. The critical bacteria responsible for this destruction include red complex bacteria such as Porphoromonas gingivalis, Tanerella forsythia and Treponema denticola. These organisms have developed adaptive immune mechanisms against bacteriophages/viruses, plasmids and transposons through clustered regularly interspaced short palindromic repeats (CRISPR) and their associated proteins (Cas). The CRISPR-Cas system contributes to adaptive immunity, and this acquired genetic immune system of bacteria may contribute to moderating the microbiome of chronic periodontitis. The current research examined the role of the CRISPR-Cas system of red complex bacteria in the dysbiosis of oral bacteriophages in periodontitis. Whole-genome sequences of red complex bacteria were obtained and investigated for CRISPR using the CRISPR identification tool. Repeated spacer sequences were analyzed for homologous sequences in the bacteriophage genome and viromes using BLAST algorithms. The results of the BLAST spacer analysis for T. denticola spacers had a 100% score (e value with a bacillus phage), and the results for T. forsthyia and P. gingivalis had a 56% score with a pectophage and cellulophage (e value: 0.21), respectively. The machine learning model of the identified red complex CRISPR sequences predicts with area an under the curve (AUC) accuracy of 100 percent, indicating phage inhibition. These results infer that red complex bacteria could significantly inhibit viruses and phages with CRISPR immune sequences. Therefore, the role of viruses and bacteriophages in modulating sub-gingival bacterial growth in periodontitis is limited or questionable.",
@@ -17614,7 +17613,7 @@
    "open_access": true,
    "license": "CC BY-NC-SA",
    "cited_by": {
-    "openalex": 7,
+    "openalex": 8,
     "europe_pmc": 5
    },
    "abstract": "Aims and objectives: This study aimed to evaluate the efficacy of Nd:YAG and Er:YAG lasers in removing the smear layer and to study the morphological and chemical alterations of the root surface using scanning electron microscopy (SEM) and infrared (IR) spectroscopy. Material and methods: Fifty-five extracted upper incisor teeth were collected and 110 specimens of size 3 mm × 4 mm × 1 mm were prepared. For SEM evaluation, these samples were divided into six groups: A, B, and C. Group A comprised five samples that served as control. Groups B and C were further divided into five subgroups and each subgroup comprised five samples. All the specimens within the subgroups of B and C irradiated with 100, 200, 300, 400, and 500 mJ of Er:YAG laser and 211.66, 423.33, 635, 846.66, and 1058.33 J/cm2 of Nd:YAG laser, respectively. The morphological changes of the laser-treated sites were observed qualitatively using an arbitrary scale under SEM. The data obtained were statistically analyzed by one-way analysis of variance (ANOVA) multiple range test by Turkey's honestly significant difference and Mann-Whitney U test. In chemical structural changes, Group D comprised five samples that served as nonirradiated control and Groups E and F were irradiated with the same aforementioned parameter and evaluated using Fourier-transform infrared spectroscopy. Results: Er:YAG laser at 100 mJ effectively removed smear layer without any crater formation. The Nd:YAG laser removed the smear layer at the energy density of 211.66 J/cm2 and 423.33J/cm2. The energy density of 1058.33 J/cm2 showed visible charring and deep crater with increased area of melted and resolidified minerals in SEM. In the chemical changes, IR spectroscopy graph showed the reduction in peak intensity beyond 846.66 J/cm2 of and new absorption band was noticed (2010cm-1 and 2017cm-1) at samples treated with 846.66 and 1058.33 J/cm2 of Nd:YAG laser. Conclusion: Er:YAG laser at lower energy density effectively removed smear layer without production of toxic substance as compared with Nd:YAG laser. Thus, Er:YAG laser can be used as an effective root biomodification agent.",

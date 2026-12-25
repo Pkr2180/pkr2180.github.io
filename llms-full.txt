@@ -1957,7 +1957,7 @@ Page: https://pkr2180.github.io/publications/prediction-of-interactomic-hub-gene
 ---
 
 Classification and prediction of smoker melanosis in gingiva using SqueezeNet algorithms
-Authors: Preetha Srinivasan, Sandhya Sundar, Pradeep Kumar Yadalam, Ramya Ramadoss, Seyed Ali Mosaddad, Artak Heboyan
+Authors: Preetha Srinivasan, Sandhya Sundar, Pradeep Kumar Yadalam, Ramya Ramadoss, Seyed Ali Mosaddad, Artak G. Heboyan
 Published: Oral Surgery 2024 (Journal article)
 DOI: https://doi.org/10.1111/ors.12903
 Keywords: gingival pigmentation, melanin deposition, SqueezeNet, deep learning classification, intraoral photographs, smoking, melanin, self-diagnosis, random forest, logistic regression, naive Bayes

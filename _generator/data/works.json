@@ -2191,7 +2191,7 @@
    "license": "CC BY",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 0,
+   "cited_openalex": 1,
    "cited_epmc": 1,
    "full_text_urls": [
     {
@@ -13335,11 +13335,11 @@
     "Pradeep Kumar Yadalam",
     "Ramya Ramadoss",
     "Seyed Ali Mosaddad",
-    "Artak Heboyan"
+    "Artak G. Heboyan"
    ],
    "journal": "Oral Surgery",
-   "journal_iso": "Oral Surgery",
-   "issn": "1752-2471",
+   "journal_iso": "",
+   "issn": "",
    "volume": "17",
    "issue": "4",
    "pages": "327-335",
@@ -13375,12 +13375,11 @@
    "epmc_source": "",
    "epmc_id": "",
    "found_in": [
-    "Crossref",
     "ORCID",
     "OpenAlex"
    ],
    "slug": "classification-and-prediction-of-smoker-melanosis-in-gingiva-using-squeezenet",
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "doi": "10.1016/j.ijcrp.2024.200291",
@@ -15047,7 +15046,7 @@
    "license": "CC BY",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 22,
+   "cited_openalex": 23,
    "cited_epmc": 8,
    "full_text_urls": [
     {
@@ -17697,7 +17696,7 @@
    "license": "CC BY-NC-SA",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 7,
+   "cited_openalex": 8,
    "cited_epmc": 5,
    "full_text_urls": [
     {
