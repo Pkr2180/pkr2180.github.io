@@ -154,6 +154,21 @@
       "label": "Scopus",
       "url": "https://www.scopus.com/authid/detail.uri?authorId=57189582278",
       "verified": true
+    },
+    {
+      "label": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/author/3943612",
+      "verified": true
+    },
+    {
+      "label": "Web of Science",
+      "url": "https://www.webofscience.com/wos/author/record/AFL-9242-2022",
+      "verified": true
+    },
+    {
+      "label": "Loop",
+      "url": "https://loop.frontiersin.org/people/1692085/overview",
+      "verified": true
     }
   ],
   "featured_dois": [

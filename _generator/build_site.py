@@ -18,7 +18,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from sitelib import (abstract_blocks, abstract_html, abstract_text, bibtex, e, page,
+from sitelib import (abstract_blocks, abstract_html, abstract_text, bibtex, clip, e, page,
                      render_summary, ris, scholar_tags, slugify, write)
 
 ROOT = Path(__file__).resolve().parent
@@ -83,7 +83,19 @@ def load():
         r["abstract_blocks"] = abstract_blocks(r["abstract_raw"]) if r["abstract_ok"] else []
         r["abstract"] = abstract_text(r["abstract_blocks"])
         r["author_string"] = ", ".join(r["authors"])
+        r["summary"] = ""
+        sf = SUMMARIES / f"{r['slug']}.md"
+        if sf.exists():                      # first line is "Updated: YYYY-MM-DD"
+            first, _, r["summary"] = sf.read_text(encoding="utf-8").partition("\n")
+            r["updated"] = max(r["updated"], re.fullmatch(r"Updated: (\d{4}-\d\d-\d\d)", first.strip())[1])
     return d["collected"], d["works"]
+
+
+def summary_text(r) -> str:
+    """The summary as one line of plain text, without its title."""
+    L = [re.sub(r"^(#+|-)\s+", "", x.strip()) for x in r["summary"].splitlines()
+         if x.strip() and not x.startswith("## ")]
+    return " ".join(L)
 
 
 def cites(r) -> int:
@@ -148,16 +160,17 @@ def build(cfg):
         "sameAs": [s["url"] for s in cfg["same_as"] if s.get("verified") and s.get("url")],
     }
 
-    def out(path, title, body, desc, ld=None, head="", lastmod=asof):
+    def out(path, title, body, desc, ld=None, head="", lastmod=asof, **social):
         write(OUT / path.strip("/") / "index.html",
               page(cfg, path=path, title=title, body="\n".join(body), description=desc,
-                   jsonld=ld, head_extra=head, asof=asof))
+                   jsonld=ld, head_extra=head, asof=asof, **social))
         pages.append((path, lastmod))
 
     # ------------------------------------------------------- one page per paper
     for r in works:
         path = f"/publications/{r['slug']}/"
-        b = [f"<h1>{e(r['title'])}</h1>"]
+        b = ['<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/publications/">Publications</a></p>',
+             f"<h1>{e(r['title'])}</h1>"]
         if r["retracted"]:
             n = next((x for x in r["notices"] if x["type"] == "retraction"), None)
             b.append('<div class="warn"><strong>This article has been retracted by the publisher.</strong> '
@@ -189,9 +202,8 @@ def build(cfg):
             b.append(f"<dt>Cited by</dt><dd>{e(cite_line(r))}</dd>")
         b.append("</dl>")
 
-        sf = SUMMARIES / f"{r['slug']}.md"
-        if sf.exists():
-            b.append(render_summary(sf.read_text(encoding="utf-8")))
+        if r["summary"]:
+            b.append('<section class="summary">' + render_summary(r["summary"]) + "</section>")
         if r["abstract"]:
             b += ["<h2>Abstract</h2>", abstract_html(r["abstract_blocks"])]
         elif r["doi"]:
@@ -223,7 +235,7 @@ def build(cfg):
         ld = {k: v for k, v in {
             "@context": "https://schema.org",
             "@type": {"Book chapter": "Chapter", "Software": "SoftwareSourceCode"}.get(r["kind"], "ScholarlyArticle"),
-            "headline": r["title"][:110], "name": r["title"],
+            "headline": r["title"], "name": r["title"],
             "author": [{"@type": "Person", "name": a,
                         **({"@id": base + "/#person", "identifier": f"https://orcid.org/{cfg['orcid']}"}
                            if SELF.search(a) else {})} for a in r["authors"]],
@@ -238,9 +250,13 @@ def build(cfg):
             "abstract": r["abstract"] or None,
             "creativeWorkStatus": "Retracted" if r["retracted"] else None,
         }.items() if v is not None}
-        desc = r["abstract"][:280] or f"{r['title']}. {r['journal']} {r['year']}."
-        out(path, ("Retracted: " if r["retracted"] else "") + f"{r['title']} | {cfg['name']}", b, desc, ld,
-            scholar_tags(cfg, r, bool(r["abstract"])), r["updated"])
+        crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": n, "item": base + u} for i, (n, u) in enumerate(
+                (("Home", "/"), ("Publications", "/publications/"), (r["title"], path)), 1)]}
+        desc = clip(r["abstract"], 280) or f"{r['title']}. {r['journal']} {r['year']}."
+        out(path, ("Retracted: " if r["retracted"] else "") + f"{r['title']} | {cfg['name']}", b, desc, [ld, crumbs],
+            scholar_tags(cfg, r, bool(r["abstract"])), r["updated"], kind="article",
+            social_title=("Retracted: " if r["retracted"] else "") + r["title"])
         write(OUT / path.strip("/") / "citation.bib", bibtex(r))
         write(OUT / path.strip("/") / "citation.ris", ris(r))
 
@@ -315,19 +331,22 @@ def build(cfg):
     pinned = [r for d in cfg.get("featured_dois", []) for r in good if r["doi"] == d]
     top = sorted(good, key=cites, reverse=True)[:8]
     jr = len({r["journal"] for r in good if r["journal"]})
-    b = [f"<h1>Dr. {e(cfg['name'])}</h1>", f'<p class="role">{e(cfg["role_public"])}<br>{e(cfg["affiliation"])}</p>',
+    b = ['<section class="hero">', f'<p class="eyebrow">{e(cfg["role_public"])}</p>', f"<h1>Dr. {e(cfg['name'])}</h1>",
          f'<p class="lede">{e(cfg["bio_canonical"])}</p>',
+         '<p class="btns"><a class="btn main" href="/publications/">Browse publications</a>'
+         '<a class="btn" href="/contact/">Contact</a></p></section>',
          f'<ul class="stats"><li><b>{sum(r["kind"] != "Software" for r in good)}</b> publications</li><li><b>{n_oa}</b> open access</li>'
          f'<li><b>{jr}</b> journals and books</li>'
          f'<li><b>{sum(r["year"] == years[0] for r in good)}</b> in {years[0]}</li></ul>']
     if pinned:
-        b += ["<h2>Featured work</h2>", '<ul class="plain">', *(item(r, True) for r in pinned), "</ul>"]
+        b += ["<h2>Featured work</h2>", '<ul class="cards">', *(item(r, True) for r in pinned), "</ul>"]
     b += ["<h2>Latest publications</h2>", '<ul class="plain">',
           *(item(r, True) for r in [r for r in recent if r not in pinned][:10]), "</ul>",
           '<p><a href="/publications/">See all publications</a></p>',
           "<h2>Most cited</h2>", '<ul class="plain">', *(item(r, True) for r in top), "</ul>",
-          "<h2>Research themes</h2><p>" + " ".join(
-              f'<a class="tag" href="/research/{t["slug"]}/">{e(t["title"])}</a>' for t in cfg["themes"]) + "</p>"]
+          '<h2>Research themes</h2><ul class="cards">' + "".join(
+              f'<li><a href="/research/{t["slug"]}/">{e(t["title"])}</a><br><span class="meta">{e(t["question"])}</span></li>'
+              for t in cfg["themes"]) + "</ul>"]
     out("/", f"Dr. {cfg['name']} | Periodontics and AI research", b, cfg["bio_canonical"], person,
         f'<meta name="google-site-verification" content="{e(cfg["google_site_verification"])}">\n'
         if cfg.get("google_site_verification") else "")
@@ -379,7 +398,8 @@ def build(cfg):
         "pages": r["pages"], "keywords": r["keywords"], "mesh_terms": r["mesh"], "openalex_topics": r["topics"],
         "open_access": r["is_open_access"], "license": r["license"] or None,
         "cited_by": {"openalex": r["cited_openalex"], "europe_pmc": r["cited_epmc"]},
-        "abstract": r["abstract"] or None, "full_text_urls": r["full_text_urls"], "themes": r["themes"],
+        "abstract": r["abstract"] or None, "plain_language_summary": summary_text(r) or None,
+        "full_text_urls": r["full_text_urls"], "themes": r["themes"],
         "indexed_in": r["found_in"], "page_url": f"{base}/publications/{r['slug']}/", "updated": r["updated"],
     } for r in works]
     dump = lambda o: json.dumps(o, ensure_ascii=False, indent=1)
@@ -408,6 +428,8 @@ def build(cfg):
         kws = list(dict.fromkeys(r["keywords"] + r["topics"] + r["mesh"]))
         if kws:
             L.append("Keywords: " + ", ".join(kws))
+        if r["summary"]:
+            L.append("Plain-language summary: " + summary_text(r))
         if r["abstract"]:
             L.append("Abstract: " + r["abstract"])
         return "\n".join(L + [f"Page: {base}/publications/{r['slug']}/"])
@@ -454,6 +476,10 @@ def build(cfg):
           f'<title>Moved</title><link rel="canonical" href="{base}/contact/">'
           '<meta http-equiv="refresh" content="0;url=/contact/"></head><body><a href="/contact/">Contact</a></body></html>')
     write(OUT / ".nojekyll", "")
+    shutil.copy2(ROOT / "content/social-card.png", OUT / "social-card.png")
+    host = base.split("//")[1]
+    if not host.endswith(".github.io"):      # GitHub Pages needs this file for a custom domain
+        write(OUT / "CNAME", host + "\n")
     write(OUT / "404.html", page(cfg, path="/404.html", title="Page not found",
                                  body='<h1>Page not found</h1><p><a href="/publications/">See all publications</a></p>',
                                  description="Page not found", asof=asof))
@@ -478,6 +504,14 @@ def check(cfg, works, pages) -> int:
     chk(not re.search(r"config/profile|content/summaries|contact_email|not written yet|Not linked here", blob),
         "no builder notes on public pages")
     chk(all("citation_title" in t and 'rel="canonical"' in t for t in pub.values()), "citation tags on every paper")
+    chk(all('property="og:title"' in t and 'name="twitter:card"' in t for f, t in text.items()
+            if f.parent.name != "corrections"), "share preview tags on every page")
+    lds = {r["slug"]: json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',
+                                           pub[r["slug"]], re.S)[1]) for r in works}
+    chk(all(lds[r["slug"]][0]["headline"] == r["title"] and lds[r["slug"]][1]["@type"] == "BreadcrumbList"
+            for r in works), "full headline and breadcrumbs on every paper")
+    n = len(list(SUMMARIES.glob("*.md")))
+    chk(n == sum("<h2>Plain-language summary</h2>" in t for t in pub.values()), f"all {n} summaries are shown")
     chk(all("retracted by the publisher" in pub[r["slug"]] for r in works if r["retracted"]),
         f"retracted papers clearly labelled ({sum(r['retracted'] for r in works)})")
     chk(not any(x in blob.lower() for x in cfg["exclude_dois"]), "excluded papers appear nowhere")

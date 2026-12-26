@@ -3,54 +3,101 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090a">
 <title>PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction | Pradeep Kumar Yadalam</title>
-<meta name="description" content="Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin frameworks">
+<meta name="description" content="Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin...">
 <link rel="canonical" href="https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/">
 <link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
-<style>:root{--ink:#16181d;--mut:#55606e;--line:#dde2e8;--acc:#0b4f6c;--bg:#fff}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pradeep Kumar Yadalam">
+<meta property="og:title" content="PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction">
+<meta property="og:description" content="Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal...">
+<meta property="og:url" content="https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/">
+<meta property="og:image" content="https://pkr2180.github.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pradeep Kumar Yadalam, Periodontist and AI researcher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction">
+<meta name="twitter:description" content="Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal...">
+<meta name="twitter:image" content="https://pkr2180.github.io/social-card.png">
+<style>:root{color-scheme:dark;--bg:#08090a;--panel:#0f1011;--hover:#16181b;--ink:#f7f8f8;--text:#d0d6e0;--mut:#8a8f98;
+--line:#23252a;--acc:#98a2f7;--brand:#5e6ad2}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);
-font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.wrap{max-width:62rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
-header.site{border-bottom:1px solid var(--line);background:#fafbfc}
-header.site .wrap{padding:1rem 1.25rem}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;
+font:16px/1.65 Inter,"Inter Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:3rem 1.5rem 5rem}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
 pre,dd,td{overflow-wrap:anywhere}
-pre{white-space:pre-wrap}
-nav{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
-nav a{color:var(--acc);text-decoration:none;font-weight:500}
-nav a:hover{text-decoration:underline}
-h1{font-size:1.75rem;line-height:1.3;margin:1.5rem 0 .5rem}
-h2{font-size:1.2rem;margin:2rem 0 .5rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
-h3{font-size:1.02rem;margin:1.4rem 0 .4rem}
-a{color:var(--acc)}
-.meta{color:var(--mut);font-size:.93rem}
-.lede{font-size:1.1rem;color:var(--mut);max-width:44rem}
+header.site{position:sticky;top:0;z-index:9;background:rgba(8,9,10,.85);backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line)}
+header.site .wrap{padding:.8rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 2rem}
+.brand{color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.15rem}
+nav a{color:var(--mut);font-size:.875rem;font-weight:500;padding:.3rem .7rem;border-radius:6px}
+nav a:hover,nav a[aria-current]{color:var(--ink);background:var(--hover);text-decoration:none}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(1.75rem,3.6vw,2.5rem);font-weight:600;line-height:1.18;letter-spacing:-.022em;margin:.75rem 0 1rem}
+h2{font-size:1.3rem;font-weight:600;letter-spacing:-.014em;margin:3.25rem 0 1rem}
+h3{font-size:1rem;font-weight:600;margin:1.6rem 0 .4rem}
+p,main>ul{max-width:48rem}
+.meta{color:var(--mut);font-size:.875rem}
+.lede{font-size:1.13rem;line-height:1.6;color:var(--mut);max-width:46rem}
 .role{color:var(--mut);margin:.2rem 0 1rem}
-.retr{color:#a3260f}
-ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 2.25rem;margin:1.25rem 0}
-ul.stats li{color:var(--mut)}
-ul.stats b{display:block;font-size:1.6rem;line-height:1.2;color:var(--acc)}
-table{border-collapse:collapse;width:100%;margin:.75rem 0;font-size:.94rem}
-th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
-th{background:#f4f6f8;font-weight:600}
+.retr{color:#ff8b7b}
+.hero{padding:4rem 0 1rem}
+.hero h1{font-size:clamp(2.4rem,6.5vw,4rem);line-height:1.05;letter-spacing:-.035em;margin:1rem 0 1.25rem}
+.eyebrow{display:inline-block;color:var(--text);font-size:.82rem;font-weight:500;border:1px solid var(--line);
+background:var(--panel);border-radius:999px;padding:.25rem .85rem;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.75rem 0 0}
+.btn{font-size:.94rem;font-weight:500;padding:.55rem 1.1rem;border-radius:8px;border:1px solid var(--line);
+background:var(--panel);color:var(--ink)}
+.btn:hover{background:var(--hover);text-decoration:none}
+.btn.main{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.main:hover{background:#6b77de}
+ul.stats{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));
+margin:3.5rem 0 0;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+ul.stats li{color:var(--mut);font-size:.875rem;padding:1.3rem 1.5rem}
+ul.stats b{display:block;font-size:2rem;font-weight:600;line-height:1.2;letter-spacing:-.03em;color:var(--ink);
+font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0;max-width:none;border-top:1px solid var(--line)}
+ul.plain li{padding:.95rem .75rem;border-bottom:1px solid var(--line);transition:background .15s}
+ul.plain li:hover{background:var(--panel)}
+ul.plain a{color:var(--ink);font-weight:500}
+ul.cards{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+ul.cards li{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.4rem 1.5rem;transition:border-color .15s,background .15s}
+ul.cards li:hover{border-color:#3a3d45;background:var(--hover)}
+ul.cards a{display:inline-block;color:var(--ink);font-weight:600;line-height:1.45;margin-bottom:.4rem}
+table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);padding:.75rem .8rem;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
-ul.plain{list-style:none;padding:0}
-ul.plain li{padding:.55rem 0;border-bottom:1px solid var(--line)}
-.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;
-padding:.1rem .6rem;margin:.15rem .25rem .15rem 0;font-size:.85rem;color:var(--mut);
-text-decoration:none}
-.note{border-left:3px solid var(--acc);background:#f4f8fa;padding:.7rem .9rem;margin:1rem 0;
-font-size:.94rem}
-.warn{border-left:3px solid #b4690e;background:#fdf6ec;padding:.7rem .9rem;margin:1rem 0;
-font-size:.94rem}
-dl.bib{margin:1rem 0}
-dl.bib dt{font-weight:600;color:var(--mut);font-size:.86rem;text-transform:uppercase;
-letter-spacing:.03em;margin-top:.7rem}
-dl.bib dd{margin:.15rem 0 0}
-footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0;
-color:var(--mut);font-size:.9rem}
-code{background:#f4f6f8;padding:.1rem .3rem;border-radius:3px;font-size:.92em}
-pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size:.88rem}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;background:var(--panel);
+padding:.2rem .75rem;margin:.2rem .2rem .2rem 0;font-size:.84rem;color:var(--text)}
+.tag:hover{border-color:#3a3d45;background:var(--hover);color:var(--ink);text-decoration:none}
+.note,.warn{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;background:var(--panel);
+padding:.9rem 1.1rem;margin:1.25rem 0;font-size:.94rem}
+.warn{border-left-color:#e5a13b}
+.summary{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.5rem 1.75rem;margin:2.5rem 0}
+.summary h2{margin-top:0}
+dl.bib{display:grid;grid-template-columns:9rem 1fr;margin:2rem 0;border-top:1px solid var(--line);font-size:.94rem}
+dl.bib dt,dl.bib dd{margin:0;padding:.7rem 0;border-bottom:1px solid var(--line)}
+dl.bib dt{color:var(--mut)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+code{background:var(--panel);padding:.1rem .3rem;border-radius:4px;font-size:.9em}
+pre{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);padding:1.1rem 1.25rem;border-radius:10px;font-size:.84rem}
+footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:.875rem}
+footer.site .wrap{padding:2.25rem 1.5rem 3rem}
+footer.site a{color:var(--text)}
+@media(max-width:40rem){header.site{position:static}.wrap{padding-top:2rem}.hero{padding-top:1.5rem}dl.bib{grid-template-columns:1fr}
+dl.bib dt{border:0;padding-bottom:0}dl.bib dd{padding-top:.1rem}.summary{padding:1.25rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{:root{color-scheme:light;--bg:#fff;--panel:#fff;--ink:#000;--text:#111;--mut:#444;--line:#ccc;--acc:#000}
+header.site{position:static}}
 </style>
 <meta name="citation_title" content="PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction">
 <meta name="citation_author" content="Pradeep Kumar Yadalam">
@@ -65,11 +112,12 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/">
 <meta name="citation_pdf_url" content="https://europepmc.org/articles/PMC13612316?pdf=render">
 <meta name="citation_abstract" content="Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin frameworks that capture multidimensional credibility rather than single-endpoint discrimination alone. This study aimed to develop and evaluate PerioTwin-DeltaCRED, a validation-aware periodontal digital twin that models treatment response as a longitudinal PPD and CAL response vector, and to benchmark classical and quantum machine-learning engines against that framework. Methods: Five hundred patients with Stage II-IV periodontitis were retrospectively assembled from the Saveetha DIAS system; treatment was observational, involving either scaling and root planing alone or with low-level laser therapy. A stratified 60:20:20 split (training n=300, validation n=100, test n=100) was used for all models, using only baseline predictors-follow-up measurements and outcome variables were excluded to prevent leakage. Classical learners (logistic regression, random forest, gradient boosting) were benchmarked for poor-response classification, PPD reduction, CAL gain, and residual deep-pocket risk. Three quantum architectures-VQC-Pauli, Data Re-Uploading VQC (DRU-VQC), and QSVC-along with a hybrid quantum-classical stack, were evaluated as exploratory engines; six principal components (83.6% of variance) were angle-encoded into six-qubit circuits. Hyperparameters were optimized by Optuna on the validation set, with the test set withheld until final assessment. Uncertainty was estimated by bootstrap resampling, and the Delta-PTFI summarized credibility. Results: Classical logistic regression was the strongest poor-response model (test AUROC 0.69, 95% CI 0.59-0.80; sensitivity 0.54, specificity 0.75), with random forest comparable (AUROC 0.68) and providing the best residual deep-pocket discrimination (AUROC 0.76). Continuous responses were predicted with modest error (PPD-reduction mean absolute error 0.37 mm; CAL-gain 0.31 mm); against observed changes of 1.20 ± 0.46 mm and 0.78 ± 0.36 mm, these errors were equivalent to an intercept-only baseline. Baseline CAL and periodontal stage were the dominant and most stable predictors (mean top-5 stability 0.75), and a two-variable model using stage and baseline CAL alone matched the full model (AUROC 0.71 versus 0.69). An exploratory composite credibility index (Delta-PTFI) was 0.62, falling to 0.25 when its continuous-outcome components were anchored to an intercept-only reference. No quantum architecture surpassed classical learning: the data re-uploading classifier (DRU-VQC) was the best quantum model (test AUROC 0.63), followed by the hybrid stack (0.60), VQC-Pauli (0.46), and QSVC (0.40). Classical learners restricted to the same six principal components reached AUROC 0.58-0.66, and the best of them (random forest, 0.66) still exceeded every quantum model. Conclusion: PerioTwin-DeltaCRED provides a validation-aware digital twin for periodontal treatment response, assessing calibration, fidelity, response stability, and credibility index instead of just discrimination. Classical models outperformed, and quantum architectures like DRU-VQC showed no advantage in noiseless six-qubit tests. This is among the first studies embedding and benchmarking quantum machine learning in a periodontal digital twin; more validation and noise testing is needed before clinical use.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment resp", "name": "PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction", "author": [{"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}], "datePublished": "2026-09-11", "isPartOf": {"@type": "Periodical", "name": "Frontiers in physiology", "issn": "1664-042X"}, "url": "https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/", "sameAs": "https://doi.org/10.3389/fphys.2026.1958029", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.3389/fphys.2026.1958029"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "42798377"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC13612316"}], "keywords": "Machine Learning, Model Calibration, Treatment Response Prediction, Quantum Machine Learning, Periodontal Digital Twin, Data Re-Uploading", "isAccessibleForFree": true, "license": "CC BY", "abstract": "Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin frameworks that capture multidimensional credibility rather than single-endpoint discrimination alone. This study aimed to develop and evaluate PerioTwin-DeltaCRED, a validation-aware periodontal digital twin that models treatment response as a longitudinal PPD and CAL response vector, and to benchmark classical and quantum machine-learning engines against that framework. Methods: Five hundred patients with Stage II-IV periodontitis were retrospectively assembled from the Saveetha DIAS system; treatment was observational, involving either scaling and root planing alone or with low-level laser therapy. A stratified 60:20:20 split (training n=300, validation n=100, test n=100) was used for all models, using only baseline predictors-follow-up measurements and outcome variables were excluded to prevent leakage. Classical learners (logistic regression, random forest, gradient boosting) were benchmarked for poor-response classification, PPD reduction, CAL gain, and residual deep-pocket risk. Three quantum architectures-VQC-Pauli, Data Re-Uploading VQC (DRU-VQC), and QSVC-along with a hybrid quantum-classical stack, were evaluated as exploratory engines; six principal components (83.6% of variance) were angle-encoded into six-qubit circuits. Hyperparameters were optimized by Optuna on the validation set, with the test set withheld until final assessment. Uncertainty was estimated by bootstrap resampling, and the Delta-PTFI summarized credibility. Results: Classical logistic regression was the strongest poor-response model (test AUROC 0.69, 95% CI 0.59-0.80; sensitivity 0.54, specificity 0.75), with random forest comparable (AUROC 0.68) and providing the best residual deep-pocket discrimination (AUROC 0.76). Continuous responses were predicted with modest error (PPD-reduction mean absolute error 0.37 mm; CAL-gain 0.31 mm); against observed changes of 1.20 ± 0.46 mm and 0.78 ± 0.36 mm, these errors were equivalent to an intercept-only baseline. Baseline CAL and periodontal stage were the dominant and most stable predictors (mean top-5 stability 0.75), and a two-variable model using stage and baseline CAL alone matched the full model (AUROC 0.71 versus 0.69). An exploratory composite credibility index (Delta-PTFI) was 0.62, falling to 0.25 when its continuous-outcome components were anchored to an intercept-only reference. No quantum architecture surpassed classical learning: the data re-uploading classifier (DRU-VQC) was the best quantum model (test AUROC 0.63), followed by the hybrid stack (0.60), VQC-Pauli (0.46), and QSVC (0.40). Classical learners restricted to the same six principal components reached AUROC 0.58-0.66, and the best of them (random forest, 0.66) still exceeded every quantum model. Conclusion: PerioTwin-DeltaCRED provides a validation-aware digital twin for periodontal treatment response, assessing calibration, fidelity, response stability, and credibility index instead of just discrimination. Classical models outperformed, and quantum architectures like DRU-VQC showed no advantage in noiseless six-qubit tests. This is among the first studies embedding and benchmarking quantum machine learning in a periodontal digital twin; more validation and noise testing is needed before clinical use."}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction", "name": "PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction", "author": [{"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}], "datePublished": "2026-09-11", "isPartOf": {"@type": "Periodical", "name": "Frontiers in physiology", "issn": "1664-042X"}, "url": "https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/", "sameAs": "https://doi.org/10.3389/fphys.2026.1958029", "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.3389/fphys.2026.1958029"}, {"@type": "PropertyValue", "propertyID": "PMID", "value": "42798377"}, {"@type": "PropertyValue", "propertyID": "PMCID", "value": "PMC13612316"}], "keywords": "Machine Learning, Model Calibration, Treatment Response Prediction, Quantum Machine Learning, Periodontal Digital Twin, Data Re-Uploading", "isAccessibleForFree": true, "license": "CC BY", "abstract": "Background: Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin frameworks that capture multidimensional credibility rather than single-endpoint discrimination alone. This study aimed to develop and evaluate PerioTwin-DeltaCRED, a validation-aware periodontal digital twin that models treatment response as a longitudinal PPD and CAL response vector, and to benchmark classical and quantum machine-learning engines against that framework. Methods: Five hundred patients with Stage II-IV periodontitis were retrospectively assembled from the Saveetha DIAS system; treatment was observational, involving either scaling and root planing alone or with low-level laser therapy. A stratified 60:20:20 split (training n=300, validation n=100, test n=100) was used for all models, using only baseline predictors-follow-up measurements and outcome variables were excluded to prevent leakage. Classical learners (logistic regression, random forest, gradient boosting) were benchmarked for poor-response classification, PPD reduction, CAL gain, and residual deep-pocket risk. Three quantum architectures-VQC-Pauli, Data Re-Uploading VQC (DRU-VQC), and QSVC-along with a hybrid quantum-classical stack, were evaluated as exploratory engines; six principal components (83.6% of variance) were angle-encoded into six-qubit circuits. Hyperparameters were optimized by Optuna on the validation set, with the test set withheld until final assessment. Uncertainty was estimated by bootstrap resampling, and the Delta-PTFI summarized credibility. Results: Classical logistic regression was the strongest poor-response model (test AUROC 0.69, 95% CI 0.59-0.80; sensitivity 0.54, specificity 0.75), with random forest comparable (AUROC 0.68) and providing the best residual deep-pocket discrimination (AUROC 0.76). Continuous responses were predicted with modest error (PPD-reduction mean absolute error 0.37 mm; CAL-gain 0.31 mm); against observed changes of 1.20 ± 0.46 mm and 0.78 ± 0.36 mm, these errors were equivalent to an intercept-only baseline. Baseline CAL and periodontal stage were the dominant and most stable predictors (mean top-5 stability 0.75), and a two-variable model using stage and baseline CAL alone matched the full model (AUROC 0.71 versus 0.69). An exploratory composite credibility index (Delta-PTFI) was 0.62, falling to 0.25 when its continuous-outcome components were anchored to an intercept-only reference. No quantum architecture surpassed classical learning: the data re-uploading classifier (DRU-VQC) was the best quantum model (test AUROC 0.63), followed by the hybrid stack (0.60), VQC-Pauli (0.46), and QSVC (0.40). Classical learners restricted to the same six principal components reached AUROC 0.58-0.66, and the best of them (random forest, 0.66) still exceeded every quantum model. Conclusion: PerioTwin-DeltaCRED provides a validation-aware digital twin for periodontal treatment response, assessing calibration, fidelity, response stability, and credibility index instead of just discrimination. Classical models outperformed, and quantum architectures like DRU-VQC showed no advantage in noiseless six-qubit tests. This is among the first studies embedding and benchmarking quantum machine learning in a periodontal digital twin; more validation and noise testing is needed before clinical use."}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pkr2180.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Publications", "item": "https://pkr2180.github.io/publications/"}, {"@type": "ListItem", "position": 3, "name": "PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction", "item": "https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/"}]}]</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/topics/">Topics</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<header class="site"><div class="wrap"><a class="brand" href="/">Pradeep Kumar Yadalam</a><nav><a href="/">Home</a><a href="/publications/" aria-current=true>Publications</a><a href="/research/">Research</a><a href="/topics/">Topics</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main class="wrap">
+<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/publications/">Publications</a></p>
 <h1>PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction</h1>
 <dl class="bib">
 <dt>Authors</dt><dd>Pradeep Kumar Yadalam</dd>
@@ -78,6 +126,21 @@ pre{background:#f4f6f8;padding:.8rem;overflow-x:auto;border-radius:4px;font-size
 <dt>Identifiers</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/42798377/">PubMed 42798377</a> &middot; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13612316/">PMC13612316</a></dd>
 <dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY</dd>
 </dl>
+<section class="summary"><h2>Plain-language summary</h2>
+<h3>What question did this study address?</h3>
+<p>Can measurements taken before gum treatment predict how well an individual patient with periodontitis will respond? The study also asked whether quantum machine learning predicts this any better than standard methods.</p>
+<h3>How was it done?</h3>
+<p>The study used past records of 500 patients with Stage II-IV periodontitis from one institution. They had received scaling and root planing, alone or with low-level laser therapy. Models were trained on 300 patients, tuned on 100 and tested on a separate 100, using only pre-treatment measurements. Logistic regression, random forest and gradient boosting were compared with three quantum models and one hybrid quantum-classical model.</p>
+<h3>What did it find?</h3>
+<ul>
+<li>Logistic regression was the best model for identifying poor responders, with a test AUROC of 0.69 (95% CI 0.59-0.80).</li>
+<li>Random forest was best at predicting remaining deep pockets (AUROC 0.76).</li>
+<li>Disease stage and baseline clinical attachment level alone did as well as the full model (AUROC 0.71 versus 0.69).</li>
+<li>No quantum model beat the classical models. The best quantum model reached an AUROC of 0.63.</li>
+</ul>
+<h3>What are the limits?</h3>
+<p>Predictions of the exact change in pocket depth and attachment level were no better than assuming the average change for everyone. The data were retrospective, and the quantum models were tested only in noiseless simulations. The authors call for more validation before clinical use.</p>
+<p>This summary is based on the published abstract.</p></section>
 <h2>Abstract</h2>
 <h3>Background</h3>
 <p>Predicting individual periodontal treatment response remains clinically unresolved. Existing machine-learning models are predominantly cross-sectional, lack a longitudinal response-vector design, and are rarely evaluated within validation-aware digital-twin frameworks that capture multidimensional credibility rather than single-endpoint discrimination alone. This study aimed to develop and evaluate PerioTwin-DeltaCRED, a validation-aware periodontal digital twin that models treatment response as a longitudinal PPD and CAL response vector, and to benchmark classical and quantum machine-learning engines against that framework.</p>
