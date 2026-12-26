@@ -5,7 +5,7 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 248 (updated 2026-12-25)
+Publications: 248 (updated 2026-12-26)
 
 Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis
 Authors: Supraja Govindarajan, Pradeep Kumar Yadalam
@@ -1975,7 +1975,7 @@ Page: https://pkr2180.github.io/publications/prediction-of-interactomic-hub-gene
 ---
 
 Classification and prediction of smoker melanosis in gingiva using SqueezeNet algorithms
-Authors: Preetha Srinivasan, Sandhya Sundar, Pradeep Kumar Yadalam, Ramya Ramadoss, Seyed Ali Mosaddad, Artak G. Heboyan
+Authors: Preetha Srinivasan, Sandhya Sundar, Pradeep Kumar Yadalam, Ramya Ramadoss, Seyed Ali Mosaddad, Artak Heboyan
 Published: Oral Surgery 2024 (Journal article)
 DOI: https://doi.org/10.1111/ors.12903
 Keywords: gingival pigmentation, melanin deposition, SqueezeNet, deep learning classification, intraoral photographs, smoking, melanin, self-diagnosis, random forest, logistic regression, naive Bayes

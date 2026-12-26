@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "author": {
   "name": "Pradeep Kumar Yadalam",
   "orcid": "0000-0002-6653-4123",
@@ -13477,7 +13477,7 @@
     "Pradeep Kumar Yadalam",
     "Ramya Ramadoss",
     "Seyed Ali Mosaddad",
-    "Artak G. Heboyan"
+    "Artak Heboyan"
    ],
    "journal": "Oral Surgery",
    "year": "2024",
@@ -13520,11 +13520,12 @@
     "machine-learning-methods"
    ],
    "indexed_in": [
+    "Crossref",
     "ORCID",
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/classification-and-prediction-of-smoker-melanosis-in-gingiva-using-squeezenet/",
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "title": "Advanced machine learning for estimating vascular occlusion percentage in patients with ischemic heart disease and periodontitis",
