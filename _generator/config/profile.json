@@ -175,6 +175,29 @@
     "10.3389/fphys.2026.1958029",
     "10.1038/s41598-026-74393-8"
   ],
+  "focus_updated": "2026-12-26",
+  "focus_papers": [
+    {"doi": "10.1186/s12903-024-04041-y", "question": "Which genes link type 2 diabetes, dyslipidemia and periodontitis?"},
+    {"doi": "10.1016/j.identj.2022.04.008", "question": "Does periodontal treatment improve rheumatoid arthritis?"},
+    {"doi": "10.1109/access.2022.3228793", "question": "Can machine learning predict pain after dental implant surgery?"},
+    {"doi": "10.1016/j.disamonth.2022.101352", "question": "What are the treatment options for immune-mediated oral diseases such as oral lichen planus?"},
+    {"doi": "10.3390/molecules27092749", "question": "Is there a shared drug target for rheumatoid arthritis and periodontitis?"},
+    {"doi": "10.17219/dmp/187107", "question": "Can a graphene oxide, silver and chitosan coating improve titanium dental implants?"},
+    {"doi": "10.3390/jpm12030371", "question": "What are the future drug targets for personalised periodontal treatment?"},
+    {"doi": "10.3390/medsci13030159", "question": "How accurately can AI diagnose periodontitis from saliva and other non-invasive biomarkers?"},
+    {"doi": "10.1016/j.jiph.2022.12.006", "question": "Can lupeol, quercetin or solasodine inhibit the fungus that causes mucormycosis?"},
+    {"doi": "10.1016/j.identj.2024.08.011", "question": "How can artificial intelligence be used in orthodontic education and practice?"},
+    {"doi": "10.3390/ma15134567", "question": "Can tideglusib-loaded bioactive glass nanoparticles help regenerate dentine?"},
+    {"doi": "10.3389/froh.2024.1462845", "question": "Which hub genes do peri-implantitis and periodontitis share?"},
+    {"doi": "10.1016/j.jobcr.2024.04.008", "question": "Can graph neural networks predict drug targets for periodontal pain?"},
+    {"doi": "10.3390/microorganisms11082060", "question": "Do periodontal red complex bacteria use CRISPR-Cas to resist phages?"},
+    {"doi": "10.4317/jced.62021", "question": "How does light curing affect shrinkage and stress in composite restorations?"},
+    {"doi": "10.1080/10406638.2022.2091618", "question": "Can resveratrol and related compounds inhibit Rhizopus oryzae in mucormycosis?"},
+    {"doi": "10.1186/s12903-023-03536-4", "question": "Can PAMAM-loaded bioactive glass improve bonding to caries-affected dentin?"},
+    {"doi": "10.1016/j.jbiotec.2022.09.021", "question": "How can algae be used in dentistry?"},
+    {"doi": "10.1016/j.sjbs.2022.03.007", "question": "Which genes in Hertwig's epithelial root sheath could be targets for periodontal regeneration?"},
+    {"doi": "10.7759/cureus.62792", "question": "Can AI detect anaemia from photographs of the gums?"}
+  ],
   "indexnow_key": "4d3bb70009336ca056c2a663949114d9",
   "exclude_dois": [
     "10.3233/thc-231994"

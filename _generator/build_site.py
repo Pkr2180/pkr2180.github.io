@@ -115,7 +115,7 @@ def citation_text(r) -> str:
             + (f" https://doi.org/{r['doi']}" if r["doi"] else ""))
 
 
-def item(r, year=False) -> str:
+def item(r, year=False, question=False) -> str:
     bits = [e(r["journal"])] + ([e(r["year"])] if year else [])
     if r["kind"] != "Journal article":
         bits.append(e(r["kind"]))
@@ -124,7 +124,8 @@ def item(r, year=False) -> str:
     if cites(r) and not r["retracted"]:
         bits.append(f"Cited by {cites(r)}")
     flag = '<strong class="retr">Retracted</strong> ' if r["retracted"] else ""
-    return (f'<li>{flag}<a href="/publications/{e(r["slug"])}/">{e(r["title"])}</a><br>'
+    q = f'{e(r["question"])}<br>' if question else ""
+    return (f'<li>{flag}{q}<a href="/publications/{e(r["slug"])}/">{e(r["title"])}</a><br>'
             f'<span class="meta">{" &middot; ".join(b for b in bits if b)}</span></li>')
 
 
@@ -135,6 +136,12 @@ def build(cfg):
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
     good = [r for r in works if not r["retracted"]]
+    asked = {x["doi"]: x["question"] for x in cfg.get("focus_papers", [])}
+    for r in works:
+        r["question"] = asked.get(r["doi"], "")
+        if r["question"]:
+            r["updated"] = max(r["updated"], cfg["focus_updated"])
+    focus = [r for d in asked for r in good if r["doi"] == d]
     for r in works:
         hay = " ".join(r["keywords"] + r["mesh"] + r["topics"] + [r["title"]]).lower()
         r["themes"] = [t["slug"] for t in cfg["themes"] if re.search(
@@ -144,7 +151,8 @@ def build(cfg):
     for i, r in enumerate(good):
         r["topic_pages"] = [t for t, s in topics.items() if i in s]
     for r in good:
-        sc = [(sum(1 / len(topics[t]) for t in set(r["topic_pages"]) & set(o["topic_pages"])), o)
+        # focus papers rank higher, but only among papers that share a topic
+        sc = [(sum(1 / len(topics[t]) for t in set(r["topic_pages"]) & set(o["topic_pages"])) * (2 if o["question"] else 1), o)
               for o in good if o is not r]
         r["related"] = [o for v, o in sorted(sc, key=lambda x: -x[0])[:5] if v > 0]
     pages = []
@@ -171,6 +179,8 @@ def build(cfg):
         path = f"/publications/{r['slug']}/"
         b = ['<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/publications/">Publications</a></p>',
              f"<h1>{e(r['title'])}</h1>"]
+        if r["question"]:
+            b.append(f'<p class="lede">{e(r["question"])}</p>')
         if r["retracted"]:
             n = next((x for x in r["notices"] if x["type"] == "retraction"), None)
             b.append('<div class="warn"><strong>This article has been retracted by the publisher.</strong> '
@@ -325,6 +335,24 @@ def build(cfg):
     out("/research/", f"Research themes | {cfg['name']}", b + ["</ul>"],
         "; ".join(t["title"] for t in cfg["themes"]) + ".")
 
+    # --------------------------------------------------------------- questions
+    if focus:
+        b = ["<h1>Research questions</h1>",
+             f'<p class="lede">{len(focus)} questions in dentistry and AI, and the papers that address them.</p>']
+        for r in focus:
+            found = re.search(r"### What did it find\?\n(.*?)(?=\n###|\Z)", r["summary"], re.S)
+            b += [f"<h2>{e(r['question'])}</h2>", render_summary(found[1]) if found else "",
+                  f'<p><a href="/publications/{e(r["slug"])}/">{e(r["title"])}</a><br>'
+                  f'<span class="meta">{e(citation_text(r))}</span></p>']
+        out("/questions/", f"Research questions | {cfg['name']}", b,
+            "Questions addressed by the publications of " + cfg["name"] + ", including: "
+            + " ".join(r["question"] for r in focus[:3]),
+            {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Research questions",
+             "url": base + "/questions/", "author": {"@id": base + "/#person"}, "hasPart": [
+                 {"@type": "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/",
+                  "sameAs": f"https://doi.org/{r['doi']}"} for r in focus]},
+            lastmod=max(r["updated"] for r in focus))
+
     # -------------------------------------------------------------------- home
     recent = sorted((r for r in good if r["kind"] not in ("Software", "Letter or commentary")),
                     key=lambda r: (r["year"], r["pub_date"]), reverse=True)
@@ -340,8 +368,10 @@ def build(cfg):
          f'<li><b>{sum(r["year"] == years[0] for r in good)}</b> in {years[0]}</li></ul>']
     if pinned:
         b += ["<h2>Featured work</h2>", '<ul class="cards">', *(item(r, True) for r in pinned), "</ul>"]
+    if focus:
+        b += ["<h2>Research questions</h2>", '<ul class="cards">', *(item(r, True, True) for r in focus), "</ul>"]
     b += ["<h2>Latest publications</h2>", '<ul class="plain">',
-          *(item(r, True) for r in [r for r in recent if r not in pinned][:10]), "</ul>",
+          *(item(r, True) for r in [r for r in recent if r not in pinned][:6]), "</ul>",
           '<p><a href="/publications/">See all publications</a></p>',
           "<h2>Most cited</h2>", '<ul class="plain">', *(item(r, True) for r in top), "</ul>",
           '<h2>Research themes</h2><ul class="cards">' + "".join(
@@ -421,6 +451,8 @@ def build(cfg):
     def passage(r):
         L = [("RETRACTED BY THE PUBLISHER. " if r["retracted"] else "") + r["title"],
              f"Authors: {r['author_string']}", f"Published: {r['journal']} {r['year']} ({r['kind']})"]
+        if r["question"]:
+            L.append(f"Question addressed: {r['question']}")
         if r["doi"]:
             L.append(f"DOI: https://doi.org/{r['doi']}")
         if r["pmid"]:
@@ -449,6 +481,8 @@ def build(cfg):
         f"- [JSON]({base}/api/publications.json): structured records",
         f"- [RAG passages]({base}/api/rag.jsonl): one passage per publication",
         f"- [Publications page]({base}/publications/)", f"- [Keyword index]({base}/keywords/)", "",
+        "## Research questions", "", *(f"- {r['question']} [{r['title']}]({base}/publications/{r['slug']}/): "
+                                       f"{r['journal']} {r['year']}" for r in focus), "",
         "## Latest publications", "", *map(line, recent[:20]), "", "## Most cited", "", *map(line, top), "",
         "## Research themes", "", *(f"- [{t['title']}]({base}/research/{t['slug']}/): {t['question']}"
                                     for t in cfg["themes"]), "", "## Topics", "",
@@ -510,6 +544,9 @@ def check(cfg, works, pages) -> int:
                                            pub[r["slug"]], re.S)[1]) for r in works}
     chk(all(lds[r["slug"]][0]["headline"] == r["title"] and lds[r["slug"]][1]["@type"] == "BreadcrumbList"
             for r in works), "full headline and breadcrumbs on every paper")
+    ask = [x["doi"] for x in cfg["focus_papers"]]
+    chk(all(any(r["doi"] == d and r["question"] and e(r["question"]) in pub[r["slug"]] for r in works) for d in ask),
+        f"all {len(ask)} focus papers found, with their question shown")
     n = len(list(SUMMARIES.glob("*.md")))
     chk(n == sum("<h2>Plain-language summary</h2>" in t for t in pub.values()), f"all {n} summaries are shown")
     chk(all("retracted by the publisher" in pub[r["slug"]] for r in works if r["retracted"]),

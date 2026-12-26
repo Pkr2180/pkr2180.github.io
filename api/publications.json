@@ -11163,7 +11163,7 @@
     "europe_pmc": 4
    },
    "abstract": "Background: Previous studies have identified the effects of light curing techniques on both shrinkage strain and contraction stress buildup in composite restorations. Finite Element Analysis (FEA) has several advantages over other experimental methods for evaluating the mechanical properties of direct dental resins. The objective of this systematic review is to assess the impact of light curing protocols on the shrinkage behaviors and other mechanical properties of direct restorative composites utilizing FEA. Material and methods: The search methodology adhered to the PRISMA guidelines and utilized prominent scientific databases. This systematic review was structured around a question formulated PICO framework. To estimate the methodological rigor of the included studies, a quality assessment tool was utilized. Results: After the final phase of eligibility evaluation, the systematic review incorporated nine studies. Studies employing FEA primarily aimed to investigate the effects of various light curing protocols on shrinkage behaviors, contraction stress, and microleakage in composite restorations. Most FEA models in these studies incorporated key time-dependent parameters related to composite polymerization, such as shrinkage, Young's modulus, Poisson ratio, and resulting creep. FEA can provide valuable insights into the effects of light curing on the mechanical properties of direct restorative composites, its accuracy, and reliability depend on various factors, including the accuracy of input parameters, modeling assumptions, and validation against experimental data. Conclusions: The findings underscore the importance of considering various factors such as curing protocol, testing method, composite characteristics, and environmental conditions in understanding, and mitigating the adverse effects of polymerization shrinkage in composite restorations. Key words:Finite Element Analyses, Composite Resins, Light Curing of Dental Resins, Polymerization, Materials Testing, Mechanical Tests.",
-   "plain_language_summary": null,
+   "plain_language_summary": "What question did this study address? Tooth-coloured fillings shrink as they are hardened with light, which can cause stress and leakage. This review asked how finite element analysis, a computer simulation method, has been used to study the effect of light curing on these fillings. How was it done? This systematic review followed the PRISMA guidelines and assessed the quality of the studies it included. Nine studies met the criteria. What did it find? The studies mainly examined how light curing methods affect shrinkage, contraction stress and microleakage. Most models included properties that change during hardening, such as shrinkage, stiffness (Young's modulus), Poisson ratio and creep. The authors conclude that finite element analysis can give useful insight into how light curing affects the filling. What are the limits? Only nine studies were included. The authors note that the simulations are only as reliable as their input values and assumptions, and need checking against experimental data. This summary is based on the published abstract.",
    "full_text_urls": [
     {
      "url": "https://doi.org/10.4317/jced.62021",
@@ -11198,7 +11198,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/efficacy-of-the-finite-element-analysis-in-assessing-the-effects-of-light/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "title": "Classification and detection of dental images using meta-learning",
@@ -12205,7 +12205,7 @@
     "europe_pmc": 7
    },
    "abstract": null,
-   "plain_language_summary": null,
+   "plain_language_summary": "What question does this letter address? Orthodontic treatment can cause side effects such as receding gums and loose teeth. This letter discusses how artificial intelligence could help predict them, and why it should be part of orthodontic training. What does it argue? Multi-modal transformers, models that combine several types of patient data, could improve prediction of gum recession and tooth mobility. Teaching these methods in orthodontic programmes could strengthen clinical skills. Published studies have already used machine learning for orthodontic diagnosis, treatment planning and estimating treatment time. What challenges does it raise? Data quality, computing power and whether models work across different patient groups. Compatibility with clinical software, and tools that are easy for clinicians to use. Ethical and legal safeguards against biased predictions. What are the limits? This is a letter to the editor. It presents an argument based on other published studies and reports no new data. This summary is based on the published letter.",
    "full_text_urls": [
     {
      "url": "https://doi.org/10.1016/j.identj.2024.08.011",
@@ -12236,7 +12236,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/integrating-artificial-intelligence-into-orthodontic-education-and-practice/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "title": "Interactions of Acetyl-11-Keto-Beta-Boswellic Acid on Catechol-O-Methyltransferase in the Management of Masticatory Myofascial Pain Syndrome",
@@ -13807,7 +13807,7 @@
     "europe_pmc": 8
    },
    "abstract": "The P2X7 receptor, a member of the P2X receptor family, plays a crucial role in various physiological processes, particularly pain perception. Its expression across immune, neuronal, and glial cells facilitates the release of pro-inflammatory molecules, thereby influencing pain development and maintenance, as evidenced by its association with pulpitis in rats. Notably, P2X receptors such as P2X3 and P2X7 are pivotal in dental pain pathways, making them promising targets for novel analgesic interventions. Leveraging graph neural networks (GNNs) presents an innovative approach to model graph data, aiding in the identification of drug targets and prediction of their efficacy, complementing advancements in genomics and proteomics for therapeutic development. In this study, 921 drug-gene interactions involving P2X receptors were accessed through https://www.probes-drugs.org/. These interactions underwent meticulous annotation, preprocessing, and subsequent utilization to train and assess GNNs. Furthermore, leveraging Cytoscape, the CytoHubba plugin, and other bioinformatics tools, gene expression networks were constructed to pinpoint hub genes within these interactions. Through analysis, SLC6A3, SLC6A2, FGF1, GRK2, and PLA2G2A were identified as central hub genes within the context of P2X receptor-mediated drug-gene interactions. Despite achieving a 65 percent accuracy rate, the GNN model demonstrated suboptimal predictive power for gene-drug interactions associated with oral pain. Hence, further refinements and enhancements are imperative to unlock its full potential in elucidating and targeting pathways underlying oral pain mechanisms.",
-   "plain_language_summary": null,
+   "plain_language_summary": "What question did this study address? P2X receptors, especially P2X3 and P2X7, help carry pain signals in teeth and gums. This study asked whether a graph neural network can predict which drugs and genes are linked through these receptors. How was it done? The study used 921 drug-gene interactions involving P2X receptors from the Probes & Drugs database to train and test a graph neural network. Cytoscape and CytoHubba were used to find highly connected \"hub\" genes. What did it find? The central hub genes were SLC6A3, SLC6A2, FGF1, GRK2 and PLA2G2A. The model predicted drug-gene links with 65% accuracy. What are the limits? The authors describe the model's predictive power as suboptimal and say it needs further refinement. The results are computational and were not tested in the laboratory or in patients. This summary is based on the published abstract.",
    "full_text_urls": [
     {
      "url": "https://doi.org/10.1016/j.jobcr.2024.04.008",
@@ -13846,7 +13846,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/graph-neural-networks-based-prediction-of-drug-gene-association-of-p2x/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "title": "Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis",
@@ -14959,7 +14959,7 @@
     "europe_pmc": 9
    },
    "abstract": "Background: The purpose of this study was to evaluate remineralisation and its effect on microtensile bond-strength of artificially induced caries affected dentin (CAD) when treated with a commercial universal adhesive modified with poly(amidoamine) dendrimer (PAMAM) loaded mesoporous bioactive glass nanoparticles (A-PMBG). Material and methods: Mesoporous bioactive glass nanoparticles (MBG) were synthesised using sol-gel process, where PAMAM was loaded (P-MBG) and added to commercial adhesive at different weight percentages (0.2, 0.5, 1 and 2 wt%). First, rheological properties of commercial and modified adhesives were evaluated. The effect of remineralization/hardness and microtensile bond-strength (MTBs) of those samples that mimicked the rheological properties of commercial adhesives were evaluated using Vickers hardness tester and universal testing machine respectively. Scanning-Electron microscope was used to visualize failed samples of MTBs and remineralization samples. Both evaluations were carried out at 1-,3 and 6-month intervals, samples being stored in stimulated salivary fluid during each time interval. Results: Addition of nanoparticles altered the rheological properties. With increase in the weight percentage of nanoparticles in commercial adhesive, there was significant increase in degree of conversion, viscosity and sedimentation rate (p < 0.05). The 0.2 and 0.5 wgt% groups closely mimicked the properties of commercial adhesive and were evaluated for remineralization and MTBs. After 6 months, 0.2wgt% group showed increased MTBs (p < 0.05) and 0.5wgt% group increased remineralization/hardness (p < 0.05). Conclusion: The complex of PAMAM-MBG-Universal adhesive can remineralize the demineralised CAD thereby improving its bond-strength when evaluated for up to 6-months.",
-   "plain_language_summary": null,
+   "plain_language_summary": "What question did this study address? Dental adhesives bond less well to dentin damaged by decay. This study asked whether adding bioactive glass nanoparticles loaded with PAMAM, a branched polymer, helps the dentin regain minerals and bond more strongly. How was it done? The nanoparticles were added to a commercial universal adhesive at 0.2, 0.5, 1 and 2% by weight. The two mixtures that behaved most like the original adhesive, 0.2% and 0.5%, were tested on dentin with artificially induced decay. Hardness and bond strength were measured at 1, 3 and 6 months. What did it find? After 6 months, the 0.2% group showed increased bond strength (p < 0.05). After 6 months, the 0.5% group showed increased hardness, a sign of mineral gain (p < 0.05). Higher amounts of nanoparticles made the adhesive thicker and more likely to settle. What are the limits? This was a laboratory study using artificially induced decay and 6 months of storage. The adhesive was not tested in patients. This summary is based on the published abstract.",
    "full_text_urls": [
     {
      "url": "https://doi.org/10.1186/s12903-023-03536-4",
@@ -14990,7 +14990,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/evaluating-the-effect-of-poly-amidoamine-treated-bioactive-glass-nanoparticle/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "title": "Prediction of Druggable Allosteric Sites of Undruggable Multidrug Resistance Efflux Pump P. Gingivalis Proteins",
@@ -15611,7 +15611,7 @@
     "europe_pmc": 10
    },
    "abstract": "Background: Mucormycosis is an infection caused by fungi belonging to the order Mucorales. Rhizopus oryzae is one of the most prevalent organisms identified in mucormycosis patients. Because it spreads quickly through the blood vessels, this opportunistic illness has an exceptionally high fatality rate, even when vigorous treatment is administered. Nonetheless, it has a high tolerance to antifungal medicines, limiting treatment options. As a result, improved methods for preventing and treating mucormycosis are desperately needed. Hence, this study was aimed at assessing the effect of lupeol, quercetin, and solasodine against mucormycosis based on computational approaches. Methods: The Rhizopus oryzae RNA-dependent RNA polymerase (RdRp) was the target for the design of drugs against the deadly mucormycosis. The three-dimensional structure of the RdRp was modelled with a Swiss model and validated using PROCHECK, VERIFY 3D, and QMEAN. Using the Schrodinger maestro module, a molecular docking study was performed between RdRp and the antimicrobial phytochemicals lupeol, quercetin, and solasodine. A molecular dynamics (MD) simulation study was used to assess the stability and interaction of the RdRp with these phytochemicals. Results: The RdRp protein binds strongly to lupeol (-7.2 kcal/mol), quercetin (-9.1 kcal/mol), and solasodine (-9.6 kcal/mol), according to molecular docking assessment based on the lowest binding energy, confirmation, and bond interaction. Simulations suggest that lupeol, quercetin, and solasodine complexes with RdRp and showed stable confirmation with minimal fluctuation throughout the 200 nanoseconds based on the RMSD and RMSF trajectory assessments. Conclusion: The molecular docking and MD simulation investigation improved our understanding of phytochemical-RdRp interactions. Due to its high affinity for RdRp, solasodine may be a better treatment option for mucormycosis.",
-   "plain_language_summary": null,
+   "plain_language_summary": "What question did this study address? Mucormycosis is a fast-spreading fungal infection with a high death rate and few treatment options. This study asked whether three plant compounds, lupeol, quercetin and solasodine, might block an enzyme of the fungus Rhizopus oryzae. How was it done? This was a computer-only study. The structure of the fungal RNA-dependent RNA polymerase (RdRp) was modelled and checked. Molecular docking estimated how strongly each compound binds to it, and molecular dynamics simulation tested whether the binding is stable. What did it find? Solasodine had the strongest predicted binding (-9.6 kcal/mol), followed by quercetin (-9.1) and lupeol (-7.2). All three complexes stayed stable through a 200 nanosecond simulation. The authors suggest solasodine as the most promising of the three. What are the limits? The enzyme structure was modelled, and the compounds were not tested on the fungus, in animals or in patients. The study does not show that they treat mucormycosis. This summary is based on the published abstract.",
    "full_text_urls": [
     {
      "url": "https://doi.org/10.1016/j.jiph.2022.12.006",
@@ -15642,7 +15642,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/inhibitory-effect-of-lupeol-quercetin-and-solasodine-on-rhizopus-oryzae-a/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "title": "Modulation of oral cancer and periodontitis using chemotherapeutic agents - A narrative review",
@@ -15808,7 +15808,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/advancement-in-therapeutic-strategies-for-immune-mediated-oral-diseases/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "title": "Identification of oral immune disorders- A review and a diagnostic algorithm",
@@ -16040,7 +16040,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/emerging-technologies-and-potential-applications-of-algae-in-dentistry-a/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "title": "Marginal and Internal Gap of Metal Copings Fabricated Using Three Types of Resin Patterns with Subtractive and Additive Technology: An In Vitro Comparison",
@@ -16563,7 +16563,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/resveratrol-and-its-natural-analogues-inhibit-rna-dependant-rna-polymerase-rdrp/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "title": "Evaluation of Micro-Tensile Bond Strength of Fibre Post with Titanium Dioxide Nanoparticles as Fillers in Experimental Dental Composite Resin",
@@ -16911,7 +16911,7 @@
     "europe_pmc": 12
    },
    "abstract": "Background and aim: Hertwig's Εpithelial Root Sheath (HΕRS) has a major function in the developing tooth roots. Earlier research revealed that it undergoes epithelial-mesenchymal transition, a vital process for the morphogenesis and complete development of the tooth and its surrounding periodontium. Few studies have demonstrated the role of HERS in cementogenesis through ΕMΤ. The background of this in-silico system biology approach is to find a hub protein and gene involved in the EMT of HERS that may uncover novel insights in periodontal regenerative drug targets. Materials and methods: The protein and gene list involved in epithelial-mesenchymal transition were obtained from literature sources. The protein interaction was constructed using STRING software and the protein interaction network was analyzed. Molecular docking simulation checks the binding energy and stability of protein-ligand complex. Results: Results revealed the hub gene to be DYRK1A(Hepcidin), and the ligand was identified as isoetharine. SΤRIΝG results showed a confidence cutoff of 0.9 in sensitivity analysis with a condensed protein interaction network. Overall, 98 nodes from 163 nodes of expected edges were found with an average node degree of 11.9. Docking results show binding energy of -4.70, and simulation results show an RMSD value of 5.6 Å at 50 ns. Conclusion: Isoetharine could be a potential drug for periodontal regeneration.",
-   "plain_language_summary": null,
+   "plain_language_summary": "What question did this study address? Hertwig's epithelial root sheath guides the growth of tooth roots. Its cells can change type, a process called epithelial-mesenchymal transition, which helps form the tissues that support the tooth. This study asked which gene is central to that process and could be a drug target for regrowing those tissues. How was it done? This was a computer-only study. Genes and proteins linked to the transition were collected from published research, and their interactions were mapped with STRING. Molecular docking and simulation were then used to test a possible drug against the main target. What did it find? DYRK1A was identified as the hub gene. Isoetharine was identified as a possible drug, with a predicted binding energy of -4.70. The authors suggest isoetharine could be a potential drug for periodontal regeneration. What are the limits? These are computer predictions. The study did not test isoetharine in cells, animals or patients. This summary is based on the published abstract.",
    "full_text_urls": [
     {
      "url": "https://doi.org/10.1016/j.sjbs.2022.03.007",
@@ -16950,7 +16950,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/gene-and-protein-interaction-network-analysis-in-the-epithelial-mesenchymal/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-26"
   },
   {
    "title": "Future Drug Targets in Periodontal Personalised Medicine-A Narrative Review",

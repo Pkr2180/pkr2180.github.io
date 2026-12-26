@@ -175,7 +175,7 @@ dl.bib dt{border:0;padding-bottom:0}dl.bib dd{padding-top:.1rem}.summary{padding
 header.site{position:static}}
 """
 
-NAV = [("/", "Home"), ("/publications/", "Publications"), ("/research/", "Research"),
+NAV = [("/", "Home"), ("/publications/", "Publications"), ("/questions/", "Questions"), ("/research/", "Research"),
        ("/topics/", "Topics"), ("/about/", "About"), ("/contact/", "Contact")]
 
 

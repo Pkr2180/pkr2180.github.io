@@ -701,6 +701,7 @@ Page: https://pkr2180.github.io/publications/potential-inhibition-of-porphyromon
 Artificial Intelligence Models for Diagnosis of Periodontitis Using Non-Invasive Biological Markers: A Systematic Review and Meta-Analysis of Patient-Based Studies
 Authors: Carlos M. Ardila, Anny M. Vivares-Builes, Pradeep Kumar Yadalam
 Published: Medical sciences (Basel, Switzerland) 2025 (Review)
+Question addressed: How accurately can AI diagnose periodontitis from saliva and other non-invasive biomarkers?
 DOI: https://doi.org/10.3390/medsci13030159
 PubMed: 40981157
 Keywords: Saliva, Artificial intelligence, Meta-analysis, Biomarkers, Periodontitis, Systematic review, Diagnostic Accuracy, Machine Learning, periodontitis, artificial intelligence, machine learning, early diagnosis, non-invasive biomarkers, salivary biomarkers, gingival crevicular fluid, immunological markers, oral microbiota, diagnostic accuracy, sensitivity and specificity, Gingival Crevicular Fluid, Humans, Artificial Intelligence
@@ -1634,6 +1635,7 @@ Page: https://pkr2180.github.io/publications/graph-neural-networks-based-predict
 Gradient boosting-based classification of interactome hub genes in periimplantitis with periodontitis - an integrated bioinformatic approach
 Authors: Pradeep Kumar Yadalam, Sarvagya Sharma, Prabhu Manickam Natarajan, Carlos M. Ardila
 Published: Frontiers in oral health 2024 (Journal article)
+Question addressed: Which hub genes do peri-implantitis and periodontitis share?
 DOI: https://doi.org/10.3389/froh.2024.1462845
 PubMed: 39659491
 Keywords: Genes, computational biology, Machine Learning, Gene Regulatory Networks, Peri-implantitis, peri-implantitis, periodontitis, gene co-expression network, gradient boosting, weighted gene co-expression network analysis, differential gene expression, connective tissue growth factor, BMP-7, TPM1, TIMP-1, therapeutic target, inflammation, osteoclastogenesis, angiogenesis, immune response
@@ -1656,9 +1658,11 @@ Page: https://pkr2180.github.io/publications/can-large-language-models-predictin
 Efficacy of the finite element analysis in assessing the effects of light curing on the mechanical properties of direct restorative composites: A systematic review
 Authors: Eliana Pineda‐Vélez, Pradeep Kumar Yadalam, Carlos Martín Ardila
 Published: Journal of clinical and experimental dentistry 2024 (Review)
+Question addressed: How does light curing affect shrinkage and stress in composite restorations?
 DOI: https://doi.org/10.4317/jced.62021
 PubMed: 39670035
 Keywords: light-curing, polymerization shrinkage, contraction stress, microleakage, finite element analysis, composite resin, mechanical properties
+Plain-language summary: What question did this study address? Tooth-coloured fillings shrink as they are hardened with light, which can cause stress and leakage. This review asked how finite element analysis, a computer simulation method, has been used to study the effect of light curing on these fillings. How was it done? This systematic review followed the PRISMA guidelines and assessed the quality of the studies it included. Nine studies met the criteria. What did it find? The studies mainly examined how light curing methods affect shrinkage, contraction stress and microleakage. Most models included properties that change during hardening, such as shrinkage, stiffness (Young's modulus), Poisson ratio and creep. The authors conclude that finite element analysis can give useful insight into how light curing affects the filling. What are the limits? Only nine studies were included. The authors note that the simulations are only as reliable as their input values and assumptions, and need checking against experimental data. This summary is based on the published abstract.
 Abstract: Background: Previous studies have identified the effects of light curing techniques on both shrinkage strain and contraction stress buildup in composite restorations. Finite Element Analysis (FEA) has several advantages over other experimental methods for evaluating the mechanical properties of direct dental resins. The objective of this systematic review is to assess the impact of light curing protocols on the shrinkage behaviors and other mechanical properties of direct restorative composites utilizing FEA. Material and methods: The search methodology adhered to the PRISMA guidelines and utilized prominent scientific databases. This systematic review was structured around a question formulated PICO framework. To estimate the methodological rigor of the included studies, a quality assessment tool was utilized. Results: After the final phase of eligibility evaluation, the systematic review incorporated nine studies. Studies employing FEA primarily aimed to investigate the effects of various light curing protocols on shrinkage behaviors, contraction stress, and microleakage in composite restorations. Most FEA models in these studies incorporated key time-dependent parameters related to composite polymerization, such as shrinkage, Young's modulus, Poisson ratio, and resulting creep. FEA can provide valuable insights into the effects of light curing on the mechanical properties of direct restorative composites, its accuracy, and reliability depend on various factors, including the accuracy of input parameters, modeling assumptions, and validation against experimental data. Conclusions: The findings underscore the importance of considering various factors such as curing protocol, testing method, composite characteristics, and environmental conditions in understanding, and mitigating the adverse effects of polymerization shrinkage in composite restorations. Key words:Finite Element Analyses, Composite Resins, Light Curing of Dental Resins, Polymerization, Materials Testing, Mechanical Tests.
 Page: https://pkr2180.github.io/publications/efficacy-of-the-finite-element-analysis-in-assessing-the-effects-of-light/
 
@@ -1797,9 +1801,11 @@ Page: https://pkr2180.github.io/publications/ai-revolutionizes-cellular-reprogra
 Integrating Artificial Intelligence Into Orthodontic Education and Practice
 Authors: Pradeep Kumar Yadalam, Raghavendra Vamsi Anegundi, Carlos M. Ardila
 Published: International dental journal 2024 (Letter or commentary)
+Question addressed: How can artificial intelligence be used in orthodontic education and practice?
 DOI: https://doi.org/10.1016/j.identj.2024.08.011
 PubMed: 39227239
 Keywords: artificial intelligence, orthodontic education, orthodontic practice
+Plain-language summary: What question does this letter address? Orthodontic treatment can cause side effects such as receding gums and loose teeth. This letter discusses how artificial intelligence could help predict them, and why it should be part of orthodontic training. What does it argue? Multi-modal transformers, models that combine several types of patient data, could improve prediction of gum recession and tooth mobility. Teaching these methods in orthodontic programmes could strengthen clinical skills. Published studies have already used machine learning for orthodontic diagnosis, treatment planning and estimating treatment time. What challenges does it raise? Data quality, computing power and whether models work across different patient groups. Compatibility with clinical software, and tools that are easy for clinicians to use. Ethical and legal safeguards against biased predictions. What are the limits? This is a letter to the editor. It presents an argument based on other published studies and reports no new data. This summary is based on the published letter.
 Page: https://pkr2180.github.io/publications/integrating-artificial-intelligence-into-orthodontic-education-and-practice/
 
 ---
@@ -1904,6 +1910,7 @@ Page: https://pkr2180.github.io/publications/weighted-gene-co-expression-network
 Development, characterization, and biocompatibility and corrosion analyses of a silver-decorated graphene oxide and chitosan surface coating for titanium dental implants: A preliminary report
 Authors: Devika Biju, Parkavi Arumugam, Saranya Kannan, Pradeep kumar yadalam, Vincenzo Ronsivalle, Marco Cicciù, Giuseppe Minervini
 Published: Dental and medical problems 2024 (Journal article)
+Question addressed: Can a graphene oxide, silver and chitosan coating improve titanium dental implants?
 DOI: https://doi.org/10.17219/dmp/187107
 PubMed: 39239710
 Keywords: Chitosan, Quality of life, Silver, Titanium, Graphene, titanium dental implants, graphene oxide, chitosan, silver nanoparticles, antibacterial coatings, osseointegration, corrosion resistance, biocompatibility, surface coating, bone formation, cell attachment, Humans, Graphite, Coated Materials, Biocompatible, Dental Implants, Anti-Bacterial Agents, Microscopy, Electron, Scanning, Materials Testing, Corrosion, Surface Properties
@@ -1937,6 +1944,7 @@ Page: https://pkr2180.github.io/publications/weighted-gene-co-expression-network
 Artificial Intelligence (AI)-Based Detection of Anaemia Using the Clinical Appearance of the Gingiva
 Authors: Shubhangini Chatterjee, Sankari Malaiappan, Pradeep Kumar Yadalam
 Published: Cureus 2024 (Journal article)
+Question addressed: Can AI detect anaemia from photographs of the gums?
 DOI: https://doi.org/10.7759/cureus.62792
 PubMed: 39040750
 Keywords: Artificial intelligence, Anaemia, Gingiva, Dental, Deep Learning, Innovative, Automatic Clinical Diagnosis, anemia detection, gingiva, convolutional neural networks, periodontitis, erythropoietin, logistic regression, naive Bayes, random forest, diagnostic imaging
@@ -2010,9 +2018,11 @@ Page: https://pkr2180.github.io/publications/prediction-of-the-need-for-anticonv
 Graph neural networks-based prediction of drug gene association of P2X receptors in periodontal pain
 Authors: Pradeep Kumar Yadalam, Prabhu Manickam Natarajan, Seyed Ali Mosaddad, Artak Heboyan
 Published: Journal of oral biology and craniofacial research 2024 (Journal article)
+Question addressed: Can graph neural networks predict drug targets for periodontal pain?
 DOI: https://doi.org/10.1016/j.jobcr.2024.04.008
 PubMed: 38680473
 Keywords: Genes, Neural network, Pain, Drug, Periodontal Diseases, Purinergic P2x Receptor Antagonists, P2X receptors, P2X7 receptor, P2X3 receptor, periodontal pain, drug-gene interactions, graph neural networks, hub genes, gene expression networks, dopamine transporter, norepinephrine transporter, FGF1, GRK2, PLA2G2A, dental pain, analgesic targets, pulpitis
+Plain-language summary: What question did this study address? P2X receptors, especially P2X3 and P2X7, help carry pain signals in teeth and gums. This study asked whether a graph neural network can predict which drugs and genes are linked through these receptors. How was it done? The study used 921 drug-gene interactions involving P2X receptors from the Probes & Drugs database to train and test a graph neural network. Cytoscape and CytoHubba were used to find highly connected "hub" genes. What did it find? The central hub genes were SLC6A3, SLC6A2, FGF1, GRK2 and PLA2G2A. The model predicted drug-gene links with 65% accuracy. What are the limits? The authors describe the model's predictive power as suboptimal and say it needs further refinement. The results are computational and were not tested in the laboratory or in patients. This summary is based on the published abstract.
 Abstract: The P2X7 receptor, a member of the P2X receptor family, plays a crucial role in various physiological processes, particularly pain perception. Its expression across immune, neuronal, and glial cells facilitates the release of pro-inflammatory molecules, thereby influencing pain development and maintenance, as evidenced by its association with pulpitis in rats. Notably, P2X receptors such as P2X3 and P2X7 are pivotal in dental pain pathways, making them promising targets for novel analgesic interventions. Leveraging graph neural networks (GNNs) presents an innovative approach to model graph data, aiding in the identification of drug targets and prediction of their efficacy, complementing advancements in genomics and proteomics for therapeutic development. In this study, 921 drug-gene interactions involving P2X receptors were accessed through https://www.probes-drugs.org/. These interactions underwent meticulous annotation, preprocessing, and subsequent utilization to train and assess GNNs. Furthermore, leveraging Cytoscape, the CytoHubba plugin, and other bioinformatics tools, gene expression networks were constructed to pinpoint hub genes within these interactions. Through analysis, SLC6A3, SLC6A2, FGF1, GRK2, and PLA2G2A were identified as central hub genes within the context of P2X receptor-mediated drug-gene interactions. Despite achieving a 65 percent accuracy rate, the GNN model demonstrated suboptimal predictive power for gene-drug interactions associated with oral pain. Hence, further refinements and enhancements are imperative to unlock its full potential in elucidating and targeting pathways underlying oral pain mechanisms.
 Page: https://pkr2180.github.io/publications/graph-neural-networks-based-prediction-of-drug-gene-association-of-p2x/
 
@@ -2021,6 +2031,7 @@ Page: https://pkr2180.github.io/publications/graph-neural-networks-based-predict
 Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis
 Authors: Pradeep kumar yadalam, Deepavalli Arumuganainar, Vincenzo Ronsivalle, Marco Di Blasio, Almir Badnjevic, Maria Maddalena Marrapodi, Gabriele Cervino, Giuseppe Minervini
 Published: BMC oral health 2024 (Journal article)
+Question addressed: Which genes link type 2 diabetes, dyslipidemia and periodontitis?
 DOI: https://doi.org/10.1186/s12903-024-04041-y
 PubMed: 38532421
 Keywords: Bioinformatics, Inflammation, Immunity, Type 2 diabetes mellitus, Peripheral blood mononuclear cells, Dyslipidemia, Chronic periodontitis, Hub Gene, type 2 diabetes, dyslipidemia, chronic periodontitis, peripheral blood mononuclear cells, gene expression, biomarkers, chronic inflammation, Leukocytes, Mononuclear, Humans, Diabetes Mellitus, Type 2, Gene Expression Profiling, Computational Biology, Algorithms, Dyslipidemias, Chronic Periodontitis
@@ -2166,9 +2177,11 @@ Page: https://pkr2180.github.io/publications/machine-learning-in-the-detection-o
 Evaluating the effect of poly (amidoamine) treated bioactive glass nanoparticle incorporated in universal adhesive on bonding to artificially induced caries affected dentin
 Authors: Akhil C. Rao, Vijay Venkatesh Kondas, Vidyashree Nandini, Ravi Kirana, Pradeep Kumar Yadalam, Rajalakshmanan Eswaramoorthy
 Published: BMC oral health 2023 (Journal article)
+Question addressed: Can PAMAM-loaded bioactive glass improve bonding to caries-affected dentin?
 DOI: https://doi.org/10.1186/s12903-023-03536-4
 PubMed: 37898802
 Keywords: Caries-affected Dentin, PAMAM dendrimer, Universal Adhesive, Pamam-loaded Bioactive Glass Nanoparticles, Remineralizing Demineralized Dentin, PAMAM dendrimers, mesoporous bioactive glass nanoparticles, universal adhesive, dentin bonding, microtensile bond strength, remineralization, dentin demineralization, adhesive rheology, degree of conversion, Vickers hardness, stimulated saliva, Dentin, Humans, Dental Caries, Resin Cements, Dental Cements, Materials Testing, Dental Bonding, Dental Caries Susceptibility, Tensile Strength, Nanoparticles
+Plain-language summary: What question did this study address? Dental adhesives bond less well to dentin damaged by decay. This study asked whether adding bioactive glass nanoparticles loaded with PAMAM, a branched polymer, helps the dentin regain minerals and bond more strongly. How was it done? The nanoparticles were added to a commercial universal adhesive at 0.2, 0.5, 1 and 2% by weight. The two mixtures that behaved most like the original adhesive, 0.2% and 0.5%, were tested on dentin with artificially induced decay. Hardness and bond strength were measured at 1, 3 and 6 months. What did it find? After 6 months, the 0.2% group showed increased bond strength (p < 0.05). After 6 months, the 0.5% group showed increased hardness, a sign of mineral gain (p < 0.05). Higher amounts of nanoparticles made the adhesive thicker and more likely to settle. What are the limits? This was a laboratory study using artificially induced decay and 6 months of storage. The adhesive was not tested in patients. This summary is based on the published abstract.
 Abstract: Background: The purpose of this study was to evaluate remineralisation and its effect on microtensile bond-strength of artificially induced caries affected dentin (CAD) when treated with a commercial universal adhesive modified with poly(amidoamine) dendrimer (PAMAM) loaded mesoporous bioactive glass nanoparticles (A-PMBG). Material and methods: Mesoporous bioactive glass nanoparticles (MBG) were synthesised using sol-gel process, where PAMAM was loaded (P-MBG) and added to commercial adhesive at different weight percentages (0.2, 0.5, 1 and 2 wt%). First, rheological properties of commercial and modified adhesives were evaluated. The effect of remineralization/hardness and microtensile bond-strength (MTBs) of those samples that mimicked the rheological properties of commercial adhesives were evaluated using Vickers hardness tester and universal testing machine respectively. Scanning-Electron microscope was used to visualize failed samples of MTBs and remineralization samples. Both evaluations were carried out at 1-,3 and 6-month intervals, samples being stored in stimulated salivary fluid during each time interval. Results: Addition of nanoparticles altered the rheological properties. With increase in the weight percentage of nanoparticles in commercial adhesive, there was significant increase in degree of conversion, viscosity and sedimentation rate (p < 0.05). The 0.2 and 0.5 wgt% groups closely mimicked the properties of commercial adhesive and were evaluated for remineralization and MTBs. After 6 months, 0.2wgt% group showed increased MTBs (p < 0.05) and 0.5wgt% group increased remineralization/hardness (p < 0.05). Conclusion: The complex of PAMAM-MBG-Universal adhesive can remineralize the demineralised CAD thereby improving its bond-strength when evaluated for up to 6-months.
 Page: https://pkr2180.github.io/publications/evaluating-the-effect-of-poly-amidoamine-treated-bioactive-glass-nanoparticle/
 
@@ -2198,6 +2211,7 @@ Page: https://pkr2180.github.io/publications/success-rate-of-immediately-loaded-
 CRISPR-Cas-Based Adaptive Immunity Mediates Phage Resistance in Periodontal Red Complex Pathogens
 Authors: Pradeep Kumar Yadalam, Deepavalli Arumuganainar, Raghavendra Vamsi Anegundi, Deepti Shrivastava, Sultan Abdulkareem Ali Alftaikhah, Haifa Ali Almutairi, Muhanad Ali Alobaida, Abdullah Ahmed Alkaberi, Kumar Chandan Srivastava
 Published: Microorganisms 2023 (Journal article)
+Question addressed: Do periodontal red complex bacteria use CRISPR-Cas to resist phages?
 DOI: https://doi.org/10.3390/microorganisms11082060
 PubMed: 37630620
 Keywords: periodontal disease, Dysbiosis, Crispr, Periodonitis, Red Complex Bacteria, CRISPR-Cas, bacterial adaptive immunity, phage resistance, Treponema denticola, chronic periodontitis, phage inhibition, subgingival bacteria, oral dysbiosis
@@ -2251,9 +2265,11 @@ Page: https://pkr2180.github.io/publications/designing-novel-multi-epitope-vacci
 Inhibitory effect of lupeol, quercetin, and solasodine on Rhizopus oryzae: A molecular docking and dynamic simulation study
 Authors: Deepavalli Arumuganainar, Pradeep Kumar Yadalam, Khalid J. Alzahrani, Khalaf F. Alsharif, Fuad M. Alzahrani, Saleh Alshammeri, Sheik S.S.J. Ahmed, Thilla Sekar Vinothkumar, Hosam Ali Baeshen, Shankargouda Patil
 Published: Journal of infection and public health 2023 (Journal article)
+Question addressed: Can lupeol, quercetin or solasodine inhibit the fungus that causes mucormycosis?
 DOI: https://doi.org/10.1016/j.jiph.2022.12.006
 PubMed: 36512968
 Keywords: Quercetin, Rhizopus oryzae, lupeol, Mucormycosis, Solasodine, mucormycosis, quercetin, solasodine, RNA-dependent RNA polymerase, drug-target binding, protein-ligand interactions, molecular dynamics simulation, molecular docking, Humans, Rhizopus, Solanaceous Alkaloids, Molecular Docking Simulation, RNA-Dependent RNA Polymerase, Lupanes
+Plain-language summary: What question did this study address? Mucormycosis is a fast-spreading fungal infection with a high death rate and few treatment options. This study asked whether three plant compounds, lupeol, quercetin and solasodine, might block an enzyme of the fungus Rhizopus oryzae. How was it done? This was a computer-only study. The structure of the fungal RNA-dependent RNA polymerase (RdRp) was modelled and checked. Molecular docking estimated how strongly each compound binds to it, and molecular dynamics simulation tested whether the binding is stable. What did it find? Solasodine had the strongest predicted binding (-9.6 kcal/mol), followed by quercetin (-9.1) and lupeol (-7.2). All three complexes stayed stable through a 200 nanosecond simulation. The authors suggest solasodine as the most promising of the three. What are the limits? The enzyme structure was modelled, and the compounds were not tested on the fungus, in animals or in patients. The study does not show that they treat mucormycosis. This summary is based on the published abstract.
 Abstract: Background: Mucormycosis is an infection caused by fungi belonging to the order Mucorales. Rhizopus oryzae is one of the most prevalent organisms identified in mucormycosis patients. Because it spreads quickly through the blood vessels, this opportunistic illness has an exceptionally high fatality rate, even when vigorous treatment is administered. Nonetheless, it has a high tolerance to antifungal medicines, limiting treatment options. As a result, improved methods for preventing and treating mucormycosis are desperately needed. Hence, this study was aimed at assessing the effect of lupeol, quercetin, and solasodine against mucormycosis based on computational approaches. Methods: The Rhizopus oryzae RNA-dependent RNA polymerase (RdRp) was the target for the design of drugs against the deadly mucormycosis. The three-dimensional structure of the RdRp was modelled with a Swiss model and validated using PROCHECK, VERIFY 3D, and QMEAN. Using the Schrodinger maestro module, a molecular docking study was performed between RdRp and the antimicrobial phytochemicals lupeol, quercetin, and solasodine. A molecular dynamics (MD) simulation study was used to assess the stability and interaction of the RdRp with these phytochemicals. Results: The RdRp protein binds strongly to lupeol (-7.2 kcal/mol), quercetin (-9.1 kcal/mol), and solasodine (-9.6 kcal/mol), according to molecular docking assessment based on the lowest binding energy, confirmation, and bond interaction. Simulations suggest that lupeol, quercetin, and solasodine complexes with RdRp and showed stable confirmation with minimal fluctuation throughout the 200 nanoseconds based on the RMSD and RMSF trajectory assessments. Conclusion: The molecular docking and MD simulation investigation improved our understanding of phytochemical-RdRp interactions. Due to its high affinity for RdRp, solasodine may be a better treatment option for mucormycosis.
 Page: https://pkr2180.github.io/publications/inhibitory-effect-of-lupeol-quercetin-and-solasodine-on-rhizopus-oryzae-a/
 
@@ -2272,6 +2288,7 @@ Page: https://pkr2180.github.io/publications/modulation-of-oral-cancer-and-perio
 Advancement in therapeutic strategies for immune-mediated oral diseases
 Authors: Shankargouda Patil, Shazia mustaq, Jagadish Hosmani, Zafar Ali Khan, Pradeep Kumar Yadalam, Zeeshan Heera Ahmed, Shilpa Bhandi, Kamran Habib Awan
 Published: Disease-a-month : DM 2023 (Review)
+Question addressed: What are the treatment options for immune-mediated oral diseases such as oral lichen planus?
 DOI: https://doi.org/10.1016/j.disamonth.2022.101352
 PubMed: 35339251
 Keywords: Laser therapy, Corticosteroids, Lichen Planus, Topical Calcineurin Inhibitors, Neutraceuticals, Immune-mediated Diseases, oral lichen planus, pemphigus vulgaris, topical calcineurin inhibitors, tacrolimus, pimecrolimus, biologic agents, monoclonal antibodies, cytokines, nutraceuticals, Aloe vera, curcumin, honey, photodynamic therapy, low-level laser therapy, kinase inhibitors, mesenchymal stem cells, RNA interference, immunosuppressive therapy, Humans, Mouth Diseases, Lichen Planus, Oral, Adrenal Cortex Hormones, Administration, Topical, Laser Therapy, Calcineurin Inhibitors
@@ -2302,6 +2319,7 @@ Page: https://pkr2180.github.io/publications/oral-immune-mediated-disorders-with
 Emerging technologies and potential applications of algae in dentistry - A critical review
 Authors: Arthi Balasubramaniam, Meignana Arumugham I, Senthil Nathan P, MP Santhosh Kumar, K. Murugesan, Selvakumar Dharmaraj, Lakshmi Thangavelu, Pradeep Kumar Yadalam, Ramya Ramadoss, Veeramuthu Ashokkumar
 Published: Journal of biotechnology 2022 (Review)
+Question addressed: How can algae be used in dentistry?
 DOI: https://doi.org/10.1016/j.jbiotec.2022.09.021
 PubMed: 36195207
 Keywords: Algae, Anti-inflammatory agents, Periodontitis, Dentistry, Impression Materials, algae, microalgae, seaweed, dentistry, cyanobacteria, Spirulina, Chlorella, antibacterial activity, antifungal activity, antioxidant activity, periodontitis, inflammatory cytokines, drug delivery systems, dental impression materials, toothpaste, mouthwash, oral care products, algal biomass, secondary metabolites
@@ -2343,6 +2361,7 @@ Page: https://pkr2180.github.io/publications/management-of-oral-lesions-followin
 Periodontal Treatment for Chronic Periodontitis With Rheumatoid Arthritis
 Authors: Sivasankari Thilagar, Ramakrishnan Theyagarajan, Maryam H. Mugri, Hammam Ahmed Bahammam, Sarah Ahmed Bahammam, Maha A. Bahammam, Pradeep Kumar Yadalam, A. Thirumal Raj, Shilpa Bhandi, Shankargouda Patil
 Published: International dental journal 2022 (Journal article)
+Question addressed: Does periodontal treatment improve rheumatoid arthritis?
 DOI: https://doi.org/10.1016/j.identj.2022.04.008
 PubMed: 35810012
 Keywords: Rheumatoid arthritis, Chronic periodontitis, Rheumatoid Factor, C-reactive Proteins, Nonsurgical Periodontal Debridement, Acpa Proteins, chronic periodontitis, rheumatoid arthritis, non-surgical periodontal therapy, subgingival scaling and root planing, anti-citrullinated protein antibodies, rheumatoid factor, C-reactive protein, DAS28, periodontal inflammation, clinical attachment loss, probing depth, Humans, Arthritis, Rheumatoid, C-Reactive Protein, Dental Scaling, Chronic Periodontitis
@@ -2355,6 +2374,7 @@ Page: https://pkr2180.github.io/publications/periodontal-treatment-for-chronic-p
 Evaluating the Effect of Tideglusib-Loaded Bioactive Glass Nanoparticles as a Potential Dentine Regenerative Material
 Authors: Akhil C. Rao, K. Vijay Venkatesh, Vidyashree Nandini, Dhanasekaran Sihivahanan, Ahmed Alamoudi, Hammam Ahmed Bahammam, Sarah Ahmed Bahammam, Bassam Zidane, Maha A. Bahammam, Hitesh Chohan, Nassreen H. Albar, Pradeep Kumar Yadalam, Shankargouda Patil
 Published: Materials (Basel, Switzerland) 2022 (Journal article)
+Question addressed: Can tideglusib-loaded bioactive glass nanoparticles help regenerate dentine?
 DOI: https://doi.org/10.3390/ma15134567
 PubMed: 35806692
 Keywords: Dentine Regeneration, Tricalcium Silicate-based Cement, Tideglusib-bgnps, tideglusib, bioactive glass nanoparticles, pulp capping, dentin regeneration, calcium silicate cements, Biodentine, dental pulp stem cells, wound healing, cell proliferation, cell migration, cytotoxicity, pulp therapy
@@ -2367,6 +2387,7 @@ Page: https://pkr2180.github.io/publications/evaluating-the-effect-of-tideglusib
 Resveratrol and Its Natural Analogues Inhibit RNA Dependant RNA Polymerase (RdRp) of Rhizopus oryzae in Mucormycosis through Computational Investigations
 Authors: Ismail Celik, Mithun Rudrapal, Pradeep Kumar Yadalam, Sampath Chinnam, Thodur Madapusi Balaji, Saranya Varadarajan, Johra Khan, Shankargouda Patil, Sanjay G. Walode, Dhiraj V. Panke
 Published: Polycyclic Aromatic Compounds 2022 (Journal article)
+Question addressed: Can resveratrol and related compounds inhibit Rhizopus oryzae in mucormycosis?
 DOI: https://doi.org/10.1080/10406638.2022.2091618
 Keywords: resveratrol, piceatannol, RNA-dependent RNA polymerase, Rhizopus oryzae, mucormycosis, antifungal agents, homology modeling, molecular docking, molecular dynamics simulation, MM-PBSA binding free energy, density functional theory, drug-likeness prediction
 Page: https://pkr2180.github.io/publications/resveratrol-and-its-natural-analogues-inhibit-rna-dependant-rna-polymerase-rdrp/
@@ -2387,6 +2408,7 @@ Page: https://pkr2180.github.io/publications/evaluation-of-micro-tensile-bond-st
 Gene Interaction Network Analysis Reveals IFI44L as a Drug Target in Rheumatoid Arthritis and Periodontitis
 Authors: Pradeep Kumar Yadalam, Thilagar Sivasankari, Santhiya Rengaraj, Maryam H. Mugri, Mohammed Sayed, Samar Saeed Khan, Mona Awad Kamil, Shilpa Bhandi, A. Thirumal Raj, Shankargouda Patil, Artak Heboyan
 Published: Molecules (Basel, Switzerland) 2022 (Journal article)
+Question addressed: Is there a shared drug target for rheumatoid arthritis and periodontitis?
 DOI: https://doi.org/10.3390/molecules27092749
 PubMed: 35566100
 Keywords: Rheumatoid arthritis, Drug target, Molecular docking, Periodontitis, Vemurafenib, IFI44L, rheumatoid arthritis, periodontitis, gene interaction networks, vemurafenib, drug target identification, anti-inflammatory agents, protein-ligand binding, molecular docking, molecular dynamics simulation, GeneMANIA, differentially expressed genes, Humans, Arthritis, Rheumatoid, Gene Expression Profiling, Computational Biology, Gene Regulatory Networks, Protein Interaction Maps, Molecular Docking Simulation
@@ -2410,9 +2432,11 @@ Page: https://pkr2180.github.io/publications/subepithelial-hyalinisation-predict
 Gene and protein interaction network analysis in the epithelial-mesenchymal transition of Hertwig's Epithelial Root Sheath reveals periodontal regenerative drug targets - An in silico study
 Authors: Pradeep Kumar Yadalam, Indhu Krishnamurthi, R. Srimathi, Khalid J. Alzahrani, Maryam H. Mugri, Mohammed Sayed, Khalid H. Almadi, Mazen F. Alkahtany, Mohammad Almagbol, Shilpa Bhandi, Hosam Ali Baeshen, A. Thirumal Raj, Shankargouda Patil
 Published: Saudi journal of biological sciences 2022 (Journal article)
+Question addressed: Which genes in Hertwig's epithelial root sheath could be targets for periodontal regeneration?
 DOI: https://doi.org/10.1016/j.sjbs.2022.03.007
 PubMed: 35844389
 Keywords: Hepcidin, In silico, Dyrk1a, Pdb, Protein Data Bank, Epithelial−mesenchymal Transition, Rmsd, Root Mean Square Deviation, Emt, Epithelial Mesenchymal Transition, Ppi, Protein-protein Interaction, Md, Molecular Dynamic, Dyrk1a, Dual-specificity Tyrosine-phosphorylation-regulated Kinase 1A, Hers, Hertwig’s Εpithelial Root Sheath (Hεrs), Snail, Zinc-finger E-box-binding (Zeb), Pdl, Periodontal Ligament, Hertwig’S Epithelial Root Sheath (Hers), Hertwig's epithelial root sheath, epithelial-mesenchymal transition, periodontal regeneration, therapeutic target, hub genes, protein-protein interaction network, DYRK1A, isoetharine, cementogenesis, tooth root development, protein-ligand docking
+Plain-language summary: What question did this study address? Hertwig's epithelial root sheath guides the growth of tooth roots. Its cells can change type, a process called epithelial-mesenchymal transition, which helps form the tissues that support the tooth. This study asked which gene is central to that process and could be a drug target for regrowing those tissues. How was it done? This was a computer-only study. Genes and proteins linked to the transition were collected from published research, and their interactions were mapped with STRING. Molecular docking and simulation were then used to test a possible drug against the main target. What did it find? DYRK1A was identified as the hub gene. Isoetharine was identified as a possible drug, with a predicted binding energy of -4.70. The authors suggest isoetharine could be a potential drug for periodontal regeneration. What are the limits? These are computer predictions. The study did not test isoetharine in cells, animals or patients. This summary is based on the published abstract.
 Abstract: Background and aim: Hertwig's Εpithelial Root Sheath (HΕRS) has a major function in the developing tooth roots. Earlier research revealed that it undergoes epithelial-mesenchymal transition, a vital process for the morphogenesis and complete development of the tooth and its surrounding periodontium. Few studies have demonstrated the role of HERS in cementogenesis through ΕMΤ. The background of this in-silico system biology approach is to find a hub protein and gene involved in the EMT of HERS that may uncover novel insights in periodontal regenerative drug targets. Materials and methods: The protein and gene list involved in epithelial-mesenchymal transition were obtained from literature sources. The protein interaction was constructed using STRING software and the protein interaction network was analyzed. Molecular docking simulation checks the binding energy and stability of protein-ligand complex. Results: Results revealed the hub gene to be DYRK1A(Hepcidin), and the ligand was identified as isoetharine. SΤRIΝG results showed a confidence cutoff of 0.9 in sensitivity analysis with a condensed protein interaction network. Overall, 98 nodes from 163 nodes of expected edges were found with an average node degree of 11.9. Docking results show binding energy of -4.70, and simulation results show an RMSD value of 5.6 Å at 50 ns. Conclusion: Isoetharine could be a potential drug for periodontal regeneration.
 Page: https://pkr2180.github.io/publications/gene-and-protein-interaction-network-analysis-in-the-epithelial-mesenchymal/
 
@@ -2421,6 +2445,7 @@ Page: https://pkr2180.github.io/publications/gene-and-protein-interaction-networ
 Future Drug Targets in Periodontal Personalised Medicine-A Narrative Review
 Authors: Pradeep Kumar Yadalam, V. Kalaivani, Hammam Ibrahim Fageeh, Wael Ibraheem, Manea Musa. Al-Ahmari, Samar Saeed Khan, Zeeshan Heera Ahmed, Hesham H. Abdulkarim, Hosam Ali Baeshen, Thodur Madapusi Balaji, Shilpa Bhandi, A. Thirumal Raj, Shankargouda Patil
 Published: Journal of personalized medicine 2022 (Review)
+Question addressed: What are the future drug targets for personalised periodontal treatment?
 DOI: https://doi.org/10.3390/jpm12030371
 PubMed: 35330371
 Keywords: Gene therapy, Vaccines, Proteomics, drug targets, Nanotechnology, Periodontal Diseases, Personalized Medicine, Host Modulation, periodontal disease, periodontitis, therapeutic target, personalized medicine, host-pathogen interaction, subgingival plaque, microbial signaling, tissue engineering, periodontal vaccine, nanotechnology, proteomics, omics, inflammation, tooth loss
@@ -2444,6 +2469,7 @@ Page: https://pkr2180.github.io/publications/assessing-the-therapeutic-potential
 Machine Learning Predicts Patient Tangible Outcomes After Dental Implant Surgery
 Authors: Pradeep Kumar Yadalam, Smith Sodhan Trivedi, Indhu Krishnamurthi, Raghavendra Vamsi Anegundi, Asok Mathew, Maher Al Shayeb, Jayaraj Kodangattil Narayanan, Mohamed A. Jaber, R. Rajkumar
 Published: IEEE Access 2022 (Journal article)
+Question addressed: Can machine learning predict pain after dental implant surgery?
 DOI: https://doi.org/10.1109/access.2022.3228793
 Keywords: dental implants, postoperative pain, pain prediction, multiple linear regression, patient outcomes, operating techniques, age and sex effects, clinical decision support
 Plain-language summary: What question did this study address? Can pain and discomfort after dental implant surgery be predicted for an individual patient? How was it done? A multiple linear regression model related eight factors, including age, sex and operating technique, to pain after implant surgery. It was trained on 825 cases and validated on 207. A further 45 samples were used as controls to check its accuracy. What did it find? The model predicted pain after surgery with 89.6% accuracy. Its root mean squared error was 0.108 on normalised data. What are the limits? The abstract describes the model as a prototype and does not report testing at other clinics. This summary is based on the published abstract.
