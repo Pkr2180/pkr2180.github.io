@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "author": {
   "name": "Pradeep Kumar Yadalam",
   "orcid": "0000-0002-6653-4123",
@@ -13,7 +13,7 @@
   "PubMed",
   "Web of Science (export)"
  ],
- "count": 248,
+ "count": 258,
  "publications": [
   {
    "title": "Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis",
@@ -819,31 +819,51 @@
    "doi_url": "https://doi.org/10.7860/jcdr/2026/87370.23733",
    "pmid": null,
    "pmcid": null,
-   "volume": "",
-   "issue": "",
+   "volume": "20",
+   "issue": "7",
    "pages": "",
    "keywords": [],
    "mesh_terms": [],
-   "openalex_topics": [],
-   "open_access": false,
-   "license": null,
+   "openalex_topics": [
+    "periodontal prognosis",
+    "periodontal treatment",
+    "early clinical response",
+    "Cox proportional hazards model",
+    "clinical attachment level",
+    "probing depth",
+    "occlusal trauma",
+    "tooth mobility",
+    "plaque",
+    "risk stratification",
+    "personalized treatment planning"
+   ],
+   "open_access": true,
+   "license": "CC BY-NC-ND",
    "cited_by": {
-    "openalex": null,
+    "openalex": 0,
     "europe_pmc": null
    },
-   "abstract": null,
+   "abstract": "Introduction: Accurate long-term prognosis of individual teeth is crucial for periodontal treatment planning. However, risk assessments mainly rely on baseline characteristics and overlook disease behaviour changes after therapy. Recent evidence indicates early clinical response better predicts tooth loss than initial severity, but few models incorporate this. Most tools depend on baseline data, making prognosis after therapy difficult. Aim: To develop and validate a Tooth-Level Survival Model (TSF-Net) predicting five-year extraction risk using one-year post-treatment clinical data response. Materials and Methods: This retrospective cohort study was conducted at Department of Periodontology, Saveetha Dental College, Saveetha Institute of Medical and Technical Sciences (SIMATS), Saveetha University, Chennai, Tamil Nadu, India, from September 2025 to December 2025. The study used electronic records at a dental institution, analysing 2,432 teeth from 120 patients treated for up to five years. It examined one-year changes in Clinical Attachment Level (CAL), Pocket Depth (PD), mobility, plaque and occlusal trauma as predictors. Survival analysis employed an elastic-net penalised Cox model with internal splits. Analyses were performed in R and Python; p<0.05 was significant. The study adhered to Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis (TRIPOD), Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) and Prediction model Risk Of Bias ASsessment Tool (PROBAST) guidelines. Results: During follow-up, 571 teeth (23.5%) were extracted; the model achieved a test concordance index of 0.71, with occlusal trauma {Hazard Ratios (HR) ≈2.0}, unfavourable CAL response (HR ≈1.55) and PD response (HR ≈1.31) as significant predictors; risk stratification showed five-year extraction rates of 1.5%, 22.3% and 40.0% across low-, moderate- and highrisk groups (log-rank p<0.001). Conclusion: The TSF-Net provides an interpretable, responsedriven tooth-level survival prediction framework that enhances dynamic periodontal prognosis and supports individualised clinical decision-making.",
    "plain_language_summary": null,
-   "full_text_urls": [],
+   "full_text_urls": [
+    {
+     "url": "https://doi.org/10.7860/jcdr/2026/87370.23733",
+     "style": "html",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
    "themes": [
     "periodontal-ai",
     "machine-learning-methods"
    ],
    "indexed_in": [
     "Crossref",
+    "OpenAlex",
     "Web of Science"
    ],
    "page_url": "https://pkr2180.github.io/publications/early-response-driven-tooth-survival-prognostication-after-periodontal-therapy/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-27"
   },
   {
    "title": "Comparative Analysis of Graph Attention and Graph Convolutional Networks for Predicting Candidate SNP-miRNA-DrugInteractions in Integrated Regulatory Datasets",
@@ -1129,30 +1149,52 @@
    "doi_url": "https://doi.org/10.7860/jcdr/2026/86113.23396",
    "pmid": null,
    "pmcid": null,
-   "volume": "",
-   "issue": "",
+   "volume": "20",
+   "issue": "5",
    "pages": "",
    "keywords": [],
    "mesh_terms": [],
-   "openalex_topics": [],
-   "open_access": false,
-   "license": null,
+   "openalex_topics": [
+    "periodontitis",
+    "periodontal disease progression",
+    "alveolar bone loss",
+    "agent-based modeling",
+    "digital twin",
+    "synthetic patient data",
+    "periodontal inflammation",
+    "periodontal risk factors",
+    "disease severity classification",
+    "bone loss prediction",
+    "lesion segmentation",
+    "computer simulation"
+   ],
+   "open_access": true,
+   "license": "CC BY-NC-ND",
    "cited_by": {
-    "openalex": null,
+    "openalex": 0,
     "europe_pmc": null
    },
-   "abstract": null,
+   "abstract": "Introduction: Periodontitis is a chronic inflammatory disease that leads to irreversible damage to the gums, periodontal ligament, and alveolar bone. Its progression is driven by a complex interaction of microbial imbalance, host immune responses, and patient-specific risk factors like smoking and diabetes. Digital Twin (DT) technology- virtual models that mimic anatomical and physiological behaviours- has shown promise in orthodontics and implantology, but its use in periodontal disease remains unexplored. Hereby, authors introduce an agent-based, multimodal periodontal disease simulator that generates synthetic patient groups, models inflammation and bone loss over time, and produces synthetic radiographic images. Aim: To develop and evaluate an agent-based, multimodal in-silico simulator to model periodontal disease progression by simulating inflammatory dynamics, alveolar bone loss, and synthetic radiographic features, and to assess the performance of machine learning models trained on the generated data. Materials and Methods: Three interacting agents were created: Data agent generated a cohort of 600 patients with demographic data, risk factors, and baseline imaging. The computational simulation used synthetic data and agentbased modeling without involving human participants, clinical facilities, or time-bound data collection, so Institutional location and study duration are not applicable. Inflammation agent simulated month-by-month inflammatory trajectories based on risk factors and graph-based neighbour interactions, and bone loss agent translated inflammation into bone loss scores and updated lesion masks. Results: Machine learning models trained on this synthetic data achieved high accuracy in classifying severity {accuracy ≈ 0.98, macro F1≈0.97, Receiver Operation Characteristic-Area Under Curve (ROC-AUC)≈0.997}, although continuous bone loss regression performed poorly (R²≈0.10). Simple adaptive thresholding for lesion segmentation yielded moderate mean Intersection over Union (IoU) (≈ approximately 0.67) and Dice (≈approximately 0.75) scores. An ablation study of the network indicated that even small interactions among neighbours increased average bone loss, suggesting population-level effects. Statistical evaluation employed a Random Forest classifier and regressor for severity classification and bone loss prediction, with segmentation assessed via IoU, dice, precision, and recall. Conclusion: Although the dataset is synthetic and not validated, this work demonstrates the potential of combining agent-based modeling, graph theory, synthetic imaging, and machine learning to explore the dynamics of periodontal disease.",
    "plain_language_summary": null,
-   "full_text_urls": [],
+   "full_text_urls": [
+    {
+     "url": "https://doi.org/10.7860/jcdr/2026/86113.23396",
+     "style": "html",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
    "themes": [
-    "periodontal-ai"
+    "periodontal-ai",
+    "molecular-modelling"
    ],
    "indexed_in": [
     "Crossref",
+    "OpenAlex",
     "Web of Science"
    ],
    "page_url": "https://pkr2180.github.io/publications/agent-based-multimodal-periodontal-disease-simulator-an-in-silico-study-of-bone/",
-   "updated": "2026-12-24"
+   "updated": "2026-12-27"
   },
   {
    "title": "Explainable Artificial Intelligence-based Graph Variational Autoencoders for Drug–Gene Association in the Wnt Pathway Related to Bone Formation",
@@ -1411,6 +1453,61 @@
    "updated": "2026-12-24"
   },
   {
+   "title": "Simulated Machine Learning Framework for Predicting Periodontal Bone Loss Using Clinical and Biomarker Data",
+   "authors": [
+    "Debleena Biswas",
+    "Pradeep Kumar Yadalam",
+    "Swarnambiga Ayyachamy"
+   ],
+   "journal": "2026 12th International Conference on Communication and Signal Processing (ICCSP)",
+   "year": "2026",
+   "publication_date": "2026-04-20",
+   "type": "Conference paper",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": "10.1109/iccsp68173.2026.11539574",
+   "doi_url": "https://doi.org/10.1109/iccsp68173.2026.11539574",
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "766-771",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "periodontitis",
+    "alveolar bone loss",
+    "periodontal biomarkers",
+    "clinical risk factors",
+    "gradient boosting decision tree",
+    "logistic regression",
+    "discrimination and calibration",
+    "decision curve analysis",
+    "periodontal diagnosis",
+    "clinical trial design"
+   ],
+   "open_access": false,
+   "license": null,
+   "cited_by": {
+    "openalex": 0,
+    "europe_pmc": null
+   },
+   "abstract": null,
+   "plain_language_summary": null,
+   "full_text_urls": [],
+   "themes": [
+    "periodontal-ai",
+    "machine-learning-methods",
+    "molecular-modelling"
+   ],
+   "indexed_in": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/simulated-machine-learning-framework-for-predicting-periodontal-bone-loss-using/",
+   "updated": "2026-12-27"
+  },
+  {
    "title": "Keras Slim ResNet-Based Prediction of Furcation Management Recommendations Among Dentists",
    "authors": [
     "Pradeep Kumar Yadalam",
@@ -1487,6 +1584,62 @@
    ],
    "page_url": "https://pkr2180.github.io/publications/keras-slim-resnet-based-prediction-of-furcation-management-recommendations/",
    "updated": "2026-12-24"
+  },
+  {
+   "title": "Interpretable Logistic Modeling of Multi-Agent Cytotoxicity in Gingival Cells: A Mechanistic-Computational Framework for Periodontal Survival Prediction",
+   "authors": [
+    "Deeksha Chaudhary",
+    "Pradeep Kumar Yadalam",
+    "Ebenezer Mani",
+    "Swarnambiga Ayyachamy",
+    "Sharlyn S"
+   ],
+   "journal": "2026 12th International Conference on Communication and Signal Processing (ICCSP)",
+   "year": "2026",
+   "publication_date": "2026-04-20",
+   "type": "Conference paper",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": "10.1109/iccsp68173.2026.11539533",
+   "doi_url": "https://doi.org/10.1109/iccsp68173.2026.11539533",
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "825-829",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "gingival fibroblasts",
+    "Porphyromonas gingivalis",
+    "lipopolysaccharide",
+    "hydrogen peroxide",
+    "nicotine",
+    "chlorhexidine",
+    "butyrate",
+    "periodontal ligament fibroblasts",
+    "oral keratinocytes",
+    "toxicodynamics"
+   ],
+   "open_access": false,
+   "license": null,
+   "cited_by": {
+    "openalex": 0,
+    "europe_pmc": null
+   },
+   "abstract": null,
+   "plain_language_summary": null,
+   "full_text_urls": [],
+   "themes": [
+    "periodontal-ai",
+    "antimicrobial-resistance"
+   ],
+   "indexed_in": [
+    "Crossref",
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/interpretable-logistic-modeling-of-multi-agent-cytotoxicity-in-gingival-cells-a/",
+   "updated": "2026-12-27"
   },
   {
    "title": "AI-Driven Stratification of Gingival Inflammation Progression During Orthodontic Aligner Therapy: A Dynamic Modeling Approach",
@@ -8096,6 +8249,124 @@
    "updated": "2026-12-24"
   },
   {
+   "title": "Synergistic Ensemble Methods for Predicting VEGF Sequences Associated with Dental Cystic Lesions and Ameloblastomas",
+   "authors": [
+    "Nausathkhan Ubayathulla",
+    "M.R. Muthusekar",
+    "Prathiba Ramani",
+    "Pradeep Kumar Yadalam",
+    "Subasree S"
+   ],
+   "journal": "South Eastern European Journal of Public Health",
+   "year": "2025",
+   "publication_date": "2025-03-13",
+   "type": "Journal article",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": null,
+   "doi_url": null,
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "3600-3610",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "vascular endothelial growth factor",
+    "ameloblastoma",
+    "dentigerous cyst",
+    "stacked ensemble learning",
+    "XGBoost",
+    "multi-omics integration",
+    "feature selection",
+    "angiogenesis",
+    "targeted therapy"
+   ],
+   "open_access": true,
+   "license": "CC BY-ND",
+   "cited_by": {
+    "openalex": 0,
+    "europe_pmc": null
+   },
+   "abstract": "Introduction: VEGF/VPF is a 45kd glycoprotein found on human chromosome 6p21.3 that binds to endothelial cell receptors. Five forms of the VEGF gene have been identified in mammals, promoting endothelial cell proliferation and migration and contributing to normal angiogenesis and pathological conditions like tumorigenesis. Targeting VEGF receptors is crucial for treating dentigerous cysts and tumors, requiring a sequence-based understanding for targeted therapies and surgical success. The study explores the role of VEGF in dental cystic lesions and Ameloblastomas, aiming to improve clinical outcomes by understanding tumor behavior. It uses ensemble methods for predicting VEGF sequences, integrating multi-omics data and machine learning to provide insights into molecular pathology and improve patient outcomes. Methods: The human VEGF sequences, including P15692, A0A0A0MTB2, |P49765, O43915, A0A0A0MSI7, A0A0A0MRQ4, and Q7LAP4, were retrieved, checked for missing values, and analyzed for prediction using Protbert embeddings and stacked ensemble learning. The study used a dataset of 1,034 features from advanced measurements to enhance signal-to-noise ratio, reduce dimensionality, and retain critical information. The dataset was preprocessed using feature scaling and a hybrid feature selection method. The Standard Scaler standardized features, while the XGBoost algorithm refined selection. The final set of 459 optimized features was combined through stacking. Results: The stacked ensemble model achieved 70% accuracy, relying heavily on gradient-boosting techniques. XGBoost optimizes memory usage and handles missing data. Random Forest may not effectively extract dataset complexities. Classifier weight analysis guides future strategies, focusing on boosting methods. Conclusion: The study developed an ensemble model to predict VEGF-related outcomes in ameloblastoma and dentigerous cysts patients, but challenges like data imbalance and overfitting need to be addressed.",
+   "plain_language_summary": null,
+   "full_text_urls": [
+    {
+     "url": "https://www.seejph.com/index.php/seejph/article/download/5795/3840",
+     "style": "pdf",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "themes": [
+    "machine-learning-methods"
+   ],
+   "indexed_in": [
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/synergistic-ensemble-methods-for-predicting-vegf-sequences-associated-with/",
+   "updated": "2026-12-27"
+  },
+  {
+   "title": "Gated Graph Sequence Neural Network-Based Prediction of Drug-Gene Association for Nucleoside Proteins in Oral Cancer",
+   "authors": [
+    "Soundharya Manogaran",
+    "Subasree S",
+    "Ramya Ramadoss",
+    "Pradeep Kumar Yadalam"
+   ],
+   "journal": "South Eastern European Journal of Public Health",
+   "year": "2025",
+   "publication_date": "2025-03-13",
+   "type": "Journal article",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": null,
+   "doi_url": null,
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "3611-3621",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "oral cancer",
+    "nucleoside metabolism",
+    "graph neural networks",
+    "drug discovery",
+    "targeted therapy",
+    "drug-gene interactions"
+   ],
+   "open_access": true,
+   "license": "CC BY-ND",
+   "cited_by": {
+    "openalex": 2,
+    "europe_pmc": null
+   },
+   "abstract": "Background: Oral cancer poses a significant public health challenge due to its increasing incidence, late-stage diagnosis, and resistance to treatment. Nucleoside metabolism plays a vital role in oral cancer biology, influencing DNA synthesis, repair, and cellular proliferation. Drug-gene associations can help identify targeted therapies by analyzing the interactions between nucleoside proteins and drugs. Graph Neural Networks (GNNs), particularly Gated Graph Sequence Neural Networks (GGSNNs), offer a promising approach to model these complex interactions. Aim: This study aims to predict drug-gene associations for nucleoside proteins in oral cancer using a GGSNN model, with the goal of identifying potential therapeutic targets and improving drug discovery strategies. Methodology: A dataset comprising drug-gene interaction data was preprocessed to remove missing values and normalize features. Graph data frames were constructed to represent nodes (drugs/genes) and edges (interactions). A GGSNN architecture with two layers was implemented using the GatedGraphConv layer for message passing. The model was trained for 100 epochs using an 80:20 train-test split, with performance evaluated using metrics such as Mean Absolute Error (MAE), R-squared (R²), precision-recall curves, and F1 scores. Visualization tools such as Cytoscape and dimensionality reduction techniques were used for analysis. Results: The GGSNN model achieved an average precision score of 76.94%, an F1 score of 72.42%, and a recall rate of 85.95%. The MAE was 0.0685, indicating low prediction error, while the R² value of 26.66% highlighted moderate explanatory power. Visualization techniques revealed insights into drug-gene interactions and model learning patterns. The precision-recall curve indicated robust performance across different recall values, with a balanced threshold of -0.0147 optimizing precision and recall. Conclusion: The GGSNN model demonstrates strong predictive capabilities in identifying drug-gene associations in oral cancer, providing a valuable tool for computational drug discovery. While the model achieves notable precision and recall, its moderate R² value suggests areas for improvement. Future work should incorporate additional biological features and validation datasets to enhance model robustness and applicability in precision medicine.",
+   "plain_language_summary": null,
+   "full_text_urls": [
+    {
+     "url": "https://www.seejph.com/index.php/seejph/article/download/5796/3841",
+     "style": "pdf",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "themes": [
+    "machine-learning-methods",
+    "graph-learning",
+    "oral-oncology"
+   ],
+   "indexed_in": [
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/gated-graph-sequence-neural-network-based-prediction-of-drug-gene-association/",
+   "updated": "2026-12-27"
+  },
+  {
    "title": "Evaluating sensor-based stress detection in paediatric dentistry: methodological considerations and future directions",
    "authors": [
     "C. M. Ardila",
@@ -8314,6 +8585,62 @@
    ],
    "page_url": "https://pkr2180.github.io/publications/enhanced-hierarchical-attention-networks-for-predictive-interactome-analysis-of/",
    "updated": "2026-12-24"
+  },
+  {
+   "title": "Laser Activated Photothermal Therapy as a Targeted Treatment in Periodontal Disease: A Comprehensive Literature Review",
+   "authors": [
+    "Sudhir Rama Varma",
+    "Lamar Wahb",
+    "Pradeep Kumar Yadalam"
+   ],
+   "journal": "South Eastern European Journal of Public Health",
+   "year": "2025",
+   "publication_date": "2025-03-09",
+   "type": "Journal article",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": null,
+   "doi_url": null,
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "3248-3255",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "photothermal therapy",
+    "periodontal disease",
+    "laser therapy",
+    "photothermal agents",
+    "bacterial reduction",
+    "periodontal regeneration",
+    "inflammation modulation"
+   ],
+   "open_access": true,
+   "license": "CC BY-ND",
+   "cited_by": {
+    "openalex": 0,
+    "europe_pmc": null
+   },
+   "abstract": "Background: This study aims to assess the efficacy and clinical implications of photothermal therapy (PTT) in the management of periodontal disease by evaluating its impact on bacterial load reduction, tissue regeneration, and overall treatment outcomes. Materials and Methods: A literature review spanning recent advancements in PTT for periodontal disease was conducted. PubMed, Web of Science, and Scopus databases were searched for relevant studies published within the last decade (2013-2023). Inclusion criteria encompassed original research articles and clinical trials investigating PTT's mechanisms, experimental methodologies, clinical outcomes, and safety profiles. Data extraction included information on photothermal agents, laser parameters, experimental designs, and clinical implications. Results and discussions: The selected five studies elucidated significant bacterial reduction, tissue healing, and modulation of inflammatory responses in clinical trials. Furthermore, it revealed promising outcomes, showcasing improved clinical parameters following PTT interventions, albeit with limitations in sample sizes and study durations. PTT exhibits substantial potential in managing periodontal disease by selectively targeting pathogens and modulating host responses. Conclusion: The available literature underscores its efficacy in reducing bacterial load and promoting tissue regeneration. Future research should focus on refining protocols, optimizing parameters, and conducting robust clinical trials to establish PTT as an effective adjunct in routine periodontal care.",
+   "plain_language_summary": null,
+   "full_text_urls": [
+    {
+     "url": "https://www.seejph.com/index.php/seejph/article/download/5651/3737",
+     "style": "pdf",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "themes": [
+    "periodontal-ai"
+   ],
+   "indexed_in": [
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/laser-activated-photothermal-therapy-as-a-targeted-treatment-in-periodontal/",
+   "updated": "2026-12-27"
   },
   {
    "title": "Correlation of Periodontitis and Incident Dementia: A Scoping Review",
@@ -9510,6 +9837,71 @@
    "updated": "2026-12-24"
   },
   {
+   "title": "Role of Residual Graph Attention Networks in Predicting Gene-Drug Associations for Therapeutics in Vascularized Oral Cyst and Tumours",
+   "authors": [
+    "Nausathkhan Ubayathulla",
+    "M.R. Muthusekar",
+    "Prathiba Ramani",
+    "Pradeep Kumar Yadalam",
+    "Subasree S"
+   ],
+   "journal": "South Eastern European Journal of Public Health",
+   "year": "2025",
+   "publication_date": "2025-02-03",
+   "type": "Journal article",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": null,
+   "doi_url": null,
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "3928-3940",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "ameloblastoma",
+    "dentigerous cyst",
+    "odontogenic lesions",
+    "vascular endothelial growth factor",
+    "angiogenesis",
+    "VEGF inhibitors",
+    "SOX2",
+    "Oct4",
+    "drug repurposing",
+    "hub genes",
+    "personalized medicine",
+    "drug-gene interaction network",
+    "graph neural networks"
+   ],
+   "open_access": true,
+   "license": "CC BY-ND",
+   "cited_by": {
+    "openalex": 0,
+    "europe_pmc": null
+   },
+   "abstract": "ABSTRACT Introduction: Ameloblastoma and dentigerous cysts are aggressive odontogenic lesions that can cause tooth displacement or resorption. Vascular Endothelial Growth Factor (VEGF) is crucial for tumor growth and cyst expansion, with excessive angiogenesis leading to tumor growth. Gene mutations and stem cell markers SOX2 and OCT4 play roles in these lesions. The study uses Residual Graph Attention Networks (RGAN) to predict drug-gene angiogenic associations in ameloblastomas and dentigerous cysts. This helps understand growth patterns and recurrence risks, enabling targeted therapies to inhibit VEGF signaling pathways. The research promotes personalized medicine and multifaceted approaches to managing odontogenic lesions, aiming to predict gene-drug associations for therapeutics in vascularized oral cysts and tumors. Methods: The study analyzed data on VEGF-associated drugs and genes using probe and drug sites, network analysis, and graph neural networks. Data was sourced from PubChem, ChEMBL, DrugBank, and gene databases like Ensembl and KEGG. A graph representing drugs and genes was constructed, with each drug and gene as a unique vertex. Network analysis used metrics like degree centrality, closeness centrality, and betweenness centrality to identify key nodes. Graph Neural Networks (GNNs) were used to analyze associations between drugs and genes. Cytoscape was used to import files and assign drugs and genes to analyze the interactome. At the same time, the CytoHubba plugin identified the top 20 hub drugs and genes using the maximum clique centrality method. It subjected them to residual attention graph neural networks for predictive modeling. Results: The network, with 242 nodes and 333 edges, has a sparse structure with low clustering and density, moderate centralization, and an efficient computational process. The model's performance was assessed using various metrics, including accuracy, confusion matrix, precision, recall, F1-score, ROC-AUC, precision-recall curve, prediction confidence distribution, learning curves, and threshold-based accuracy. It demonstrated exceptional performance, with the best test accuracy of 97.53%, high precision, recall, and F1 scores. Conclusion: The study of drug-gene associations, particularly the role of Vascular Endothelial Growth Factor (VEGF) in ameloblastoma and dentigerous cysts, has significant implications for understanding these conditions and refining clinical management strategies. Ameloblastomas are aggressive odontogenic tumors with a propensity for recurrence, making their management challenging. Targeting the VEGF signaling pathway could limit tumor growth and invasive tendencies, modifying the treatment landscape for ameloblastoma patients. The TARGETS framework has introduced a predictive model for tailored treatments based on unique tumor biology and genetic makeup.",
+   "plain_language_summary": null,
+   "full_text_urls": [
+    {
+     "url": "https://www.seejph.com/index.php/seejph/article/download/5912/3925",
+     "style": "pdf",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "themes": [
+    "machine-learning-methods",
+    "graph-learning"
+   ],
+   "indexed_in": [
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/role-of-residual-graph-attention-networks-in-predicting-gene-drug-associations/",
+   "updated": "2026-12-27"
+  },
+  {
    "title": "Predicting the hub interactome of COVID-19 and oral squamous cell carcinoma: uncovering ALDH-mediated Wnt/β-catenin pathway activation via salivary inflammatory proteins",
    "authors": [
     "Pradeep Kumar Yadalam",
@@ -9614,6 +10006,66 @@
    ],
    "page_url": "https://pkr2180.github.io/publications/predicting-the-hub-interactome-of-covid-19-and-oral-squamous-cell-carcinoma/",
    "updated": "2026-12-24"
+  },
+  {
+   "title": "Modeling Host-Microbe Interactions in Periodontal Disease: A GCNN Vs GAT Approach",
+   "authors": [
+    "Deepavalli Arumuganainar",
+    "Asok Mathew",
+    "Pradeep Kumar Yadalam",
+    "Subasree Soundarajan"
+   ],
+   "journal": "South Eastern European Journal of Public Health",
+   "year": "2025",
+   "publication_date": "2025-02-03",
+   "type": "Journal article",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": null,
+   "doi_url": null,
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "3919-3927",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "periodontitis",
+    "host-pathogen interaction",
+    "periodontal pathogens",
+    "virulence prediction",
+    "graph convolutional networks",
+    "graph attention networks",
+    "periodontal inflammation",
+    "host immune response"
+   ],
+   "open_access": true,
+   "license": "CC BY-ND",
+   "cited_by": {
+    "openalex": 0,
+    "europe_pmc": null
+   },
+   "abstract": "ABSTRACT Introduction: Periodontitis is an inflammatory condition that affects the tooth supporting structures and causes significant tissue destruction. It is not caused by merely poor oral hygiene but by a complex interplay between microbial agents and the host's immune response, which triggers an inflammatory response. Periodontitis severity and progression vary among individuals, with genetic predisposition, systemic health issues, and environmental factors playing crucial roles. People with compromised immune systems and chronic inflammation are at higher risk. Understanding the relationship between host immune responses and microbial factors is vital for developing effective prevention and treatment strategies. This gap presents an opportunity for future research, potentially leading to advancements in understanding host-bacterial interactions and health management implications. Methods: The PHI-base Pathogen-Host Interactions Dataset provides detailed information on pathogen-host interactions, including protein and gene data, enhancing our understanding of plant diseases. The initial phase involves data collection from a periodontal pathogen virulence database organized in tab-delimited text files. This data includes gene information, pathogen species, phenotypes, and functional annotations, providing insights into periodontal disease roles. It is then subjected to graph convoluted neural networks for analysis. Results: Graph Convolutional Neural Network (GCNN) and Graph Attention Network (GAT) models demonstrated high precision metrics and confidence distributions in predicting reduced virulence. They achieved a rate of 84.62% accuracy, with GCNN showing a higher prediction confidence at 86.19% compared to GAT's 84.82%. Both models performed well in predicting the majority class, characterized by reduced virulence, yielding a precision of 0.846, a recall of 1.0, and an F1-score of 0.917. However, they faced challenges in minority classes, particularly those indicating increased virulence and unaffected states. The GAT model reached a final loss of 0.5213, suggesting better performance. Both models achieved an accuracy of 0.8462, indicating they can effectively capture relevant patterns within the trained data. Conclusion: The study demonstrates the effectiveness of machine learning in predicting host virulence interactions with periodontal inflammation, highlighting the need for future research for improved clinical outcomes.",
+   "plain_language_summary": null,
+   "full_text_urls": [
+    {
+     "url": "https://www.seejph.com/index.php/seejph/article/download/5911/3924",
+     "style": "pdf",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "themes": [
+    "periodontal-ai",
+    "graph-learning",
+    "antimicrobial-resistance"
+   ],
+   "indexed_in": [
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/modeling-host-microbe-interactions-in-periodontal-disease-a-gcnn-vs-gat-approach/",
+   "updated": "2026-12-27"
   },
   {
    "title": "Enhancing Digital Innovations in Maxillofacial Rehabilitation: Insights on Zygomatic Implant-Based Prosthetics",
@@ -9723,6 +10175,120 @@
    "updated": "2026-12-24"
   },
   {
+   "title": "Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip",
+   "authors": [
+    "Shabbarish Chockalingam",
+    "Pradeep Kumar Yadalam",
+    "Subasree S",
+    "Raghavendra Vamsi Anegundi"
+   ],
+   "journal": "South Eastern European Journal of Public Health",
+   "year": "2025",
+   "publication_date": "2025-01-25",
+   "type": "Journal article",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": null,
+   "doi_url": null,
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "4121-4128",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "upper lip",
+    "SqueezeNet",
+    "image classification",
+    "radiographic images",
+    "orofacial anatomy",
+    "naive Bayes",
+    "logistic regression",
+    "artificial intelligence in dentistry"
+   ],
+   "open_access": true,
+   "license": "CC BY-ND",
+   "cited_by": {
+    "openalex": 0,
+    "europe_pmc": null
+   },
+   "abstract": "Background & Aim: Traditional methods like clinical examinations and the Graber test have been used to assess abnormal frenula. Still, machine learning offers a quantitative and data-driven methodology to explore the intricate relationship between frenulum variations and their potential consequences. These attachments are linked to age, gender, and oral hygiene. Midline labial frenulum (MLF) abnormalities are common in preschoolers but diminish with age. AI can improve dentistry by predicting and classifying frenum attachments using machine learning algorithms, computer vision tools, big data analysis, predictive analytics, automation, workflow enhancement, and training. Deep learning algorithms can classify attachment types on large datasets, while computer vision tools can efficiently analyze images for specific features. This study aims to explore the predictive modeling and classification of high frenal attachment in the upper lip using machine learning algorithms. Material and Methods: We collected 180 radiographic image samples, leveraging an institutional computational database. We employed a robust predictive model using the SqueezeNet architecture for image embeddings and subjected to Naive Bayes and Logistic Regression algorithms. The dataset, containing 90 samples with and 90 without high frenum, underwent preprocessing, customization, and division for training and testing. Performance evaluation involved metrics such as AUC, Classification Accuracy, F1 Score, Precision, and Recall. Results: The Naive Bayes model demonstrated a remarkable AUC of 0.998, while Logistic Regression exhibited perfection with an AUC of 1.000. Both models showcased high Classification Accuracy (Naive Bayes: 0.971, Logistic Regression: 1.000) and balanced F1 Scores. Precision and Recall metrics reinforced the models' accuracy in positive predictions and capturing positive instances. Conclusion: Our results signify the potential clinical utility of machine learning algorithms in predicting high frenal attachment. Despite limitations, these findings pave the way for enhanced diagnostic capabilities in orofacial anatomy, emphasizing the need for continued research and refinement of predictive models for broader applications",
+   "plain_language_summary": null,
+   "full_text_urls": [
+    {
+     "url": "https://www.seejph.com/index.php/seejph/article/download/3905/2570",
+     "style": "pdf",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "themes": [
+    "machine-learning-methods"
+   ],
+   "indexed_in": [
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/",
+   "updated": "2026-12-27"
+  },
+  {
+   "title": "Prediction and Classification of Single Tooth Recession Using deep neural networks",
+   "authors": [
+    "Mabbithasri A",
+    "Subasree S",
+    "Pradeep Kumar Yadalam"
+   ],
+   "journal": "South Eastern European Journal of Public Health",
+   "year": "2025",
+   "publication_date": "2025-01-25",
+   "type": "Journal article",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": null,
+   "doi_url": null,
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "4113-4120",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "lower anterior teeth",
+    "deep learning classification",
+    "logistic regression",
+    "naive Bayes",
+    "dental aesthetics",
+    "dentin hypersensitivity"
+   ],
+   "open_access": true,
+   "license": "CC BY-ND",
+   "cited_by": {
+    "openalex": 0,
+    "europe_pmc": null
+   },
+   "abstract": "Background: Single-tooth recession is a common dental condition that can lead to aesthetic concerns and sensitivity. The early prediction of single tooth recession can be crucial for implementing preventive measures and conservative treatments. Materials And Methods: The study used an Orange machine learning tool to analyze intraoral frontal images to predict and detect lower anterior recession. Three algorithms were used: Logistic Regression, Neural Network, and Naïve Bayes. The models were trained on 70 images and evaluated using a confusion matrix. Results: The machine learning algorithms with CNN embedding successfully detected and predicted a recession. The model showed high accuracy in predicting recession in anterior teeth. For multiple lower anterior recessions, it showed an AUC of 0.964. With the advancements in artificial intelligence (AI) and machine learning, there is growing interest in utilizing these technologies to predict a single-tooth recession. Conclusion: This article provides an overview of the current state of research in this area, discusses the challenges and opportunities, and suggests future directions for developing AI-based predictive models for single tooth recession.",
+   "plain_language_summary": null,
+   "full_text_urls": [
+    {
+     "url": "https://www.seejph.com/index.php/seejph/article/download/3904/2569",
+     "style": "pdf",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "themes": [
+    "machine-learning-methods",
+    "biomaterials"
+   ],
+   "indexed_in": [
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/prediction-and-classification-of-single-tooth-recession-using-deep-neural/",
+   "updated": "2026-12-27"
+  },
+  {
    "title": "Pro-angiogenic VEGF inhibition by cadaverine and hydrocinnamic acid metabolites: impairment of periodontal regeneration due to periodontal inflammation",
    "authors": [
     "Pradeep K. YADALAM",
@@ -9787,6 +10353,62 @@
    ],
    "page_url": "https://pkr2180.github.io/publications/pro-angiogenic-vegf-inhibition-by-cadaverine-and-hydrocinnamic-acid-metabolites/",
    "updated": "2026-12-24"
+  },
+  {
+   "title": "Prediction of Multiple Recession in Lower Anterior Using Artificial Intelligence",
+   "authors": [
+    "Mohamed Noufal Z",
+    "Pradeep Kumar Yadalam",
+    "Subasree S"
+   ],
+   "journal": "South Eastern European Journal of Public Health",
+   "year": "2025",
+   "publication_date": "2025-01-16",
+   "type": "Journal article",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": null,
+   "doi_url": null,
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "",
+   "pages": "3135-3142",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [
+    "gingival recession",
+    "lower anterior teeth",
+    "SqueezeNet",
+    "image classification",
+    "logistic regression",
+    "naive Bayes",
+    "artificial intelligence in dentistry"
+   ],
+   "open_access": true,
+   "license": "CC BY-ND",
+   "cited_by": {
+    "openalex": 3,
+    "europe_pmc": null
+   },
+   "abstract": "Background and Aim: Soft tissue recession is the movement of the gingival edge apical to a tooth's cemento-enamel junction (CEJ) or dental implant platform. This study used intraoral frontal photos to test machine-learning methods for lower anterior tooth recession detection and multiple recession. Materials and Methods: Orange was employed with squeeze net embedding for gingival recession images. We trained and tested logistic regression and naïve bayes algorithms on intraoral frontal images of diverse lower anterior recession kinds to predict and classify the image embeddings. Accuracy was measured via a confusion matrix and roc curve. Results: Squeezenet-embedded machine learning systems accurately classified recession, predicting and classifying lower anterior tooth recession. The accuracy of naïve bayes and logistical regression is 96% and 100%, respectively, with class accuracy of 95% and 100%. Conclusion: Predicting and classifying multiple lower anterior recessions using AI advances clinical practice. It has no bias or negative examination error compared to human examination. It predicts early recession better than humans.",
+   "plain_language_summary": null,
+   "full_text_urls": [
+    {
+     "url": "https://www.seejph.com/index.php/seejph/article/download/3578/2375",
+     "style": "pdf",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "themes": [
+    "machine-learning-methods"
+   ],
+   "indexed_in": [
+    "OpenAlex"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/prediction-of-multiple-recession-in-lower-anterior-using-artificial-intelligence/",
+   "updated": "2026-12-27"
   },
   {
    "title": "Variational graph autoencoder for reconstructed transcriptomic data associated with NLRP3 mediated pyroptosis in periodontitis",

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090a">
+<title>Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Background &amp; Aim: Traditional methods like clinical examinations and the Graber test have been used to assess abnormal frenula. Still, machine learning offers a quantitative and data-driven methodology to explore the intricate relationship between frenulum variations and...">
+<link rel="canonical" href="https://pkr2180.github.io/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pradeep Kumar Yadalam">
+<meta property="og:title" content="Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip">
+<meta property="og:description" content="Background &amp; Aim: Traditional methods like clinical examinations and the Graber test have been used to assess abnormal frenula. Still, machine learning offers a quantitative and data-driven...">
+<meta property="og:url" content="https://pkr2180.github.io/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/">
+<meta property="og:image" content="https://pkr2180.github.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pradeep Kumar Yadalam, Periodontist and AI researcher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip">
+<meta name="twitter:description" content="Background &amp; Aim: Traditional methods like clinical examinations and the Graber test have been used to assess abnormal frenula. Still, machine learning offers a quantitative and data-driven...">
+<meta name="twitter:image" content="https://pkr2180.github.io/social-card.png">
+<style>:root{color-scheme:dark;--bg:#08090a;--panel:#0f1011;--hover:#16181b;--ink:#f7f8f8;--text:#d0d6e0;--mut:#8a8f98;
+--line:#23252a;--acc:#98a2f7;--brand:#5e6ad2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;
+font:16px/1.65 Inter,"Inter Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:3rem 1.5rem 5rem}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+pre,dd,td{overflow-wrap:anywhere}
+header.site{position:sticky;top:0;z-index:9;background:rgba(8,9,10,.85);backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line)}
+header.site .wrap{padding:.8rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 2rem}
+.brand{color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.15rem}
+nav a{color:var(--mut);font-size:.875rem;font-weight:500;padding:.3rem .7rem;border-radius:6px}
+nav a:hover,nav a[aria-current]{color:var(--ink);background:var(--hover);text-decoration:none}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(1.75rem,3.6vw,2.5rem);font-weight:600;line-height:1.18;letter-spacing:-.022em;margin:.75rem 0 1rem}
+h2{font-size:1.3rem;font-weight:600;letter-spacing:-.014em;margin:3.25rem 0 1rem}
+h3{font-size:1rem;font-weight:600;margin:1.6rem 0 .4rem}
+p,main>ul{max-width:48rem}
+.meta{color:var(--mut);font-size:.875rem}
+.lede{font-size:1.13rem;line-height:1.6;color:var(--mut);max-width:46rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#ff8b7b}
+.hero{padding:4rem 0 1rem}
+.hero h1{font-size:clamp(2.4rem,6.5vw,4rem);line-height:1.05;letter-spacing:-.035em;margin:1rem 0 1.25rem}
+.eyebrow{display:inline-block;color:var(--text);font-size:.82rem;font-weight:500;border:1px solid var(--line);
+background:var(--panel);border-radius:999px;padding:.25rem .85rem;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.75rem 0 0}
+.btn{font-size:.94rem;font-weight:500;padding:.55rem 1.1rem;border-radius:8px;border:1px solid var(--line);
+background:var(--panel);color:var(--ink)}
+.btn:hover{background:var(--hover);text-decoration:none}
+.btn.main{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.main:hover{background:#6b77de}
+ul.stats{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));
+margin:3.5rem 0 0;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+ul.stats li{color:var(--mut);font-size:.875rem;padding:1.3rem 1.5rem}
+ul.stats b{display:block;font-size:2rem;font-weight:600;line-height:1.2;letter-spacing:-.03em;color:var(--ink);
+font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0;max-width:none;border-top:1px solid var(--line)}
+ul.plain li{padding:.95rem .75rem;border-bottom:1px solid var(--line);transition:background .15s}
+ul.plain li:hover{background:var(--panel)}
+ul.plain a{color:var(--ink);font-weight:500}
+ul.cards{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+ul.cards li{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.4rem 1.5rem;transition:border-color .15s,background .15s}
+ul.cards li:hover{border-color:#3a3d45;background:var(--hover)}
+ul.cards a{display:inline-block;color:var(--ink);font-weight:600;line-height:1.45;margin-bottom:.4rem}
+table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);padding:.75rem .8rem;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;background:var(--panel);
+padding:.2rem .75rem;margin:.2rem .2rem .2rem 0;font-size:.84rem;color:var(--text)}
+.tag:hover{border-color:#3a3d45;background:var(--hover);color:var(--ink);text-decoration:none}
+.note,.warn{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;background:var(--panel);
+padding:.9rem 1.1rem;margin:1.25rem 0;font-size:.94rem}
+.warn{border-left-color:#e5a13b}
+.summary{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.5rem 1.75rem;margin:2.5rem 0}
+.summary h2{margin-top:0}
+dl.bib{display:grid;grid-template-columns:9rem 1fr;margin:2rem 0;border-top:1px solid var(--line);font-size:.94rem}
+dl.bib dt,dl.bib dd{margin:0;padding:.7rem 0;border-bottom:1px solid var(--line)}
+dl.bib dt{color:var(--mut)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+code{background:var(--panel);padding:.1rem .3rem;border-radius:4px;font-size:.9em}
+pre{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);padding:1.1rem 1.25rem;border-radius:10px;font-size:.84rem}
+footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:.875rem}
+footer.site .wrap{padding:2.25rem 1.5rem 3rem}
+footer.site a{color:var(--text)}
+@media(max-width:40rem){header.site{position:static}.wrap{padding-top:2rem}.hero{padding-top:1.5rem}dl.bib{grid-template-columns:1fr}
+dl.bib dt{border:0;padding-bottom:0}dl.bib dd{padding-top:.1rem}.summary{padding:1.25rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{:root{color-scheme:light;--bg:#fff;--panel:#fff;--ink:#000;--text:#111;--mut:#444;--line:#ccc;--acc:#000}
+header.site{position:static}}
+</style>
+<meta name="citation_title" content="Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip">
+<meta name="citation_author" content="Shabbarish Chockalingam">
+<meta name="citation_author" content="Pradeep Kumar Yadalam">
+<meta name="citation_author" content="Subasree S">
+<meta name="citation_author" content="Raghavendra Vamsi Anegundi">
+<meta name="citation_journal_title" content="South Eastern European Journal of Public Health">
+<meta name="citation_firstpage" content="4121">
+<meta name="citation_lastpage" content="4128">
+<meta name="citation_publication_date" content="2025/01/25">
+<meta name="citation_abstract_html_url" content="https://pkr2180.github.io/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/">
+<meta name="citation_pdf_url" content="https://www.seejph.com/index.php/seejph/article/download/3905/2570">
+<meta name="citation_abstract" content="Background &amp; Aim: Traditional methods like clinical examinations and the Graber test have been used to assess abnormal frenula. Still, machine learning offers a quantitative and data-driven methodology to explore the intricate relationship between frenulum variations and their potential consequences. These attachments are linked to age, gender, and oral hygiene. Midline labial frenulum (MLF) abnormalities are common in preschoolers but diminish with age. AI can improve dentistry by predicting and classifying frenum attachments using machine learning algorithms, computer vision tools, big data analysis, predictive analytics, automation, workflow enhancement, and training. Deep learning algorithms can classify attachment types on large datasets, while computer vision tools can efficiently analyze images for specific features. This study aims to explore the predictive modeling and classification of high frenal attachment in the upper lip using machine learning algorithms. Material and Methods: We collected 180 radiographic image samples, leveraging an institutional computational database. We employed a robust predictive model using the SqueezeNet architecture for image embeddings and subjected to Naive Bayes and Logistic Regression algorithms. The dataset, containing 90 samples with and 90 without high frenum, underwent preprocessing, customization, and division for training and testing. Performance evaluation involved metrics such as AUC, Classification Accuracy, F1 Score, Precision, and Recall. Results: The Naive Bayes model demonstrated a remarkable AUC of 0.998, while Logistic Regression exhibited perfection with an AUC of 1.000. Both models showcased high Classification Accuracy (Naive Bayes: 0.971, Logistic Regression: 1.000) and balanced F1 Scores. Precision and Recall metrics reinforced the models&#x27; accuracy in positive predictions and capturing positive instances. Conclusion: Our results signify the potential clinical utility of machine learning algorithms in predicting high frenal attachment. Despite limitations, these findings pave the way for enhanced diagnostic capabilities in orofacial anatomy, emphasizing the need for continued research and refinement of predictive models for broader applications">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip", "name": "Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip", "author": [{"@type": "Person", "name": "Shabbarish Chockalingam"}, {"@type": "Person", "name": "Pradeep Kumar Yadalam", "@id": "https://pkr2180.github.io/#person", "identifier": "https://orcid.org/0000-0002-6653-4123"}, {"@type": "Person", "name": "Subasree S"}, {"@type": "Person", "name": "Raghavendra Vamsi Anegundi"}], "datePublished": "2025-01-25", "isPartOf": {"@type": "Periodical", "name": "South Eastern European Journal of Public Health"}, "url": "https://pkr2180.github.io/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/", "keywords": "upper lip, SqueezeNet, image classification, radiographic images, orofacial anatomy, naive Bayes, logistic regression, artificial intelligence in dentistry", "isAccessibleForFree": true, "license": "CC BY-ND", "abstract": "Background & Aim: Traditional methods like clinical examinations and the Graber test have been used to assess abnormal frenula. Still, machine learning offers a quantitative and data-driven methodology to explore the intricate relationship between frenulum variations and their potential consequences. These attachments are linked to age, gender, and oral hygiene. Midline labial frenulum (MLF) abnormalities are common in preschoolers but diminish with age. AI can improve dentistry by predicting and classifying frenum attachments using machine learning algorithms, computer vision tools, big data analysis, predictive analytics, automation, workflow enhancement, and training. Deep learning algorithms can classify attachment types on large datasets, while computer vision tools can efficiently analyze images for specific features. This study aims to explore the predictive modeling and classification of high frenal attachment in the upper lip using machine learning algorithms. Material and Methods: We collected 180 radiographic image samples, leveraging an institutional computational database. We employed a robust predictive model using the SqueezeNet architecture for image embeddings and subjected to Naive Bayes and Logistic Regression algorithms. The dataset, containing 90 samples with and 90 without high frenum, underwent preprocessing, customization, and division for training and testing. Performance evaluation involved metrics such as AUC, Classification Accuracy, F1 Score, Precision, and Recall. Results: The Naive Bayes model demonstrated a remarkable AUC of 0.998, while Logistic Regression exhibited perfection with an AUC of 1.000. Both models showcased high Classification Accuracy (Naive Bayes: 0.971, Logistic Regression: 1.000) and balanced F1 Scores. Precision and Recall metrics reinforced the models' accuracy in positive predictions and capturing positive instances. Conclusion: Our results signify the potential clinical utility of machine learning algorithms in predicting high frenal attachment. Despite limitations, these findings pave the way for enhanced diagnostic capabilities in orofacial anatomy, emphasizing the need for continued research and refinement of predictive models for broader applications"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pkr2180.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Publications", "item": "https://pkr2180.github.io/publications/"}, {"@type": "ListItem", "position": 3, "name": "Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip", "item": "https://pkr2180.github.io/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/"}]}]</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Pradeep Kumar Yadalam</a><nav><a href="/">Home</a><a href="/publications/" aria-current=true>Publications</a><a href="/questions/">Questions</a><a href="/research/">Research</a><a href="/topics/">Topics</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/publications/">Publications</a></p>
+<h1>Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip</h1>
+<dl class="bib">
+<dt>Authors</dt><dd>Shabbarish Chockalingam, Pradeep Kumar Yadalam, Subasree S, Raghavendra Vamsi Anegundi</dd>
+<dt>Published in</dt><dd>South Eastern European Journal of Public Health 2025 :4121-4128</dd>
+<dt>Type</dt><dd>Journal article &middot; Open access &middot; CC BY-ND</dd>
+</dl>
+<h2>Abstract</h2>
+<p>Background &amp; Aim: Traditional methods like clinical examinations and the Graber test have been used to assess abnormal frenula. Still, machine learning offers a quantitative and data-driven methodology to explore the intricate relationship between frenulum variations and their potential consequences. These attachments are linked to age, gender, and oral hygiene. Midline labial frenulum (MLF) abnormalities are common in preschoolers but diminish with age. AI can improve dentistry by predicting and classifying frenum attachments using machine learning algorithms, computer vision tools, big data analysis, predictive analytics, automation, workflow enhancement, and training. Deep learning algorithms can classify attachment types on large datasets, while computer vision tools can efficiently analyze images for specific features. This study aims to explore the predictive modeling and classification of high frenal attachment in the upper lip using machine learning algorithms. Material and Methods: We collected 180 radiographic image samples, leveraging an institutional computational database. We employed a robust predictive model using the SqueezeNet architecture for image embeddings and subjected to Naive Bayes and Logistic Regression algorithms. The dataset, containing 90 samples with and 90 without high frenum, underwent preprocessing, customization, and division for training and testing. Performance evaluation involved metrics such as AUC, Classification Accuracy, F1 Score, Precision, and Recall. Results: The Naive Bayes model demonstrated a remarkable AUC of 0.998, while Logistic Regression exhibited perfection with an AUC of 1.000. Both models showcased high Classification Accuracy (Naive Bayes: 0.971, Logistic Regression: 1.000) and balanced F1 Scores. Precision and Recall metrics reinforced the models&#x27; accuracy in positive predictions and capturing positive instances. Conclusion: Our results signify the potential clinical utility of machine learning algorithms in predicting high frenal attachment. Despite limitations, these findings pave the way for enhanced diagnostic capabilities in orofacial anatomy, emphasizing the need for continued research and refinement of predictive models for broader applications</p>
+<p class="meta">Topics (OpenAlex): upper lip, SqueezeNet, image classification, radiographic images, orofacial anatomy, naive Bayes, logistic regression, artificial intelligence in dentistry</p>
+<h2>Topics</h2><p><a class="tag" href="/topics/logistic-regression/">Logistic regression</a> <a class="tag" href="/topics/naive-bayes/">Naive bayes</a> <a class="tag" href="/topics/squeezenet/">SqueezeNet</a> <a class="tag" href="/topics/artificial-intelligence-in-dentistry/">Artificial intelligence in dentistry</a> <a class="tag" href="/topics/image-classification/">Image classification</a></p>
+<h2>Research themes</h2><p><a class="tag" href="/research/machine-learning-methods/">Machine learning and deep learning methods</a></p>
+<h2>Full text</h2><ul><li><a href="https://www.seejph.com/index.php/seejph/article/download/3905/2570">Open-access copy</a> (PDF)</li></ul>
+<h2>Cite this work</h2>
+<p>Shabbarish Chockalingam, Pradeep Kumar Yadalam, Subasree S, Raghavendra Vamsi Anegundi. Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip. South Eastern European Journal of Public Health. 2025;:4121-4128.</p>
+<pre>@article{chockalingam2025_squeezenet-b,
+  author = {Shabbarish Chockalingam and Pradeep Kumar Yadalam and Subasree S and Raghavendra Vamsi Anegundi},
+  title = {Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip},
+  journal = {South Eastern European Journal of Public Health},
+  year = {2025},
+  pages = {4121-4128},
+}
+</pre>
+<p><a href="/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/citation.bib">BibTeX</a> &middot; <a href="/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/citation.ris">RIS</a></p>
+<h2>Related publications</h2>
+<ul class="plain">
+<li><a href="/publications/prediction-of-multiple-recession-in-lower-anterior-using-artificial-intelligence/">Prediction of Multiple Recession in Lower Anterior Using Artificial Intelligence</a><br><span class="meta">South Eastern European Journal of Public Health &middot; 2025 &middot; Open access &middot; Cited by 3</span></li>
+<li><a href="/publications/ai-based-prediction-and-classification-of-root-caries-using-radiographic-images/">AI-based prediction and classification of root caries using radiographic images</a><br><span class="meta">Minerva Dental and Oral Science &middot; 2026 &middot; Cited by 4</span></li>
+<li><a href="/publications/detection-of-finish-lines-in-indirect-ceramic-and-composite-veneers-using/">Detection of Finish Lines In Indirect Ceramic And Composite Veneers Using Clinical Images With The Help of Developed AI-based System</a><br><span class="meta">2025 Eleventh International Conference on Bio Signals, Images, and Instrumentation (ICBSII) &middot; 2025 &middot; Conference paper &middot; Cited by 1</span></li>
+<li><a href="/publications/classification-and-prediction-of-smoker-melanosis-in-gingiva-using-squeezenet/">Classification and prediction of smoker melanosis in gingiva using SqueezeNet algorithms</a><br><span class="meta">Oral Surgery &middot; 2024 &middot; Cited by 7</span></li>
+<li><a href="/publications/predictive-analytics-in-dentistry-ai-applications-in-frenectomy-and-soft-tissue/">Predictive Analytics in Dentistry: AI Applications in Frenectomy and Soft Tissue Management</a><br><span class="meta">2025 Eleventh International Conference on Bio Signals, Images, and Instrumentation (ICBSII) &middot; 2025 &middot; Conference paper &middot; Cited by 2</span></li>
+</ul>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-27. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>
