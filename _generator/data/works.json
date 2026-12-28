@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-27",
+ "collected": "2026-12-28",
  "works": [
   {
    "doi": "10.7860/jcdr/2026/91719.24804",
@@ -8648,7 +8648,7 @@
    "abstract_ok": true,
    "in_pmc": true,
    "cited_openalex": 33,
-   "cited_epmc": 3,
+   "cited_epmc": 4,
    "full_text_urls": [
     {
      "url": "https://doi.org/10.3389/froh.2025.1463458",
@@ -16153,7 +16153,7 @@
    "abstract_ok": false,
    "in_pmc": false,
    "cited_openalex": 13,
-   "cited_epmc": 6,
+   "cited_epmc": 8,
    "full_text_urls": [
     {
      "url": "https://doi.org/10.1016/j.disamonth.2022.101348",
