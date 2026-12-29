@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "author": {
   "name": "Pradeep Kumar Yadalam",
   "orcid": "0000-0002-6653-4123",
@@ -13,8 +13,53 @@
   "PubMed",
   "Web of Science (export)"
  ],
- "count": 258,
+ "count": 259,
  "publications": [
+  {
+   "title": "Machine learning prediction of drug–gene interactions of HMG-CoA reductase in periodontitis with cardiovascular disease",
+   "authors": [
+    "Amit Pawar",
+    "Pradeep Kumar Yadalam",
+    "Maria Maddalena Marrapodi",
+    "Marco Cicciù",
+    "Giuseppe Minervini"
+   ],
+   "journal": "Dental and Medical Problems",
+   "year": "2026",
+   "publication_date": "2026-12-29",
+   "type": "Journal article",
+   "retracted": false,
+   "publisher_notices": [],
+   "doi": "10.17219/dmp/189548",
+   "doi_url": "https://doi.org/10.17219/dmp/189548",
+   "pmid": null,
+   "pmcid": null,
+   "volume": "",
+   "issue": "6",
+   "pages": "1473-1480",
+   "keywords": [],
+   "mesh_terms": [],
+   "openalex_topics": [],
+   "open_access": true,
+   "license": "CC BY 3.0",
+   "cited_by": {
+    "openalex": null,
+    "europe_pmc": null
+   },
+   "abstract": null,
+   "plain_language_summary": null,
+   "full_text_urls": [],
+   "themes": [
+    "periodontal-ai",
+    "machine-learning-methods"
+   ],
+   "indexed_in": [
+    "Crossref",
+    "ORCID"
+   ],
+   "page_url": "https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/",
+   "updated": "2026-12-29"
+  },
   {
    "title": "Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis",
    "authors": [

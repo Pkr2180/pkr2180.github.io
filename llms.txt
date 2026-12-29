@@ -5,7 +5,7 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 258 (updated 2026-12-28)
+Publications: 259 (updated 2026-12-29)
 
 ## Full catalogue
 
@@ -40,6 +40,7 @@ Publications: 258 (updated 2026-12-28)
 
 ## Latest publications
 
+- [Machine learning prediction of drug–gene interactions of HMG-CoA reductase in periodontitis with cardiovascular disease](https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/): Dental and Medical Problems 2026
 - [Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis](https://pkr2180.github.io/publications/spatial-transcriptomic-analysis-identifying-immune-stromal-niches-associated/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
 - [Diagnostic accuracy and clinical readiness of deep learning for periodontal bone-loss detection and staging on two-dimensional dental radiographs: A systematic review and meta-analysis](https://pkr2180.github.io/publications/diagnostic-accuracy-and-clinical-readiness-of-deep-learning-for-periodontal/): Journal of clinical and experimental dentistry 2026
 - [PerioFM-Calib: A multi-task deep learning framework for high-sensitivity detection of severe radiographic bone loss on periapical radiographs with preliminary uncertainty assessment](https://pkr2180.github.io/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/): Journal of clinical and experimental dentistry 2026
@@ -59,7 +60,6 @@ Publications: 258 (updated 2026-12-28)
 - [Explainable Artificial Intelligence-based Graph Variational Autoencoders for Drug–Gene Association in the Wnt Pathway Related to Bone Formation](https://pkr2180.github.io/publications/explainable-artificial-intelligence-based-graph-variational-autoencoders-for/): Journal of Interdisciplinary Dentistry 2026
 - [Comparing polynomial regression and exponential growth model in predicting recession gain based on clinical gingival recession](https://pkr2180.github.io/publications/comparing-polynomial-regression-and-exponential-growth-model-in-predicting/): Minerva Dental and Oral Science 2026
 - [Enhanced Hierarchical Attention Network-Based Drug-Gene Association for Angiotensin Receptors in Periodontal Inflammation](https://pkr2180.github.io/publications/enhanced-hierarchical-attention-network-based-drug-gene-association-for/): Odovtos - International Journal of Dental Sciences 2026
-- [Automated detection of basement-membrane breaches in oral squamous cell carcinoma : A comparative study of convolutional neural network architectures](https://pkr2180.github.io/publications/automated-detection-of-basement-membrane-breaches-in-oral-squamous-cell/): Journal of oral biology and craniofacial research 2026
 
 ## Most cited
 
@@ -84,8 +84,8 @@ Publications: 258 (updated 2026-12-28)
 
 ## Topics
 
-- [Periodontitis](https://pkr2180.github.io/topics/periodontitis/): 73 publications
-- [Machine learning](https://pkr2180.github.io/topics/machine-learning/): 37 publications
+- [Periodontitis](https://pkr2180.github.io/topics/periodontitis/): 74 publications
+- [Machine learning](https://pkr2180.github.io/topics/machine-learning/): 38 publications
 - [Periodontal disease](https://pkr2180.github.io/topics/periodontal-disease/): 36 publications
 - [Artificial intelligence](https://pkr2180.github.io/topics/artificial-intelligence/): 30 publications
 - [Oral cancers](https://pkr2180.github.io/topics/oral-cancers/): 26 publications

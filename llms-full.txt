@@ -5,7 +5,15 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 258 (updated 2026-12-28)
+Publications: 259 (updated 2026-12-29)
+
+Machine learning prediction of drug–gene interactions of HMG-CoA reductase in periodontitis with cardiovascular disease
+Authors: Amit Pawar, Pradeep Kumar Yadalam, Maria Maddalena Marrapodi, Marco Cicciù, Giuseppe Minervini
+Published: Dental and Medical Problems 2026 (Journal article)
+DOI: https://doi.org/10.17219/dmp/189548
+Page: https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/
+
+---
 
 Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis
 Authors: Supraja Govindarajan, Pradeep Kumar Yadalam
