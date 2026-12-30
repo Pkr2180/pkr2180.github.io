@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "author": {
   "name": "Pradeep Kumar Yadalam",
   "orcid": "0000-0002-6653-4123",
@@ -39,26 +39,45 @@
    "pages": "1473-1480",
    "keywords": [],
    "mesh_terms": [],
-   "openalex_topics": [],
+   "openalex_topics": [
+    "drug-gene interactions",
+    "HMG-CoA reductase",
+    "periodontitis",
+    "cardiovascular disease",
+    "drug-protein interactions",
+    "mechanism of action prediction",
+    "naive Bayes",
+    "AdaBoost",
+    "drug repurposing",
+    "personalized medicine"
+   ],
    "open_access": true,
    "license": "CC BY 3.0",
    "cited_by": {
-    "openalex": null,
+    "openalex": 0,
     "europe_pmc": null
    },
-   "abstract": null,
+   "abstract": "Background . Advanced periodontitis can cause tooth loss if left untreated. Periodontitis may increase the risk of cardiovascular disease (CVD), according to recent studies. An organism’s drug–gene interactions (DGIs) are represented by a complex DGI network. It sheds light on the effects, side effects and mechanisms of drugs. Understanding these interactions is important for therapeutic optimization, personalized medicine and drug discovery. Objectives. The aim of the present study was to use machine learning to predict drug–protein interactions (DPIs) involving 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase in the context of periodontitis associated with CVD. Material and methods. Following data annotation and outlier elimination, a mechanism of action (MOA) analysis was performed on DGIs involving HMG-CoA reductase, using data from the Probes & Drugs database. Data collection focused on ensuring relevance, accuracy and completeness. The data were meticulously cleaned, with outliers eliminated to ensure their suitability for machine learning. The model was trained using computationally demanding algorithms, such as Naive Bayes and AdaBoost, which required appropriate hyperparameter selection. The MOA prediction models were evaluated using receiver operating characteristic (ROC) curves and the area under the curve (AUC). Results . The machine learning results showed an AUC and class accuracy of respectively 0. 812 and 0. 947 for Naive Bayes, and 1. 000 and 1. 000 for AdaBoost , with F1-scores, precision and recall values close to 1. These results demonstrate the high predictive performance of Naive Bayes and AdaBoost, which could be further improved in future studies. The performance metrics of t he models are presented in the enclosed table. Conclusions. These predictions may help identify potential drug targets and improve our understanding of the pharmacological processes involved in periodontal disease (PD) associated with CVD.",
    "plain_language_summary": null,
-   "full_text_urls": [],
+   "full_text_urls": [
+    {
+     "url": "https://doi.org/10.17219/dmp/189548",
+     "style": "html",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
    "themes": [
     "periodontal-ai",
     "machine-learning-methods"
    ],
    "indexed_in": [
     "Crossref",
-    "ORCID"
+    "ORCID",
+    "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/",
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "title": "Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis",
@@ -4955,7 +4974,7 @@
    "open_access": true,
    "license": "CC BY",
    "cited_by": {
-    "openalex": 23,
+    "openalex": 24,
     "europe_pmc": 4
    },
    "abstract": "Background/Objectives: Early diagnosis of periodontitis remains challenging using traditional clinical methods. This systematic review and meta-analysis evaluated the diagnostic accuracy of artificial intelligence (AI) models trained on non-invasive or minimally invasive biomarkers-including saliva, gingival crevicular fluid (GCF), and immunologic profiles-for diagnosing and classifying periodontitis in human subjects. Methods: A comprehensive search of PubMed/MEDLINE, Scopus, Web of Science, EMBASE, and Cochrane CENTRAL was conducted from database inception to June 2025. Eligible studies used AI or machine learning models with patient-derived biomarker data and reported diagnostic performance metrics. Results: Seven studies were included, employing various AI models such as random forest, artificial neural networks, and gradient boosting. Biomarkers were derived from saliva (n = 4), saliva-derived biomarkers from oral rinse (n = 1), immunologic profiles (n = 1), and tissue-based gene expression (n = 1). Reported area under the receiver operating characteristic (ROC) curve (AUC) ranged from 0.83 to 0.96. Meta-analysis of studies with comparable outcomes showed a pooled sensitivity of 0.89 (95% CI: 0.84-0.93), a specificity of 0.87 (95% CI: 0.80-0.92), and a summary AUC of 0.92. Subgroup analysis revealed that models using salivary biomarkers achieved a higher pooled AUC (0.94) than those using GCF or immunologic markers (AUC: 0.89). Sensitivity analyses excluding studies with unclear bias did not significantly alter pooled estimates, affirming robustness. The overall certainty of evidence was rated as moderate to high. Conclusions: AI-based diagnostic models utilizing salivary, microbiome, or immunologic biomarkers demonstrated quantitatively high accuracy; however, the overall certainty of evidence was rated as moderate to high due to limitations in study design and validation.",
@@ -6575,7 +6594,7 @@
    "open_access": true,
    "license": "CC BY",
    "cited_by": {
-    "openalex": 5,
+    "openalex": 6,
     "europe_pmc": 0
    },
    "abstract": "Background: The present study aimed to develop novel hydroxyapatite-coated titanium dioxide or titania nanotubes (TNTs) as a surface modification on titanium dental implants and analyze their surface, chemical properties, biocompatibility, and corrosion resistance. Material and methods: The titanium implant surface was treated with 1 ml of Kroll's reagent, 5 ml of nitric acid, 1.5 ml of sulfuric acid, and water for 10 seconds to allow etching of the surface. The etched surface was then anodized to create a layer of titanium dioxide, which, on treatment with 1wt% of hydrofluoric acid in water under the anodization process with 100 volts for 1 hour at room temperature, led to the formation of TNTs. The nanotube surface was then dipped in Hank's solution, allowing hydroxyapatite deposition on the surface. After 7 days, the hydroxyapatite-coated TNTs (GROUP A) as a surface coating on titanium implants was characterized and compared with bare titanium implants (Group B). Results: The material characterization showed successful development of hydroxyapatite-coated TNT formation on titanium implant surface, which supported cell adhesion, proliferation, and migration, similar to uncoated titanium surfaces. No statistically significant difference in the percentage of cell viability was noted between Groups A and B at any time point, with the highest percentage of cell viability with a mean of 93.20 +/- 4.324 for Group A and 94.00 +/- 6.205 for Group B noted at 72 hours, with a p-value of 0.21. Corrosion testing showed the coating's higher corrosion potential and reduced corrosion density compared to uncoated titanium surfaces with the bode phase angle approaching 1, suggesting its potential for better clinical outcomes. Conclusions: The hydroxyapatite-coated TNTs have good surface, chemical corrosion-resistant properties, and optimal biocompatibility. Further in vivo studies are warranted to assess the osteogenic and antimicrobial properties, as well as the clinical efficacy, of this coating. Key words:Dental implant, hydroxyapatite, titania nanotubes, biocompatibility, corrosion, osseointegration.",

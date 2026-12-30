@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-29",
+ "collected": "2026-12-30",
  "works": [
   {
    "doi": "10.17219/dmp/189548",
@@ -24,26 +24,45 @@
    "kind": "Journal article",
    "retracted": false,
    "notices": [],
-   "abstract_raw": "",
+   "abstract_raw": "Background . Advanced periodontitis can cause tooth loss if left untreated. Periodontitis may increase the risk of cardiovascular disease (CVD), according to recent studies. An organism’s drug–gene interactions (DGIs) are represented by a complex DGI network. It sheds light on the effects, side effects and mechanisms of drugs. Understanding these interactions is important for therapeutic optimization, personalized medicine and drug discovery. Objectives. The aim of the present study was to use machine learning to predict drug–protein interactions (DPIs) involving 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase in the context of periodontitis associated with CVD. Material and methods. Following data annotation and outlier elimination, a mechanism of action (MOA) analysis was performed on DGIs involving HMG-CoA reductase, using data from the Probes & Drugs database. Data collection focused on ensuring relevance, accuracy and completeness. The data were meticulously cleaned, with outliers eliminated to ensure their suitability for machine learning. The model was trained using computationally demanding algorithms, such as Naive Bayes and AdaBoost, which required appropriate hyperparameter selection. The MOA prediction models were evaluated using receiver operating characteristic (ROC) curves and the area under the curve (AUC). Results . The machine learning results showed an AUC and class accuracy of respectively 0. 812 and 0. 947 for Naive Bayes, and 1. 000 and 1. 000 for AdaBoost , with F1-scores, precision and recall values close to 1. These results demonstrate the high predictive performance of Naive Bayes and AdaBoost, which could be further improved in future studies. The performance metrics of t he models are presented in the enclosed table. Conclusions. These predictions may help identify potential drug targets and improve our understanding of the pharmacological processes involved in periodontal disease (PD) associated with CVD.",
    "keywords": [],
    "mesh": [],
-   "topics": [],
+   "topics": [
+    "drug-gene interactions",
+    "HMG-CoA reductase",
+    "periodontitis",
+    "cardiovascular disease",
+    "drug-protein interactions",
+    "mechanism of action prediction",
+    "naive Bayes",
+    "AdaBoost",
+    "drug repurposing",
+    "personalized medicine"
+   ],
    "is_open_access": true,
    "license": "CC BY 3.0",
    "abstract_ok": true,
    "in_pmc": false,
-   "cited_openalex": null,
+   "cited_openalex": 0,
    "cited_epmc": null,
-   "full_text_urls": [],
-   "openalex_id": "",
+   "full_text_urls": [
+    {
+     "url": "https://doi.org/10.17219/dmp/189548",
+     "style": "html",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "openalex_id": "https://openalex.org/W7255078734",
    "epmc_source": "",
    "epmc_id": "",
    "found_in": [
     "Crossref",
-    "ORCID"
+    "ORCID",
+    "OpenAlex"
    ],
    "slug": "machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in",
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "doi": "10.7860/jcdr/2026/91719.24804",
@@ -4881,7 +4900,7 @@
    "license": "CC BY",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 23,
+   "cited_openalex": 24,
    "cited_epmc": 4,
    "full_text_urls": [
     {
@@ -6482,7 +6501,7 @@
    "license": "CC BY",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 5,
+   "cited_openalex": 6,
    "cited_epmc": 0,
    "full_text_urls": [
     {

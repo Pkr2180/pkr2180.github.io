@@ -5,7 +5,7 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 259 (updated 2026-12-29)
+Publications: 259 (updated 2026-12-30)
 
 ## Full catalogue
 
@@ -92,21 +92,21 @@ Publications: 259 (updated 2026-12-29)
 - [Hub genes](https://pkr2180.github.io/topics/hub-genes/): 24 publications
 - [Neural networks](https://pkr2180.github.io/topics/neural-networks/): 21 publications
 - [Molecular docking](https://pkr2180.github.io/topics/molecular-docking/): 20 publications
+- [Naive bayes](https://pkr2180.github.io/topics/naive-bayes/): 18 publications
 - [Deep learning](https://pkr2180.github.io/topics/deep-learning/): 17 publications
 - [Logistic regression](https://pkr2180.github.io/topics/logistic-regression/): 17 publications
-- [Naive bayes](https://pkr2180.github.io/topics/naive-bayes/): 17 publications
 - [Autoencoders](https://pkr2180.github.io/topics/autoencoders/): 16 publications
 - [Clinical attachment level](https://pkr2180.github.io/topics/clinical-attachment-level/): 15 publications
 - [Probing depth](https://pkr2180.github.io/topics/probing-depth/): 15 publications
 - [Random forest](https://pkr2180.github.io/topics/random-forest/): 15 publications
 - [Artificial neural networks](https://pkr2180.github.io/topics/artificial-neural-networks/): 14 publications
+- [Drug repurposing](https://pkr2180.github.io/topics/drug-repurposing/): 14 publications
 - [Graph attention networks](https://pkr2180.github.io/topics/graph-attention-networks/): 14 publications
 - [Graph neural networks](https://pkr2180.github.io/topics/graph-neural-networks/): 14 publications
 - [Periodontal inflammation](https://pkr2180.github.io/topics/periodontal-inflammation/): 14 publications
-- [Drug repurposing](https://pkr2180.github.io/topics/drug-repurposing/): 13 publications
+- [Drug-gene interactions](https://pkr2180.github.io/topics/drug-gene-interactions/): 13 publications
 - [Molecular dynamics simulation](https://pkr2180.github.io/topics/molecular-dynamics-simulation/): 13 publications
 - [Porphyromonas gingivalis](https://pkr2180.github.io/topics/porphyromonas-gingivalis/): 13 publications
-- [Drug-gene interactions](https://pkr2180.github.io/topics/drug-gene-interactions/): 12 publications
 - [Periodontal regeneration](https://pkr2180.github.io/topics/periodontal-regeneration/): 12 publications
 - [Chronic periodontitis](https://pkr2180.github.io/topics/chronic-periodontitis/): 11 publications
 - [Oral squamous cell carcinoma](https://pkr2180.github.io/topics/oral-squamous-cell-carcinoma/): 11 publications
@@ -118,6 +118,7 @@ Publications: 259 (updated 2026-12-29)
 - [Protein-protein interaction network](https://pkr2180.github.io/topics/protein-protein-interaction-network/): 9 publications
 - [Scaling and root planing](https://pkr2180.github.io/topics/scaling-and-root-planing/): 9 publications
 - [Transcriptomics](https://pkr2180.github.io/topics/transcriptomics/): 9 publications
+- [AdaBoost](https://pkr2180.github.io/topics/adaboost/): 8 publications
 - [Antibiotic resistance](https://pkr2180.github.io/topics/antibiotic-resistance/): 8 publications
 - [Convolutional neural networks](https://pkr2180.github.io/topics/convolutional-neural-networks/): 8 publications
 - [Dental implants](https://pkr2180.github.io/topics/dental-implants/): 8 publications
@@ -126,7 +127,6 @@ Publications: 259 (updated 2026-12-29)
 - [Gene regulatory networks](https://pkr2180.github.io/topics/gene-regulatory-networks/): 8 publications
 - [Graph convolutional networks](https://pkr2180.github.io/topics/graph-convolutional-networks/): 8 publications
 - [MicroRNA](https://pkr2180.github.io/topics/microrna/): 8 publications
-- [AdaBoost](https://pkr2180.github.io/topics/adaboost/): 7 publications
 - [Biocompatibility](https://pkr2180.github.io/topics/biocompatibility/): 7 publications
 - [Differentially expressed genes](https://pkr2180.github.io/topics/differentially-expressed-genes/): 7 publications
 - [Graph autoencoder](https://pkr2180.github.io/topics/graph-autoencoder/): 7 publications
@@ -175,6 +175,7 @@ Publications: 259 (updated 2026-12-29)
 - [NF-κB signaling](https://pkr2180.github.io/topics/nf-b-signaling/): 4 publications
 - [Non-surgical periodontal therapy](https://pkr2180.github.io/topics/non-surgical-periodontal-therapy/): 4 publications
 - [Periodontal ligament](https://pkr2180.github.io/topics/periodontal-ligament/): 4 publications
+- [Personalized medicine](https://pkr2180.github.io/topics/personalized-medicine/): 4 publications
 - [Plaque index](https://pkr2180.github.io/topics/plaque-index/): 4 publications
 - [Protein sequence classification](https://pkr2180.github.io/topics/protein-sequence-classification/): 4 publications
 - [Protein-ligand binding](https://pkr2180.github.io/topics/protein-ligand-binding/): 4 publications
@@ -191,6 +192,7 @@ Publications: 259 (updated 2026-12-29)
 - [B-cell epitopes](https://pkr2180.github.io/topics/b-cell-epitopes/): 3 publications
 - [BERT](https://pkr2180.github.io/topics/bert/): 3 publications
 - [Bone loss](https://pkr2180.github.io/topics/bone-loss/): 3 publications
+- [Cardiovascular diseases](https://pkr2180.github.io/topics/cardiovascular-diseases/): 3 publications
 - [Clinical decision support](https://pkr2180.github.io/topics/clinical-decision-support/): 3 publications
 - [Coronary artery disease](https://pkr2180.github.io/topics/coronary-artery-disease/): 3 publications
 - [Decision tree](https://pkr2180.github.io/topics/decision-tree/): 3 publications
@@ -220,7 +222,6 @@ Publications: 259 (updated 2026-12-29)
 - [Periodontal diagnosis](https://pkr2180.github.io/topics/periodontal-diagnosis/): 3 publications
 - [Periodontal disease progression](https://pkr2180.github.io/topics/periodontal-disease-progression/): 3 publications
 - [Periodontal ligament stem cells](https://pkr2180.github.io/topics/periodontal-ligament-stem-cells/): 3 publications
-- [Personalized medicine](https://pkr2180.github.io/topics/personalized-medicine/): 3 publications
 - [Precision oncology](https://pkr2180.github.io/topics/precision-oncology/): 3 publications
 - [ProtBERT](https://pkr2180.github.io/topics/protbert/): 3 publications
 - [Renin-angiotensin system](https://pkr2180.github.io/topics/renin-angiotensin-system/): 3 publications
