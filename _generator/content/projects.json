@@ -1,6 +1,13 @@
 {
  "updated": "2026-12-31",
  "projects": [
+  {"repo": "PerioMV-Bench", "title": "PerioMV-Bench: 3D bone-defect mapping from several X-ray angles",
+   "question": "How well can AI map periodontal bone defects in 3D from a few dental X-rays?",
+   "about": "A free, fully simulated benchmark. Each case has five intraoral radiographs from different angles and an exact 3D map of bone loss. The test cases are repeated under six changes in imaging, with a separate set for severe disease. Code, documents and result tables are included.",
+   "result": "Five angles gave a lower average 3D surface error than one (0.259 mm against 0.461 mm). No model was best on every measure. All data are simulated, so the scores do not establish clinical accuracy.",
+   "data": "Simulated data, https://doi.org/10.5281/zenodo.25825347", "license": "MIT", "language": "Python",
+   "keywords": ["alveolar bone loss", "intrabony defect", "periapical radiograph", "3D reconstruction", "synthetic data", "benchmark", "dental AI", "periodontics"],
+   "guides": ["dental-imaging-ai", "ai-in-periodontics"]},
   {"repo": "furcation-detection-benchmark", "title": "Furcation detection benchmark on panoramic radiographs",
    "question": "How well can AI detect furcation lesions on panoramic dental radiographs?",
    "about": "A pre-registered benchmark of object detectors for furcation lesions. Near-duplicate images are kept in the same fold, so that test images do not leak into training. Code, fold assignment, per-image predictions and results are included.",
@@ -54,7 +61,7 @@
    "question": "Which genes could a CRISPR screen test to understand cementum regeneration?",
    "about": "Design and genome-wide off-target check of a pooled CRISPR knockout library covering cementum-related genes and the human kinome.",
    "result": "The library has 9,631 oligonucleotides, with 8,127 targeting guides over 861 genes. The screen itself has not been run, so there are no hits or validated genes.",
-   "data": "Human genome GRCh38", "license": "", "language": "Python",
+   "data": "Human genome GRCh38", "license": "MIT", "language": "Python",
    "keywords": ["CRISPR", "cementum", "periodontal regeneration", "guide RNA design", "off-target analysis", "functional genomics", "bioinformatics"],
    "guides": ["bioinformatics-in-periodontics"]},
   {"repo": "donor-validation-missed-positives", "title": "Donor-grouped validation and missed positives in omics",
