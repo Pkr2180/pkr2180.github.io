@@ -374,14 +374,15 @@ def build(cfg):
     linked = lambda t: re.sub(r"(https://[^\s;]+)", r'<a href="\1">\1</a>', e(t))
     for p in projects:
         path = f"/projects/{p['repo']}/"
-        cite = (f"{cfg['name_initials_form']}. {p['title']} [code]. GitHub; {pj['updated'][:4]}. "
+        who = " and co-authors" if p.get("coauthors") else ""
+        cite = (f"{cfg['name_initials_form']}{who}. {p['title']} [code]. GitHub; {pj['updated'][:4]}. "
                 + (f"https://doi.org/{p['doi']}" if p.get("doi") else p["url"]))
         p["cite"] = cite
         b = ['<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/projects/">Projects</a></p>',
              f"<h1>{e(p['title'])}</h1>", f'<p class="lede">{e(p["question"])}</p>',
              f'<p class="btns"><a class="btn main" href="{e(p["url"])}">Open on GitHub</a></p>',
              f"<h2>What it is</h2><p>{e(p['about'])}</p>", f"<h2>What it found</h2><p>{e(p['result'])}</p>",
-             '<dl class="bib">', f"<dt>Author</dt><dd>{e(cfg['name'])}</dd>", f"<dt>Data</dt><dd>{linked(p['data'])}</dd>",
+             '<dl class="bib">', f"<dt>Author</dt><dd>{e(cfg['name'])}{who}</dd>", f"<dt>Data</dt><dd>{linked(p['data'])}</dd>",
              f"<dt>Language</dt><dd>{e(p['language'])}</dd>",
              f"<dt>Licence</dt><dd>{e(p['license'])} (code)</dd>" if p["license"] else "",
              f'<dt>DOI</dt><dd><a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a></dd>' if p.get("doi") else "",

@@ -43,7 +43,7 @@
    "data": "NCBI GEO: GSE10334, GSE16134, GSE173078, GSE223924, GSE23586", "license": "MIT", "language": "Python",
    "keywords": ["periodontitis", "transcriptomics", "gene expression", "epigenetics", "histone modification", "neural ODE", "bioinformatics", "external validation"],
    "guides": ["bioinformatics-in-periodontics", "ai-in-periodontics"]},
-  {"repo": "endoperio-hgt-link-prediction", "title": "Host-drug link prediction in apical periodontitis",
+  {"repo": "endoperio-hgt-link-prediction", "coauthors": true, "title": "Host-drug link prediction in apical periodontitis",
    "question": "Can graph learning suggest links between drugs and host genes in apical periodontitis?",
    "about": "Heterogeneous graph learning on a network of proteins, genes and drugs. The derived graph, the split files and the scripts behind every table are included.",
    "result": "The splits include genes held out completely and degree-matched negatives, so that others can test methods on the same task. Results are computational and have not been tested in the laboratory.",
