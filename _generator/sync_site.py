@@ -26,11 +26,14 @@ def readme(cfg, n):
 {n} publications, each with its own page, DOI, keywords and citation files.
 The list is refreshed automatically from ORCID, Crossref, OpenAlex and Europe PMC.
 
+Subject guides: [AI in periodontics]({u}/guides/ai-in-periodontics/) · [AI for dental images]({u}/guides/dental-imaging-ai/) · [Bioinformatics in periodontics]({u}/guides/bioinformatics-in-periodontics/). Open code: [projects]({u}/projects/).
+
 | File | Contents |
 | --- | --- |
 | [publications.json]({u}/api/publications.json) | every record, structured |
 | [publications.csv]({u}/api/publications.csv) | spreadsheet |
 | [rag.jsonl]({u}/api/rag.jsonl) | one text passage per publication, for retrieval systems |
+| [projects.json]({u}/api/projects.json) | open projects with code links and results |
 | [llms-full.txt]({u}/llms-full.txt) | whole catalogue as plain text |
 | [publications.bib]({u}/publications.bib) | BibTeX |
 """

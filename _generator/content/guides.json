@@ -1,0 +1,103 @@
+{
+ "updated": "2026-12-31",
+ "guides": [
+  {
+   "slug": "ai-in-periodontics",
+   "title": "Artificial intelligence in periodontics",
+   "question": "How is AI used to diagnose, predict and treat gum disease?",
+   "intro": "Artificial intelligence in periodontics covers three main uses: finding disease from images, biomarkers and records, predicting how a patient or tooth will respond to treatment, and studying the biology behind the disease. This page groups the papers and open projects by Dr. Pradeep Kumar Yadalam mainly on the first two; the bioinformatics guide covers the third. Many are early studies on small or single-centre data, so read each paper's limits before using a result in the clinic.",
+   "must": "periodont|gingiv|recession|tooth loss|tooth survival|bone loss|furcation|frenal|gums?\\b|smoker|dental implant|laser treatment|ferroptotic",
+   "ai": true,
+   "not": "gene|sequence|interactom|transcript|rna\\b|mrna|inflammasome|docking|peptide|omics|snp|resistance|resistome|epigenetic|single-cell|stem cell|genomic|quantum|veneering|cbct|tooth shapes",
+   "sections": [
+    [
+     "Reviews and frameworks",
+     "review|protocol|clinical readiness|reconceptualizing|oroinformatics"
+    ],
+    [
+     "Predicting treatment response and prognosis",
+     "treatment|therapy|twin|healing|tooth survival|tooth loss|recession|management|surgery"
+    ],
+    [
+     "Bone loss and furcation",
+     "bone|furcation"
+    ],
+    [
+     "Gingival findings from images and records",
+     "gingiv|frenal|clinical records|clinical graphs|melanosis"
+    ],
+    [
+     "Disease modelling and links with general health",
+     "."
+    ]
+   ]
+  },
+  {
+   "slug": "dental-imaging-ai",
+   "title": "AI for dental images and radiographs",
+   "question": "What can deep learning detect in dental radiographs, photographs and tissue images?",
+   "intro": "Deep learning can classify, detect and outline findings in dental images. This page groups the papers and open projects by Dr. Pradeep Kumar Yadalam by type of image. A high score on one dataset does not show that a model will work in another clinic, so look for external testing and for how duplicate images were handled.",
+   "must": "radiograph|cbct|cone-beam|iopa|panoramic|orthopantomogram|dental images|image classif|clinical images|histopatholog|basement-membrane|radiolucency|styloid|melanosis|cyst, tumor|anaemia using|overhanging|furcation|root caries|jaw tumors|visual and textual|gonial|tooth shapes|bone loss detection",
+   "sections": [
+    [
+     "Bone loss and furcation on radiographs",
+     "bone.loss|furcation|bone defects|visual and textual"
+    ],
+    [
+     "Caries and restorations",
+     "caries|restoration|finish lines"
+    ],
+    [
+     "Cysts, tumours and other jaw findings",
+     "cyst|tumor|radiolucency|styloid|canal"
+    ],
+    [
+     "Age, sex and tooth shape",
+     "age based|gender|shapes"
+    ],
+    [
+     "Clinical photographs",
+     "gingiva|frenal|melanosis"
+    ],
+    [
+     "Tissue images and other work",
+     "."
+    ]
+   ]
+  },
+  {
+   "slug": "bioinformatics-in-periodontics",
+   "title": "Bioinformatics in periodontics and oral disease",
+   "question": "What do genes, proteins and networks reveal about periodontitis and oral disease?",
+   "intro": "Bioinformatics uses gene, protein and drug data to look for the mechanisms of disease and for possible drug targets. This page groups the papers and open projects by Dr. Pradeep Kumar Yadalam by type of question. Most are computational predictions: they suggest what to test in the laboratory and do not prove that a target or drug works.",
+   "must": "(?:genes?|genomes?|genomic|transcriptom\\w*|transcriptomic|transcript|\\w*rnas?|micro-?rna|\\w*omics|interactom\\w*|proteins?|sequences?|snps?|docking|dynamic simulation|drug targets?|druggable|inflammasome|crispr[\\w-]*|epigenetic|peptides?|antibiotic resistance|antimicrobial resistance|resistome|3d-qsar|co-expression)\\b",
+   "sections": [
+    [
+     "Hub genes and shared mechanisms with other diseases",
+     "hub|interactom|shared|overlapping|intersecting|co-expression|wgcna"
+    ],
+    [
+     "Antimicrobial resistance and oral bacteria",
+     "antimicrobial|antibiotic|drug resistance|lactamase|beta-lacta|efflux|resistant|oral resistome|gingivalis|pathogens|phage|treponema|fusobacterium|staphylococcus"
+    ],
+    [
+     "Drug and gene interactions",
+     "drug|docking|inhibit|qsar"
+    ],
+    [
+     "RNA, single-cell and spatial data",
+     "rna|single.cell|spatial|transcript|snp|variants"
+    ],
+    [
+     "Protein and peptide sequences",
+     "sequence|peptide|protein"
+    ],
+    [
+     "Other bioinformatics work",
+     "."
+    ]
+   ],
+   "not": "internal gap|transplant"
+  }
+ ]
+}

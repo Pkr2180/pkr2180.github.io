@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import html
 import json
 import re
 import shutil
@@ -24,6 +25,10 @@ from sitelib import (abstract_blocks, abstract_html, abstract_text, bibtex, clip
 ROOT = Path(__file__).resolve().parent
 CONFIG = ROOT / "config" / "profile.json"
 SUMMARIES = ROOT / "content" / "summaries"
+PROJECTS = ROOT / "content" / "projects.json"
+GUIDES = ROOT / "content" / "guides.json"
+AI = re.compile(r"learning|artificial intelligence|\bAI\b|neural|network|transformer|language model|boost|bert|regression|"
+                r"digital twin|random forest|DQN|SqueezeNet|ResNet|predict|autoencoder", re.I)
 WORKS = ROOT / "data" / "works.json"
 OUT = ROOT / "site"
 SELF = re.compile(r"\bP(radeep)?\b.*\bYadalam\b|\bYadalam,?\s+(Pradeep|P\.?\s?K?)\b", re.I)
@@ -129,6 +134,26 @@ def item(r, year=False, question=False) -> str:
             f'<span class="meta">{" &middot; ".join(b for b in bits if b)}</span></li>')
 
 
+def guide_sections(g, good):
+    """Papers whose title fits the guide, each placed in the first section it matches."""
+    rx = lambda p: re.compile(p, re.I)
+    must, no = rx(r"\b(?:" + g["must"] + ")"), rx(g["not"]) if g.get("not") else None
+    L = [r for r in good if r["kind"] not in ("Letter or commentary", "Software") and must.search(r["title"])
+         and not (no and no.search(r["title"])) and (not g.get("ai") or AI.search(r["title"]))]
+    out, used = [], set()
+    for name, pat in g["sections"]:
+        S = [r for r in L if r["slug"] not in used and rx(pat).search(r["title"])]
+        used |= {r["slug"] for r in S}
+        if S:
+            out.append((name, sorted(S, key=lambda r: (r["year"], r["pub_date"]), reverse=True)))
+    return out
+
+
+def project_item(p) -> str:
+    return (f'<li>{e(p["question"])}<br><a href="/projects/{e(p["repo"])}/">{e(p["title"])}</a><br>'
+            f'<span class="meta">Open code and results{" &middot; " + e(p["license"]) if p["license"] else ""}</span></li>')
+
+
 def build(cfg):
     asof, works = load()
     base = cfg["site_url"].rstrip("/")
@@ -155,6 +180,12 @@ def build(cfg):
         sc = [(sum(1 / len(topics[t]) for t in set(r["topic_pages"]) & set(o["topic_pages"])) * (2 if o["question"] else 1), o)
               for o in good if o is not r]
         r["related"] = [o for v, o in sorted(sc, key=lambda x: -x[0])[:5] if v > 0]
+    pj = json.loads(PROJECTS.read_text(encoding="utf-8"))
+    gd = json.loads(GUIDES.read_text(encoding="utf-8"))
+    projects, guides = pj["projects"], gd["guides"]
+    for p in projects:
+        p["url"] = f"https://github.com/Pkr2180/{p['repo']}"
+        p["paper"] = next((r for r in good if p.get("doi") and r["doi"] == p["doi"]), None)
     pages = []
 
     person = {
@@ -239,6 +270,9 @@ def build(cfg):
         b += ["<h2>Cite this work</h2>", f"<p>{e(citation_text(r))}</p>", f"<pre>{e(bibtex(r))}</pre>",
               f'<p><a href="{path}citation.bib">BibTeX</a> &middot; <a href="{path}citation.ris">RIS</a></p>']
 
+        for p in projects:
+            if p["paper"] is r:
+                b.append(f'<h2>Code and data</h2><p><a href="/projects/{p["repo"]}/">{e(p["title"])}</a></p>')
         if r.get("related"):
             b += ["<h2>Related publications</h2>", '<ul class="plain">', *(item(x, True) for x in r["related"]), "</ul>"]
 
@@ -335,6 +369,79 @@ def build(cfg):
     out("/research/", f"Research themes | {cfg['name']}", b + ["</ul>"],
         "; ".join(t["title"] for t in cfg["themes"]) + ".")
 
+    # ---------------------------------------------------------------- projects
+    gtitle = {g["slug"]: g["title"] for g in guides}
+    linked = lambda t: re.sub(r"(https://[^\s;]+)", r'<a href="\1">\1</a>', e(t))
+    for p in projects:
+        path = f"/projects/{p['repo']}/"
+        cite = (f"{cfg['name_initials_form']}. {p['title']} [code]. GitHub; {pj['updated'][:4]}. "
+                + (f"https://doi.org/{p['doi']}" if p.get("doi") else p["url"]))
+        p["cite"] = cite
+        b = ['<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/projects/">Projects</a></p>',
+             f"<h1>{e(p['title'])}</h1>", f'<p class="lede">{e(p["question"])}</p>',
+             f'<p class="btns"><a class="btn main" href="{e(p["url"])}">Open on GitHub</a></p>',
+             f"<h2>What it is</h2><p>{e(p['about'])}</p>", f"<h2>What it found</h2><p>{e(p['result'])}</p>",
+             '<dl class="bib">', f"<dt>Author</dt><dd>{e(cfg['name'])}</dd>", f"<dt>Data</dt><dd>{linked(p['data'])}</dd>",
+             f"<dt>Language</dt><dd>{e(p['language'])}</dd>",
+             f"<dt>Licence</dt><dd>{e(p['license'])} (code)</dd>" if p["license"] else "",
+             f'<dt>DOI</dt><dd><a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a></dd>' if p.get("doi") else "",
+             "<dt>Status</dt><dd>Research code. The accompanying manuscript is not yet published.</dd>", "</dl>",
+             "<h2>Keywords</h2><p>" + " ".join(f'<span class="tag">{e(k)}</span>' for k in p["keywords"]) + "</p>",
+             "<h2>Cite this project</h2>", f"<p>{e(cite)}</p>",
+             "<h2>Related guides</h2><ul>" + "".join(
+                 f'<li><a href="/guides/{x}/">{e(gtitle[x])}</a></li>' for x in p["guides"]) + "</ul>"]
+        if p["paper"]:
+            b.append(f'<p><a href="/publications/{p["paper"]["slug"]}/">Catalogue record for this software</a></p>')
+        out(path, f"{p['title']} | {cfg['name']}", b, clip(f"{p['question']} {p['about']}", 280), [{k: v for k, v in {
+            "@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": p["title"], "url": base + path,
+            "description": f"{p['about']} {p['result']}", "codeRepository": p["url"], "programmingLanguage": p["language"],
+            "license": "https://opensource.org/license/mit" if p["license"] == "MIT" else None,
+            "author": {"@type": "Person", "@id": base + "/#person", "name": cfg["name"]},
+            "keywords": ", ".join(p["keywords"]), "isAccessibleForFree": True,
+            "sameAs": f"https://doi.org/{p['doi']}" if p.get("doi") else None}.items() if v is not None},
+            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": n, "item": base + u} for i, (n, u) in enumerate(
+                    (("Home", "/"), ("Projects", "/projects/"), (p["title"], path)), 1)]}], lastmod=pj["updated"])
+    out("/projects/", f"Open research projects: dental AI and bioinformatics | {cfg['name']}",
+        ["<h1>Projects</h1>", f'<p class="lede">{len(projects)} open projects in dental AI, imaging and bioinformatics, '
+         "with code and results on GitHub.</p>", '<ul class="cards">', *map(project_item, projects), "</ul>"],
+        "Open code and results by " + cfg["name"] + ": " + "; ".join(p["title"] for p in projects[:4]) + ".",
+        {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Projects", "url": base + "/projects/",
+         "author": {"@id": base + "/#person"}, "hasPart": [
+             {"@type": "SoftwareSourceCode", "name": p["title"], "url": f"{base}/projects/{p['repo']}/",
+              "codeRepository": p["url"]} for p in projects]}, lastmod=pj["updated"])
+
+    # ------------------------------------------------------------------ guides
+    for g in guides:
+        path, secs = f"/guides/{g['slug']}/", guide_sections(g, good)
+        g["papers"] = [r for _, L in secs for r in L]
+        mine = [p for p in projects if g["slug"] in p["guides"]]
+        b = ['<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a></p>', f"<h1>{e(g['title'])}</h1>",
+             f'<p class="lede">{e(g["question"])}</p>', f"<p>{e(g['intro'])}</p>",
+             "<p>" + " ".join(f'<a class="tag" href="#{slugify(n)}">{e(n)} ({len(L)})</a>' for n, L in secs)
+             + ' <a class="tag" href="#open-projects">Open projects</a></p>']
+        for n, L in secs:
+            b.append(f'<h2 id="{slugify(n)}">{e(n)}</h2><ul class="plain">')
+            for r in L:
+                found = re.search(r"### What did it find\?\n(.*?)(?=\n###|\Z)", r["summary"], re.S)
+                b.append(item(r, True)[:-5] + (render_summary(found[1]) if found else "") + "</li>")
+            b.append("</ul>")
+        b += ['<h2 id="open-projects">Open projects</h2><ul class="cards">', *map(project_item, mine), "</ul>",
+              "<h2>Other guides</h2><ul>" + "".join(f'<li><a href="/guides/{o["slug"]}/">{e(o["title"])}</a></li>'
+                                                   for o in guides if o is not g) + "</ul>"]
+        out(path, f"{g['title']} | {cfg['name']}", b, clip(f"{g['question']} {len(g['papers'])} papers and {len(mine)} open "
+            f"projects by {cfg['name']}, grouped by use.", 280),
+            {"@context": "https://schema.org", "@type": "CollectionPage", "name": g["title"], "url": base + path,
+             "description": g["intro"], "about": g["title"], "author": {"@id": base + "/#person"}, "hasPart": [
+                 {"@type": "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/"}
+                 for r in g["papers"]] + [{"@type": "SoftwareSourceCode", "name": p["title"],
+                                           "url": f"{base}/projects/{p['repo']}/"} for p in mine]},
+            lastmod=max([gd["updated"]] + [r["updated"] for r in g["papers"]]))
+    out("/guides/", f"Guides: AI in dentistry | {cfg['name']}", ["<h1>Guides</h1>",
+        '<p class="lede">Papers and open projects grouped by subject.</p>', '<ul class="cards">', *(
+            f'<li><a href="/guides/{g["slug"]}/">{e(g["title"])}</a><br><span class="meta">{e(g["question"])}</span></li>'
+            for g in guides), "</ul>"], "Guides: " + "; ".join(g["title"] for g in guides) + ".", lastmod=gd["updated"])
+
     # --------------------------------------------------------------- questions
     if focus:
         b = ["<h1>Research questions</h1>",
@@ -370,6 +477,10 @@ def build(cfg):
         b += ["<h2>Featured work</h2>", '<ul class="cards">', *(item(r, True) for r in pinned), "</ul>"]
     if focus:
         b += ["<h2>Research questions</h2>", '<ul class="cards">', *(item(r, True, True) for r in focus), "</ul>"]
+    b += ["<h2>Guides</h2>", '<ul class="cards">', *(
+        f'<li><a href="/guides/{g["slug"]}/">{e(g["title"])}</a><br><span class="meta">{e(g["question"])}</span></li>'
+        for g in guides), "</ul>", "<h2>Open projects</h2>", '<ul class="cards">', *map(project_item, projects[:4]), "</ul>",
+        '<p><a href="/projects/">See all projects</a></p>']
     b += ["<h2>Latest publications</h2>", '<ul class="plain">',
           *(item(r, True) for r in [r for r in recent if r not in pinned][:6]), "</ul>",
           '<p><a href="/publications/">See all publications</a></p>',
@@ -400,8 +511,9 @@ def build(cfg):
             f'<tr><td><a href="{u}">{u}</a></td><td>{d}</td></tr>' for u, d in (
                 ("/api/publications.json", "Every publication with authors, DOI, PubMed ID, keywords, licence and links"),
                 ("/api/publications.csv", "The same list as a spreadsheet"),
-                ("/api/rag.jsonl", "One self-contained text passage per publication, for retrieval (RAG) systems"),
+                ("/api/rag.jsonl", "One self-contained text passage per publication and project, for retrieval (RAG) systems"),
                 ("/llms-full.txt", "The whole catalogue as plain text"),
+                ("/api/projects.json", "Open projects with code links, results and keywords"),
                 ("/api/keywords.json", "Keyword to DOI index"), ("/publications.bib", "BibTeX"),
                 ("/feed.xml", "RSS feed of new publications"))), "</table>",
         "<p>Bibliographic data may be reused freely. Each article and abstract keeps its own licence, "
@@ -444,6 +556,10 @@ def build(cfg):
         w.writerow(cols)
         for a in api:
             w.writerow(["; ".join(a[c]) if isinstance(a[c], list) else a[c] for c in cols])
+    write(OUT / "api/projects.json", dump({"updated": pj["updated"], "count": len(projects), "projects": [
+        {**{k: p[k] for k in ("title", "question", "about", "result", "data", "language", "keywords")},
+         "license": p["license"] or None, "doi": p.get("doi"), "code_url": p["url"], "citation": p["cite"],
+         "page_url": f"{base}/projects/{p['repo']}/"} for p in projects]}))
     write(OUT / "api/keywords.json", dump({k: [r["doi"] or r["title"] for r in kw[k]] for k in sorted(kw)}))
     write(OUT / "api/profile.json", dump({k: v for k, v in person.items() if k != "@context"}))
     write(OUT / "publications.bib", "\n".join(bibtex(r) for r in works))
@@ -465,22 +581,33 @@ def build(cfg):
         if r["abstract"]:
             L.append("Abstract: " + r["abstract"])
         return "\n".join(L + [f"Page: {base}/publications/{r['slug']}/"])
+    proj_text = lambda p: "\n".join([
+        p["title"], f"Open research project by {cfg['name']} (code; accompanying manuscript not yet published)",
+        f"Question addressed: {p['question']}", f"About: {p['about']}", f"Result: {p['result']}", f"Data: {p['data']}",
+        "Keywords: " + ", ".join(p["keywords"]), f"Code: {p['url']}", f"Page: {base}/projects/{p['repo']}/"])
     write(OUT / "api/rag.jsonl", "\n".join(json.dumps(
         {"id": r["doi"] or r["slug"], "text": passage(r), "metadata": {
             "title": r["title"], "year": r["year"], "journal": r["journal"], "doi": r["doi"] or None,
             "retracted": r["retracted"], "license": r["license"] or None,
             "url": f"{base}/publications/{r['slug']}/", "citation": citation_text(r)}},
-        ensure_ascii=False) for r in works) + "\n")
+        ensure_ascii=False) for r in works) + "\n" + "\n".join(json.dumps(
+        {"id": p["url"], "text": proj_text(p), "metadata": {
+            "title": p["title"], "year": pj["updated"][:4], "journal": None, "doi": p.get("doi"), "retracted": False,
+            "license": p["license"] or None, "url": f"{base}/projects/{p['repo']}/", "citation": p["cite"]}},
+        ensure_ascii=False) for p in projects) + "\n")
     head = [f"# {cfg['name']}", "", f"> {cfg['bio_full']}", "",
             f"ORCID: https://orcid.org/{cfg['orcid']}", f"Email: {cfg['contact_email']}", f"Affiliation: {cfg['affiliation']}",
             f"Publications: {len(works)} (updated {asof})", ""]
-    write(OUT / "llms-full.txt", "\n".join(head) + "\n" + "\n\n---\n\n".join(map(passage, works)) + "\n")
+    write(OUT / "llms-full.txt", "\n".join(head) + "\n" + "\n\n---\n\n".join([*map(passage, works), *map(proj_text, projects)]) + "\n")
     line = lambda r: f"- [{r['title']}]({base}/publications/{r['slug']}/): {r['journal']} {r['year']}"
     write(OUT / "llms.txt", "\n".join(head + [
         "## Full catalogue", "", f"- [Plain text]({base}/llms-full.txt): every publication with open abstracts",
         f"- [JSON]({base}/api/publications.json): structured records",
         f"- [RAG passages]({base}/api/rag.jsonl): one passage per publication",
         f"- [Publications page]({base}/publications/)", f"- [Keyword index]({base}/keywords/)", "",
+        "## Guides", "", *(f"- [{g['title']}]({base}/guides/{g['slug']}/): {g['question']}" for g in guides), "",
+        "## Open projects", "", *(f"- [{p['title']}]({base}/projects/{p['repo']}/): {p['question']} Code: {p['url']}"
+                                  for p in projects), "",
         "## Research questions", "", *(f"- {r['question']} [{r['title']}]({base}/publications/{r['slug']}/): "
                                        f"{r['journal']} {r['year']}" for r in focus), "",
         "## Latest publications", "", *map(line, recent[:20]), "", "## Most cited", "", *map(line, top), "",
@@ -547,6 +674,16 @@ def check(cfg, works, pages) -> int:
     ask = [x["doi"] for x in cfg["focus_papers"]]
     chk(all(any(r["doi"] == d and r["question"] and e(r["question"]) in pub[r["slug"]] for r in works) for d in ask),
         f"all {len(ask)} focus papers found, with their question shown")
+    pj = json.loads(PROJECTS.read_text(encoding="utf-8"))["projects"]
+    bulk = [(OUT / f).read_text(encoding="utf-8") for f in ("llms.txt", "llms-full.txt", "api/rag.jsonl", "api/projects.json")]
+    chk(all(f"/projects/{p['repo']}/" in t for p in pj for t in bulk) and all(
+        p["result"] in html.unescape(text[OUT / "projects" / p["repo"] / "index.html"]) for p in pj),
+        f"all {len(pj)} projects have a page with their result and are in the AI-readable files")
+    for g in json.loads(GUIDES.read_text(encoding="utf-8"))["guides"]:
+        c = len(set(re.findall(r'href="(/publications/[^"]+/)"', text[OUT / "guides" / g["slug"] / "index.html"])))
+        chk(c >= 10 and not re.search(r"Anaesthetic Exposure|fracture resistance|Metal Copings|veneering", " ".join(
+            re.findall(r'href="/publications/[^"]+/">([^<]+)<', text[OUT / "guides" / g["slug"] / "index.html"])), re.I),
+            f"guide '{g['title']}' lists {c} papers, none off-topic")
     n = len(list(SUMMARIES.glob("*.md")))
     chk(n == sum("<h2>Plain-language summary</h2>" in t for t in pub.values()), f"all {n} summaries are shown")
     chk(all("retracted by the publisher" in pub[r["slug"]] for r in works if r["retracted"]),

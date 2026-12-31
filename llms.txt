@@ -15,6 +15,25 @@ Publications: 259 (updated 2026-12-30)
 - [Publications page](https://pkr2180.github.io/publications/)
 - [Keyword index](https://pkr2180.github.io/keywords/)
 
+## Guides
+
+- [Artificial intelligence in periodontics](https://pkr2180.github.io/guides/ai-in-periodontics/): How is AI used to diagnose, predict and treat gum disease?
+- [AI for dental images and radiographs](https://pkr2180.github.io/guides/dental-imaging-ai/): What can deep learning detect in dental radiographs, photographs and tissue images?
+- [Bioinformatics in periodontics and oral disease](https://pkr2180.github.io/guides/bioinformatics-in-periodontics/): What do genes, proteins and networks reveal about periodontitis and oral disease?
+
+## Open projects
+
+- [Furcation detection benchmark on panoramic radiographs](https://pkr2180.github.io/projects/furcation-detection-benchmark/): How well can AI detect furcation lesions on panoramic dental radiographs? Code: https://github.com/Pkr2180/furcation-detection-benchmark
+- [Bone-level measurement on periapical radiographs (DenPAR)](https://pkr2180.github.io/projects/opengeotrust-periosam-denpar/): Do good segmentation scores mean that AI measures periodontal bone level correctly? Code: https://github.com/Pkr2180/opengeotrust-periosam-denpar
+- [GingTransNet: gingivitis grading from photographs](https://pkr2180.github.io/projects/gingtransnet-results/): Can deep learning grade gingivitis from intraoral photographs? Code: https://github.com/Pkr2180/gingtransnet-results
+- [Oral lesion detection from intraoral photographs](https://pkr2180.github.io/projects/oral-lesion-swinb-layerwise/): Can AI find oral cancer and precancer lesions in mouth photographs from a new clinic? Code: https://github.com/Pkr2180/oral-lesion-swinb-layerwise
+- [Virtual periodontal tissue: identifiability test](https://pkr2180.github.io/projects/perio-virtual-cell/): Can a virtual periodontal tissue explain why one site healed by repair instead of regeneration? Code: https://github.com/Pkr2180/perio-virtual-cell
+- [TopoEpi-ODE-X: histone-related gene programmes in periodontitis](https://pkr2180.github.io/projects/topoepi-ode-x-v2/): Can gene expression tell diseased from healthy gum tissue across independent studies? Code: https://github.com/Pkr2180/topoepi-ode-x-v2
+- [Host-drug link prediction in apical periodontitis](https://pkr2180.github.io/projects/endoperio-hgt-link-prediction/): Can graph learning suggest links between drugs and host genes in apical periodontitis? Code: https://github.com/Pkr2180/endoperio-hgt-link-prediction
+- [CRISPR knockout library for cementum regeneration](https://pkr2180.github.io/projects/cementum-crispr-screen/): Which genes could a CRISPR screen test to understand cementum regeneration? Code: https://github.com/Pkr2180/cementum-crispr-screen
+- [Donor-grouped validation and missed positives in omics](https://pkr2180.github.io/projects/donor-validation-missed-positives/): Does splitting data by donor make omics models safe to compare? Code: https://github.com/Pkr2180/donor-validation-missed-positives
+- [Do drug-response model rankings hold across studies?](https://pkr2180.github.io/projects/drug-response-rank-transfer/): Will the best drug-response model in one study also be best in another? Code: https://github.com/Pkr2180/drug-response-rank-transfer
+
 ## Research questions
 
 - Which genes link type 2 diabetes, dyslipidemia and periodontitis? [Prediction of interactomic hub genes in PBMC cells in type 2 diabetes mellitus, dyslipidemia, and periodontitis](https://pkr2180.github.io/publications/prediction-of-interactomic-hub-genes-in-pbmc-cells-in-type-2-diabetes-mellitus/): BMC oral health 2024

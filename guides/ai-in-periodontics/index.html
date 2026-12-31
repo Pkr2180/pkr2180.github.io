@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090a">
+<title>Artificial intelligence in periodontics | Pradeep Kumar Yadalam</title>
+<meta name="description" content="How is AI used to diagnose, predict and treat gum disease? 33 papers and 5 open projects by Pradeep Kumar Yadalam, grouped by use.">
+<link rel="canonical" href="https://pkr2180.github.io/guides/ai-in-periodontics/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pradeep Kumar Yadalam">
+<meta property="og:title" content="Artificial intelligence in periodontics | Pradeep Kumar Yadalam">
+<meta property="og:description" content="How is AI used to diagnose, predict and treat gum disease? 33 papers and 5 open projects by Pradeep Kumar Yadalam, grouped by use.">
+<meta property="og:url" content="https://pkr2180.github.io/guides/ai-in-periodontics/">
+<meta property="og:image" content="https://pkr2180.github.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pradeep Kumar Yadalam, Periodontist and AI researcher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Artificial intelligence in periodontics | Pradeep Kumar Yadalam">
+<meta name="twitter:description" content="How is AI used to diagnose, predict and treat gum disease? 33 papers and 5 open projects by Pradeep Kumar Yadalam, grouped by use.">
+<meta name="twitter:image" content="https://pkr2180.github.io/social-card.png">
+<style>:root{color-scheme:dark;--bg:#08090a;--panel:#0f1011;--hover:#16181b;--ink:#f7f8f8;--text:#d0d6e0;--mut:#8a8f98;
+--line:#23252a;--acc:#98a2f7;--brand:#5e6ad2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;
+font:16px/1.65 Inter,"Inter Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:3rem 1.5rem 5rem}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+pre,dd,td{overflow-wrap:anywhere}
+header.site{position:sticky;top:0;z-index:9;background:rgba(8,9,10,.85);backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line)}
+header.site .wrap{padding:.8rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 2rem}
+.brand{color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.15rem}
+nav a{color:var(--mut);font-size:.875rem;font-weight:500;padding:.3rem .7rem;border-radius:6px}
+nav a:hover,nav a[aria-current]{color:var(--ink);background:var(--hover);text-decoration:none}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(1.75rem,3.6vw,2.5rem);font-weight:600;line-height:1.18;letter-spacing:-.022em;margin:.75rem 0 1rem}
+h2{font-size:1.3rem;font-weight:600;letter-spacing:-.014em;margin:3.25rem 0 1rem}
+h3{font-size:1rem;font-weight:600;margin:1.6rem 0 .4rem}
+p,main>ul{max-width:48rem}
+.meta{color:var(--mut);font-size:.875rem}
+.lede{font-size:1.13rem;line-height:1.6;color:var(--mut);max-width:46rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#ff8b7b}
+.hero{padding:4rem 0 1rem}
+.hero h1{font-size:clamp(2.4rem,6.5vw,4rem);line-height:1.05;letter-spacing:-.035em;margin:1rem 0 1.25rem}
+.eyebrow{display:inline-block;color:var(--text);font-size:.82rem;font-weight:500;border:1px solid var(--line);
+background:var(--panel);border-radius:999px;padding:.25rem .85rem;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.75rem 0 0}
+.btn{font-size:.94rem;font-weight:500;padding:.55rem 1.1rem;border-radius:8px;border:1px solid var(--line);
+background:var(--panel);color:var(--ink)}
+.btn:hover{background:var(--hover);text-decoration:none}
+.btn.main{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.main:hover{background:#6b77de}
+ul.stats{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));
+margin:3.5rem 0 0;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+ul.stats li{color:var(--mut);font-size:.875rem;padding:1.3rem 1.5rem}
+ul.stats b{display:block;font-size:2rem;font-weight:600;line-height:1.2;letter-spacing:-.03em;color:var(--ink);
+font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0;max-width:none;border-top:1px solid var(--line)}
+ul.plain li{padding:.95rem .75rem;border-bottom:1px solid var(--line);transition:background .15s}
+ul.plain li:hover{background:var(--panel)}
+ul.plain a{color:var(--ink);font-weight:500}
+ul.cards{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+ul.cards li{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.4rem 1.5rem;transition:border-color .15s,background .15s}
+ul.cards li:hover{border-color:#3a3d45;background:var(--hover)}
+ul.cards a{display:inline-block;color:var(--ink);font-weight:600;line-height:1.45;margin-bottom:.4rem}
+table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);padding:.75rem .8rem;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;background:var(--panel);
+padding:.2rem .75rem;margin:.2rem .2rem .2rem 0;font-size:.84rem;color:var(--text)}
+.tag:hover{border-color:#3a3d45;background:var(--hover);color:var(--ink);text-decoration:none}
+.note,.warn{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;background:var(--panel);
+padding:.9rem 1.1rem;margin:1.25rem 0;font-size:.94rem}
+.warn{border-left-color:#e5a13b}
+.summary{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.5rem 1.75rem;margin:2.5rem 0}
+.summary h2{margin-top:0}
+dl.bib{display:grid;grid-template-columns:9rem 1fr;margin:2rem 0;border-top:1px solid var(--line);font-size:.94rem}
+dl.bib dt,dl.bib dd{margin:0;padding:.7rem 0;border-bottom:1px solid var(--line)}
+dl.bib dt{color:var(--mut)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+code{background:var(--panel);padding:.1rem .3rem;border-radius:4px;font-size:.9em}
+pre{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);padding:1.1rem 1.25rem;border-radius:10px;font-size:.84rem}
+footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:.875rem}
+footer.site .wrap{padding:2.25rem 1.5rem 3rem}
+footer.site a{color:var(--text)}
+@media(max-width:40rem){header.site{position:static}.wrap{padding-top:2rem}.hero{padding-top:1.5rem}dl.bib{grid-template-columns:1fr}
+dl.bib dt{border:0;padding-bottom:0}dl.bib dd{padding-top:.1rem}.summary{padding:1.25rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{:root{color-scheme:light;--bg:#fff;--panel:#fff;--ink:#000;--text:#111;--mut:#444;--line:#ccc;--acc:#000}
+header.site{position:static}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Artificial intelligence in periodontics", "url": "https://pkr2180.github.io/guides/ai-in-periodontics/", "description": "Artificial intelligence in periodontics covers three main uses: finding disease from images, biomarkers and records, predicting how a patient or tooth will respond to treatment, and studying the biology behind the disease. This page groups the papers and open projects by Dr. Pradeep Kumar Yadalam mainly on the first two; the bioinformatics guide covers the third. Many are early studies on small or single-centre data, so read each paper's limits before using a result in the clinic.", "about": "Artificial intelligence in periodontics", "author": {"@id": "https://pkr2180.github.io/#person"}, "hasPart": [{"@type": "ScholarlyArticle", "name": "Diagnostic accuracy and clinical readiness of deep learning for periodontal bone-loss detection and staging on two-dimensional dental radiographs: A systematic review and meta-analysis", "url": "https://pkr2180.github.io/publications/diagnostic-accuracy-and-clinical-readiness-of-deep-learning-for-periodontal/"}, {"@type": "ScholarlyArticle", "name": "Reconceptualizing gingival keratinization: from epithelial autonomy to artificial intelligence-driven therapeutic planning", "url": "https://pkr2180.github.io/publications/reconceptualizing-gingival-keratinization-from-epithelial-autonomy-to/"}, {"@type": "ScholarlyArticle", "name": "PERIODONTAL-AI HARMONIZATION PROTOCOL (PAIHP): A MODULAR FRAMEWORK FOR STANDARDIZING AI PIPELINES IN PERIODONTAL CLINICAL", "url": "https://pkr2180.github.io/publications/periodontal-ai-harmonization-protocol-paihp-a-modular-framework-for/"}, {"@type": "ScholarlyArticle", "name": "Artificial Intelligence Models for Diagnosis of Periodontitis Using Non-Invasive Biological Markers: A Systematic Review and Meta-Analysis of Patient-Based Studies", "url": "https://pkr2180.github.io/publications/artificial-intelligence-models-for-diagnosis-of-periodontitis-using-non/"}, {"@type": "ScholarlyArticle", "name": "PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction", "url": "https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/"}, {"@type": "ScholarlyArticle", "name": "Early Response-driven Tooth Survival Prognostication after Periodontal Therapy: A Cox-based Machine Learning Survival Model", "url": "https://pkr2180.github.io/publications/early-response-driven-tooth-survival-prognostication-after-periodontal-therapy/"}, {"@type": "ScholarlyArticle", "name": "Comparing polynomial regression and exponential growth model in predicting recession gain based on clinical gingival recession", "url": "https://pkr2180.github.io/publications/comparing-polynomial-regression-and-exponential-growth-model-in-predicting/"}, {"@type": "ScholarlyArticle", "name": "Keras Slim ResNet-Based Prediction of Furcation Management Recommendations Among Dentists", "url": "https://pkr2180.github.io/publications/keras-slim-resnet-based-prediction-of-furcation-management-recommendations/"}, {"@type": "ScholarlyArticle", "name": "AI-Driven Stratification of Gingival Inflammation Progression During Orthodontic Aligner Therapy: A Dynamic Modeling Approach", "url": "https://pkr2180.github.io/publications/ai-driven-stratification-of-gingival-inflammation-progression-during/"}, {"@type": "ScholarlyArticle", "name": "Causal digital twin modeling of periodontal healing: personalized prediction of low-level laser therapy benefit using a tooth-graph ODE transformer", "url": "https://pkr2180.github.io/publications/causal-digital-twin-modeling-of-periodontal-healing-personalized-prediction-of/"}, {"@type": "ScholarlyArticle", "name": "MACHINE LEARNING MODELS FOR PREDICTING TREATMENT OUTCOMES IN PERIODONTAL THERAPY: LASER VS. CURETTAGE", "url": "https://pkr2180.github.io/publications/machine-learning-models-for-predicting-treatment-outcomes-in-periodontal/"}, {"@type": "ScholarlyArticle", "name": "FORECASTING POST-PERIODONTAL SURGERY HEALING USING FEDERATED DQN MODELS: WHEN REINFORCEMENT LEARNING ISN'T ENOUGH", "url": "https://pkr2180.github.io/publications/forecasting-post-periodontal-surgery-healing-using-federated-dqn-models-when/"}, {"@type": "ScholarlyArticle", "name": "FEDERATED DEEP Q-LEARNING WITH SELF-SUPERVISED ENCODING AND RAG-BASED REWARD SHAPING FOR LASER TREATMENT RECOMMENDATION", "url": "https://pkr2180.github.io/publications/federated-deep-q-learning-with-self-supervised-encoding-and-rag-based-reward/"}, {"@type": "ScholarlyArticle", "name": "Prediction and Classification of Single Tooth Recession Using deep neural networks", "url": "https://pkr2180.github.io/publications/prediction-and-classification-of-single-tooth-recession-using-deep-neural/"}, {"@type": "ScholarlyArticle", "name": "Prediction of Multiple Recession in Lower Anterior Using Artificial Intelligence", "url": "https://pkr2180.github.io/publications/prediction-of-multiple-recession-in-lower-anterior-using-artificial-intelligence/"}, {"@type": "ScholarlyArticle", "name": "Evaluation of the predictors of tooth loss using artificial intelligence-based machine learning approach: A retrospective study", "url": "https://pkr2180.github.io/publications/evaluation-of-the-predictors-of-tooth-loss-using-artificial-intelligence-based/"}, {"@type": "ScholarlyArticle", "name": "Machine Learning Predicts Patient Tangible Outcomes After Dental Implant Surgery", "url": "https://pkr2180.github.io/publications/machine-learning-predicts-patient-tangible-outcomes-after-dental-implant-surgery/"}, {"@type": "ScholarlyArticle", "name": "PerioFM-Calib: A multi-task deep learning framework for high-sensitivity detection of severe radiographic bone loss on periapical radiographs with preliminary uncertainty assessment", "url": "https://pkr2180.github.io/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/"}, {"@type": "ScholarlyArticle", "name": "Latent-space clustering and feature interpretation in GraphCROC-Encoded periodontal disease, focusing on anterior and posterior bone loss prediction", "url": "https://pkr2180.github.io/publications/latent-space-clustering-and-feature-interpretation-in-graphcroc-encoded/"}, {"@type": "ScholarlyArticle", "name": "Simulated Machine Learning Framework for Predicting Periodontal Bone Loss Using Clinical and Biomarker Data", "url": "https://pkr2180.github.io/publications/simulated-machine-learning-framework-for-predicting-periodontal-bone-loss-using/"}, {"@type": "ScholarlyArticle", "name": "A hybrid MMBERT framework for classifying periodontal bone loss: Integrating visual and textual information", "url": "https://pkr2180.github.io/publications/a-hybrid-mmbert-framework-for-classifying-periodontal-bone-loss-integrating/"}, {"@type": "ScholarlyArticle", "name": "A novel dual embedding few-shot learning approach for classifying bone loss using orthopantomogram radiographic notes", "url": "https://pkr2180.github.io/publications/a-novel-dual-embedding-few-shot-learning-approach-for-classifying-bone-loss/"}, {"@type": "ScholarlyArticle", "name": "Interpretable Logistic Modeling of Multi-Agent Cytotoxicity in Gingival Cells: A Mechanistic-Computational Framework for Periodontal Survival Prediction", "url": "https://pkr2180.github.io/publications/interpretable-logistic-modeling-of-multi-agent-cytotoxicity-in-gingival-cells-a/"}, {"@type": "ScholarlyArticle", "name": "Denoising autoencoder framework for reconstructing missing periodontal clinical records", "url": "https://pkr2180.github.io/publications/denoising-autoencoder-framework-for-reconstructing-missing-periodontal-clinical/"}, {"@type": "ScholarlyArticle", "name": "RECONSTRUCTING PERIODONTAL-CLINICAL GRAPHS: AN AUTOENCODER APPROACH TO UNVEIL ANAEMIA RISK", "url": "https://pkr2180.github.io/publications/reconstructing-periodontal-clinical-graphs-an-autoencoder-approach-to-unveil/"}, {"@type": "ScholarlyArticle", "name": "Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip", "url": "https://pkr2180.github.io/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/"}, {"@type": "ScholarlyArticle", "name": "Artificial Intelligence (AI)-Based Detection of Anaemia Using the Clinical Appearance of the Gingiva", "url": "https://pkr2180.github.io/publications/artificial-intelligence-ai-based-detection-of-anaemia-using-the-clinical/"}, {"@type": "ScholarlyArticle", "name": "Classification and prediction of smoker melanosis in gingiva using SqueezeNet algorithms", "url": "https://pkr2180.github.io/publications/classification-and-prediction-of-smoker-melanosis-in-gingiva-using-squeezenet/"}, {"@type": "ScholarlyArticle", "name": "Disease as Hysteresis: Agentic AI and VAE Latent Space Analysis Uncover Irreversible State Transitions in Periodontal Tissue", "url": "https://pkr2180.github.io/publications/disease-as-hysteresis-agentic-ai-and-vae-latent-space-analysis-uncover/"}, {"@type": "ScholarlyArticle", "name": "DEEP-LEARNING–AUGMENTED IN-SILICO MODELING OF HOST IMMUNE DYNAMICS DURING PERIODONTAL INFECTION", "url": "https://pkr2180.github.io/publications/deep-learning-augmented-in-silico-modeling-of-host-immune-dynamics-during/"}, {"@type": "ScholarlyArticle", "name": "MACHINE-LEARNING CLASSIFIER FOR LIVER DISEASE AND PERIODONTITIS USING BIOCHEMICAL AND CLINICAL PARAMETERS", "url": "https://pkr2180.github.io/publications/machine-learning-classifier-for-liver-disease-and-periodontitis-using/"}, {"@type": "ScholarlyArticle", "name": "Light gradient boost tree classifier predictions on appendicitis with periodontal disease from biochemical and clinical parameters", "url": "https://pkr2180.github.io/publications/light-gradient-boost-tree-classifier-predictions-on-appendicitis-with/"}, {"@type": "ScholarlyArticle", "name": "Advanced machine learning for estimating vascular occlusion percentage in patients with ischemic heart disease and periodontitis", "url": "https://pkr2180.github.io/publications/advanced-machine-learning-for-estimating-vascular-occlusion-percentage-in/"}, {"@type": "SoftwareSourceCode", "name": "Furcation detection benchmark on panoramic radiographs", "url": "https://pkr2180.github.io/projects/furcation-detection-benchmark/"}, {"@type": "SoftwareSourceCode", "name": "Bone-level measurement on periapical radiographs (DenPAR)", "url": "https://pkr2180.github.io/projects/opengeotrust-periosam-denpar/"}, {"@type": "SoftwareSourceCode", "name": "GingTransNet: gingivitis grading from photographs", "url": "https://pkr2180.github.io/projects/gingtransnet-results/"}, {"@type": "SoftwareSourceCode", "name": "Virtual periodontal tissue: identifiability test", "url": "https://pkr2180.github.io/projects/perio-virtual-cell/"}, {"@type": "SoftwareSourceCode", "name": "TopoEpi-ODE-X: histone-related gene programmes in periodontitis", "url": "https://pkr2180.github.io/projects/topoepi-ode-x-v2/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Pradeep Kumar Yadalam</a><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/guides/" aria-current=true>Guides</a><a href="/projects/">Projects</a><a href="/questions/">Questions</a><a href="/research/">Research</a><a href="/topics/">Topics</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a></p>
+<h1>Artificial intelligence in periodontics</h1>
+<p class="lede">How is AI used to diagnose, predict and treat gum disease?</p>
+<p>Artificial intelligence in periodontics covers three main uses: finding disease from images, biomarkers and records, predicting how a patient or tooth will respond to treatment, and studying the biology behind the disease. This page groups the papers and open projects by Dr. Pradeep Kumar Yadalam mainly on the first two; the bioinformatics guide covers the third. Many are early studies on small or single-centre data, so read each paper&#x27;s limits before using a result in the clinic.</p>
+<p><a class="tag" href="#reviews-and-frameworks">Reviews and frameworks (4)</a> <a class="tag" href="#predicting-treatment-response-and-prognosis">Predicting treatment response and prognosis (13)</a> <a class="tag" href="#bone-loss-and-furcation">Bone loss and furcation (5)</a> <a class="tag" href="#gingival-findings-from-images-and-records">Gingival findings from images and records (6)</a> <a class="tag" href="#disease-modelling-and-links-with-general-health">Disease modelling and links with general health (5)</a> <a class="tag" href="#open-projects">Open projects</a></p>
+<h2 id="reviews-and-frameworks">Reviews and frameworks</h2><ul class="plain">
+<li><a href="/publications/diagnostic-accuracy-and-clinical-readiness-of-deep-learning-for-periodontal/">Diagnostic accuracy and clinical readiness of deep learning for periodontal bone-loss detection and staging on two-dimensional dental radiographs: A systematic review and meta-analysis</a><br><span class="meta">Journal of clinical and experimental dentistry &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/reconceptualizing-gingival-keratinization-from-epithelial-autonomy-to/">Reconceptualizing gingival keratinization: from epithelial autonomy to artificial intelligence-driven therapeutic planning</a><br><span class="meta">Odontology &middot; 2026 &middot; Review &middot; Cited by 1</span></li>
+<li><a href="/publications/periodontal-ai-harmonization-protocol-paihp-a-modular-framework-for/">PERIODONTAL-AI HARMONIZATION PROTOCOL (PAIHP): A MODULAR FRAMEWORK FOR STANDARDIZING AI PIPELINES IN PERIODONTAL CLINICAL</a><br><span class="meta">BULLETIN OF STOMATOLOGY AND MAXILLOFACIAL SURGERY &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/artificial-intelligence-models-for-diagnosis-of-periodontitis-using-non/">Artificial Intelligence Models for Diagnosis of Periodontitis Using Non-Invasive Biological Markers: A Systematic Review and Meta-Analysis of Patient-Based Studies</a><br><span class="meta">Medical sciences (Basel, Switzerland) &middot; 2025 &middot; Review &middot; Open access &middot; Cited by 24</span><ul>
+<li>Pooled sensitivity was 0.89 (95% CI 0.84-0.93) and pooled specificity was 0.87 (95% CI 0.80-0.92).</li>
+<li>The summary AUC was 0.92. Individual studies ranged from 0.83 to 0.96.</li>
+<li>Models using saliva had a higher pooled AUC (0.94) than those using gum fluid or immune markers (0.89).</li>
+</ul></li>
+</ul>
+<h2 id="predicting-treatment-response-and-prognosis">Predicting treatment response and prognosis</h2><ul class="plain">
+<li><a href="/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/">PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction</a><br><span class="meta">Frontiers in physiology &middot; 2026 &middot; Open access</span><ul>
+<li>Logistic regression was the best model for identifying poor responders, with a test AUROC of 0.69 (95% CI 0.59-0.80).</li>
+<li>Random forest was best at predicting remaining deep pockets (AUROC 0.76).</li>
+<li>Disease stage and baseline clinical attachment level alone did as well as the full model (AUROC 0.71 versus 0.69).</li>
+<li>No quantum model beat the classical models. The best quantum model reached an AUROC of 0.63.</li>
+</ul></li>
+<li><a href="/publications/early-response-driven-tooth-survival-prognostication-after-periodontal-therapy/">Early Response-driven Tooth Survival Prognostication after Periodontal Therapy: A Cox-based Machine Learning Survival Model</a><br><span class="meta">JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/comparing-polynomial-regression-and-exponential-growth-model-in-predicting/">Comparing polynomial regression and exponential growth model in predicting recession gain based on clinical gingival recession</a><br><span class="meta">Minerva Dental and Oral Science &middot; 2026 &middot; Cited by 1</span></li>
+<li><a href="/publications/keras-slim-resnet-based-prediction-of-furcation-management-recommendations/">Keras Slim ResNet-Based Prediction of Furcation Management Recommendations Among Dentists</a><br><span class="meta">International journal of dentistry &middot; 2026 &middot; Open access &middot; Cited by 1</span></li>
+<li><a href="/publications/ai-driven-stratification-of-gingival-inflammation-progression-during/">AI-Driven Stratification of Gingival Inflammation Progression During Orthodontic Aligner Therapy: A Dynamic Modeling Approach</a><br><span class="meta">2026 12th International Conference on Communication and Signal Processing (ICCSP) &middot; 2026 &middot; Conference paper &middot; Cited by 1</span></li>
+<li><a href="/publications/causal-digital-twin-modeling-of-periodontal-healing-personalized-prediction-of/">Causal digital twin modeling of periodontal healing: personalized prediction of low-level laser therapy benefit using a tooth-graph ODE transformer</a><br><span class="meta">Frontiers in dental medicine &middot; 2026 &middot; Open access &middot; Cited by 5</span></li>
+<li><a href="/publications/machine-learning-models-for-predicting-treatment-outcomes-in-periodontal/">MACHINE LEARNING MODELS FOR PREDICTING TREATMENT OUTCOMES IN PERIODONTAL THERAPY: LASER VS. CURETTAGE</a><br><span class="meta">BULLETIN OF STOMATOLOGY AND MAXILLOFACIAL SURGERY &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/forecasting-post-periodontal-surgery-healing-using-federated-dqn-models-when/">FORECASTING POST-PERIODONTAL SURGERY HEALING USING FEDERATED DQN MODELS: WHEN REINFORCEMENT LEARNING ISN&#x27;T ENOUGH</a><br><span class="meta">BULLETIN OF STOMATOLOGY AND MAXILLOFACIAL SURGERY &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/federated-deep-q-learning-with-self-supervised-encoding-and-rag-based-reward/">FEDERATED DEEP Q-LEARNING WITH SELF-SUPERVISED ENCODING AND RAG-BASED REWARD SHAPING FOR LASER TREATMENT RECOMMENDATION</a><br><span class="meta">BULLETIN OF STOMATOLOGY AND MAXILLOFACIAL SURGERY &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/prediction-and-classification-of-single-tooth-recession-using-deep-neural/">Prediction and Classification of Single Tooth Recession Using deep neural networks</a><br><span class="meta">South Eastern European Journal of Public Health &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/prediction-of-multiple-recession-in-lower-anterior-using-artificial-intelligence/">Prediction of Multiple Recession in Lower Anterior Using Artificial Intelligence</a><br><span class="meta">South Eastern European Journal of Public Health &middot; 2025 &middot; Open access &middot; Cited by 3</span></li>
+<li><a href="/publications/evaluation-of-the-predictors-of-tooth-loss-using-artificial-intelligence-based/">Evaluation of the predictors of tooth loss using artificial intelligence-based machine learning approach: A retrospective study</a><br><span class="meta">Journal of Indian Society of Periodontology &middot; 2025 &middot; Open access &middot; Cited by 15</span></li>
+<li><a href="/publications/machine-learning-predicts-patient-tangible-outcomes-after-dental-implant-surgery/">Machine Learning Predicts Patient Tangible Outcomes After Dental Implant Surgery</a><br><span class="meta">IEEE Access &middot; 2022 &middot; Open access &middot; Cited by 35</span><ul>
+<li>The model predicted pain after surgery with 89.6% accuracy.</li>
+<li>Its root mean squared error was 0.108 on normalised data.</li>
+</ul></li>
+</ul>
+<h2 id="bone-loss-and-furcation">Bone loss and furcation</h2><ul class="plain">
+<li><a href="/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/">PerioFM-Calib: A multi-task deep learning framework for high-sensitivity detection of severe radiographic bone loss on periapical radiographs with preliminary uncertainty assessment</a><br><span class="meta">Journal of clinical and experimental dentistry &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/latent-space-clustering-and-feature-interpretation-in-graphcroc-encoded/">Latent-space clustering and feature interpretation in GraphCROC-Encoded periodontal disease, focusing on anterior and posterior bone loss prediction</a><br><span class="meta">Journal of oral biology and craniofacial research &middot; 2026 &middot; Open access &middot; Cited by 1</span></li>
+<li><a href="/publications/simulated-machine-learning-framework-for-predicting-periodontal-bone-loss-using/">Simulated Machine Learning Framework for Predicting Periodontal Bone Loss Using Clinical and Biomarker Data</a><br><span class="meta">2026 12th International Conference on Communication and Signal Processing (ICCSP) &middot; 2026 &middot; Conference paper</span></li>
+<li><a href="/publications/a-hybrid-mmbert-framework-for-classifying-periodontal-bone-loss-integrating/">A hybrid MMBERT framework for classifying periodontal bone loss: Integrating visual and textual information</a><br><span class="meta">Journal of oral biology and craniofacial research &middot; 2026 &middot; Open access &middot; Cited by 2</span></li>
+<li><a href="/publications/a-novel-dual-embedding-few-shot-learning-approach-for-classifying-bone-loss/">A novel dual embedding few-shot learning approach for classifying bone loss using orthopantomogram radiographic notes</a><br><span class="meta">Head &amp; face medicine &middot; 2025 &middot; Open access &middot; Cited by 10</span></li>
+</ul>
+<h2 id="gingival-findings-from-images-and-records">Gingival findings from images and records</h2><ul class="plain">
+<li><a href="/publications/interpretable-logistic-modeling-of-multi-agent-cytotoxicity-in-gingival-cells-a/">Interpretable Logistic Modeling of Multi-Agent Cytotoxicity in Gingival Cells: A Mechanistic-Computational Framework for Periodontal Survival Prediction</a><br><span class="meta">2026 12th International Conference on Communication and Signal Processing (ICCSP) &middot; 2026 &middot; Conference paper</span></li>
+<li><a href="/publications/denoising-autoencoder-framework-for-reconstructing-missing-periodontal-clinical/">Denoising autoencoder framework for reconstructing missing periodontal clinical records</a><br><span class="meta">Frontiers in dental medicine &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/reconstructing-periodontal-clinical-graphs-an-autoencoder-approach-to-unveil/">RECONSTRUCTING PERIODONTAL-CLINICAL GRAPHS: AN AUTOENCODER APPROACH TO UNVEIL ANAEMIA RISK</a><br><span class="meta">BULLETIN OF STOMATOLOGY AND MAXILLOFACIAL SURGERY &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/squeezenet-based-image-classification-and-prediction-of-high-frenal-attachment/">Squeezenet-based Image Classification and Prediction of High Frenal Attachment in the Upper Lip</a><br><span class="meta">South Eastern European Journal of Public Health &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/artificial-intelligence-ai-based-detection-of-anaemia-using-the-clinical/">Artificial Intelligence (AI)-Based Detection of Anaemia Using the Clinical Appearance of the Gingiva</a><br><span class="meta">Cureus &middot; 2024 &middot; Open access &middot; Cited by 19</span><ul>
+<li>Logistic regression performed best, with an AUC of 0.85.</li>
+<li>The other two models had AUC values of 0.78 and 0.77.</li>
+</ul></li>
+<li><a href="/publications/classification-and-prediction-of-smoker-melanosis-in-gingiva-using-squeezenet/">Classification and prediction of smoker melanosis in gingiva using SqueezeNet algorithms</a><br><span class="meta">Oral Surgery &middot; 2024 &middot; Cited by 7</span></li>
+</ul>
+<h2 id="disease-modelling-and-links-with-general-health">Disease modelling and links with general health</h2><ul class="plain">
+<li><a href="/publications/disease-as-hysteresis-agentic-ai-and-vae-latent-space-analysis-uncover/">Disease as Hysteresis: Agentic AI and VAE Latent Space Analysis Uncover Irreversible State Transitions in Periodontal Tissue</a><br><span class="meta">bioRxiv (Cold Spring Harbor Laboratory) &middot; 2026 &middot; Preprint &middot; Open access</span></li>
+<li><a href="/publications/deep-learning-augmented-in-silico-modeling-of-host-immune-dynamics-during/">DEEP-LEARNING–AUGMENTED IN-SILICO MODELING OF HOST IMMUNE DYNAMICS DURING PERIODONTAL INFECTION</a><br><span class="meta">BULLETIN OF STOMATOLOGY AND MAXILLOFACIAL SURGERY &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/machine-learning-classifier-for-liver-disease-and-periodontitis-using/">MACHINE-LEARNING CLASSIFIER FOR LIVER DISEASE AND PERIODONTITIS USING BIOCHEMICAL AND CLINICAL PARAMETERS</a><br><span class="meta">ACTA BIOCLINICA &middot; 2025</span></li>
+<li><a href="/publications/light-gradient-boost-tree-classifier-predictions-on-appendicitis-with/">Light gradient boost tree classifier predictions on appendicitis with periodontal disease from biochemical and clinical parameters</a><br><span class="meta">Frontiers in oral health &middot; 2024 &middot; Open access &middot; Cited by 12</span></li>
+<li><a href="/publications/advanced-machine-learning-for-estimating-vascular-occlusion-percentage-in/">Advanced machine learning for estimating vascular occlusion percentage in patients with ischemic heart disease and periodontitis</a><br><span class="meta">International journal of cardiology. Cardiovascular risk and prevention &middot; 2024 &middot; Editorial &middot; Open access &middot; Cited by 10</span></li>
+</ul>
+<h2 id="open-projects">Open projects</h2><ul class="cards">
+<li>How well can AI detect furcation lesions on panoramic dental radiographs?<br><a href="/projects/furcation-detection-benchmark/">Furcation detection benchmark on panoramic radiographs</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Do good segmentation scores mean that AI measures periodontal bone level correctly?<br><a href="/projects/opengeotrust-periosam-denpar/">Bone-level measurement on periapical radiographs (DenPAR)</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Can deep learning grade gingivitis from intraoral photographs?<br><a href="/projects/gingtransnet-results/">GingTransNet: gingivitis grading from photographs</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Can a virtual periodontal tissue explain why one site healed by repair instead of regeneration?<br><a href="/projects/perio-virtual-cell/">Virtual periodontal tissue: identifiability test</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Can gene expression tell diseased from healthy gum tissue across independent studies?<br><a href="/projects/topoepi-ode-x-v2/">TopoEpi-ODE-X: histone-related gene programmes in periodontitis</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+</ul>
+<h2>Other guides</h2><ul><li><a href="/guides/dental-imaging-ai/">AI for dental images and radiographs</a></li><li><a href="/guides/bioinformatics-in-periodontics/">Bioinformatics in periodontics and oral disease</a></li></ul>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-30. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

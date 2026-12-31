@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090a">
+<title>Open research projects: dental AI and bioinformatics | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Open code and results by Pradeep Kumar Yadalam: Furcation detection benchmark on panoramic radiographs; Bone-level measurement on periapical radiographs (DenPAR); GingTransNet: gingivitis grading from photographs; Oral lesion detection from intraoral photographs.">
+<link rel="canonical" href="https://pkr2180.github.io/projects/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pradeep Kumar Yadalam">
+<meta property="og:title" content="Open research projects: dental AI and bioinformatics | Pradeep Kumar Yadalam">
+<meta property="og:description" content="Open code and results by Pradeep Kumar Yadalam: Furcation detection benchmark on panoramic radiographs; Bone-level measurement on periapical radiographs (DenPAR); GingTransNet: gingivitis grading...">
+<meta property="og:url" content="https://pkr2180.github.io/projects/">
+<meta property="og:image" content="https://pkr2180.github.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pradeep Kumar Yadalam, Periodontist and AI researcher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Open research projects: dental AI and bioinformatics | Pradeep Kumar Yadalam">
+<meta name="twitter:description" content="Open code and results by Pradeep Kumar Yadalam: Furcation detection benchmark on panoramic radiographs; Bone-level measurement on periapical radiographs (DenPAR); GingTransNet: gingivitis grading...">
+<meta name="twitter:image" content="https://pkr2180.github.io/social-card.png">
+<style>:root{color-scheme:dark;--bg:#08090a;--panel:#0f1011;--hover:#16181b;--ink:#f7f8f8;--text:#d0d6e0;--mut:#8a8f98;
+--line:#23252a;--acc:#98a2f7;--brand:#5e6ad2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;
+font:16px/1.65 Inter,"Inter Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:3rem 1.5rem 5rem}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+pre,dd,td{overflow-wrap:anywhere}
+header.site{position:sticky;top:0;z-index:9;background:rgba(8,9,10,.85);backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line)}
+header.site .wrap{padding:.8rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 2rem}
+.brand{color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.15rem}
+nav a{color:var(--mut);font-size:.875rem;font-weight:500;padding:.3rem .7rem;border-radius:6px}
+nav a:hover,nav a[aria-current]{color:var(--ink);background:var(--hover);text-decoration:none}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(1.75rem,3.6vw,2.5rem);font-weight:600;line-height:1.18;letter-spacing:-.022em;margin:.75rem 0 1rem}
+h2{font-size:1.3rem;font-weight:600;letter-spacing:-.014em;margin:3.25rem 0 1rem}
+h3{font-size:1rem;font-weight:600;margin:1.6rem 0 .4rem}
+p,main>ul{max-width:48rem}
+.meta{color:var(--mut);font-size:.875rem}
+.lede{font-size:1.13rem;line-height:1.6;color:var(--mut);max-width:46rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#ff8b7b}
+.hero{padding:4rem 0 1rem}
+.hero h1{font-size:clamp(2.4rem,6.5vw,4rem);line-height:1.05;letter-spacing:-.035em;margin:1rem 0 1.25rem}
+.eyebrow{display:inline-block;color:var(--text);font-size:.82rem;font-weight:500;border:1px solid var(--line);
+background:var(--panel);border-radius:999px;padding:.25rem .85rem;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.75rem 0 0}
+.btn{font-size:.94rem;font-weight:500;padding:.55rem 1.1rem;border-radius:8px;border:1px solid var(--line);
+background:var(--panel);color:var(--ink)}
+.btn:hover{background:var(--hover);text-decoration:none}
+.btn.main{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.main:hover{background:#6b77de}
+ul.stats{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));
+margin:3.5rem 0 0;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+ul.stats li{color:var(--mut);font-size:.875rem;padding:1.3rem 1.5rem}
+ul.stats b{display:block;font-size:2rem;font-weight:600;line-height:1.2;letter-spacing:-.03em;color:var(--ink);
+font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0;max-width:none;border-top:1px solid var(--line)}
+ul.plain li{padding:.95rem .75rem;border-bottom:1px solid var(--line);transition:background .15s}
+ul.plain li:hover{background:var(--panel)}
+ul.plain a{color:var(--ink);font-weight:500}
+ul.cards{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+ul.cards li{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.4rem 1.5rem;transition:border-color .15s,background .15s}
+ul.cards li:hover{border-color:#3a3d45;background:var(--hover)}
+ul.cards a{display:inline-block;color:var(--ink);font-weight:600;line-height:1.45;margin-bottom:.4rem}
+table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);padding:.75rem .8rem;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;background:var(--panel);
+padding:.2rem .75rem;margin:.2rem .2rem .2rem 0;font-size:.84rem;color:var(--text)}
+.tag:hover{border-color:#3a3d45;background:var(--hover);color:var(--ink);text-decoration:none}
+.note,.warn{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;background:var(--panel);
+padding:.9rem 1.1rem;margin:1.25rem 0;font-size:.94rem}
+.warn{border-left-color:#e5a13b}
+.summary{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.5rem 1.75rem;margin:2.5rem 0}
+.summary h2{margin-top:0}
+dl.bib{display:grid;grid-template-columns:9rem 1fr;margin:2rem 0;border-top:1px solid var(--line);font-size:.94rem}
+dl.bib dt,dl.bib dd{margin:0;padding:.7rem 0;border-bottom:1px solid var(--line)}
+dl.bib dt{color:var(--mut)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+code{background:var(--panel);padding:.1rem .3rem;border-radius:4px;font-size:.9em}
+pre{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);padding:1.1rem 1.25rem;border-radius:10px;font-size:.84rem}
+footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:.875rem}
+footer.site .wrap{padding:2.25rem 1.5rem 3rem}
+footer.site a{color:var(--text)}
+@media(max-width:40rem){header.site{position:static}.wrap{padding-top:2rem}.hero{padding-top:1.5rem}dl.bib{grid-template-columns:1fr}
+dl.bib dt{border:0;padding-bottom:0}dl.bib dd{padding-top:.1rem}.summary{padding:1.25rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{:root{color-scheme:light;--bg:#fff;--panel:#fff;--ink:#000;--text:#111;--mut:#444;--line:#ccc;--acc:#000}
+header.site{position:static}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Projects", "url": "https://pkr2180.github.io/projects/", "author": {"@id": "https://pkr2180.github.io/#person"}, "hasPart": [{"@type": "SoftwareSourceCode", "name": "Furcation detection benchmark on panoramic radiographs", "url": "https://pkr2180.github.io/projects/furcation-detection-benchmark/", "codeRepository": "https://github.com/Pkr2180/furcation-detection-benchmark"}, {"@type": "SoftwareSourceCode", "name": "Bone-level measurement on periapical radiographs (DenPAR)", "url": "https://pkr2180.github.io/projects/opengeotrust-periosam-denpar/", "codeRepository": "https://github.com/Pkr2180/opengeotrust-periosam-denpar"}, {"@type": "SoftwareSourceCode", "name": "GingTransNet: gingivitis grading from photographs", "url": "https://pkr2180.github.io/projects/gingtransnet-results/", "codeRepository": "https://github.com/Pkr2180/gingtransnet-results"}, {"@type": "SoftwareSourceCode", "name": "Oral lesion detection from intraoral photographs", "url": "https://pkr2180.github.io/projects/oral-lesion-swinb-layerwise/", "codeRepository": "https://github.com/Pkr2180/oral-lesion-swinb-layerwise"}, {"@type": "SoftwareSourceCode", "name": "Virtual periodontal tissue: identifiability test", "url": "https://pkr2180.github.io/projects/perio-virtual-cell/", "codeRepository": "https://github.com/Pkr2180/perio-virtual-cell"}, {"@type": "SoftwareSourceCode", "name": "TopoEpi-ODE-X: histone-related gene programmes in periodontitis", "url": "https://pkr2180.github.io/projects/topoepi-ode-x-v2/", "codeRepository": "https://github.com/Pkr2180/topoepi-ode-x-v2"}, {"@type": "SoftwareSourceCode", "name": "Host-drug link prediction in apical periodontitis", "url": "https://pkr2180.github.io/projects/endoperio-hgt-link-prediction/", "codeRepository": "https://github.com/Pkr2180/endoperio-hgt-link-prediction"}, {"@type": "SoftwareSourceCode", "name": "CRISPR knockout library for cementum regeneration", "url": "https://pkr2180.github.io/projects/cementum-crispr-screen/", "codeRepository": "https://github.com/Pkr2180/cementum-crispr-screen"}, {"@type": "SoftwareSourceCode", "name": "Donor-grouped validation and missed positives in omics", "url": "https://pkr2180.github.io/projects/donor-validation-missed-positives/", "codeRepository": "https://github.com/Pkr2180/donor-validation-missed-positives"}, {"@type": "SoftwareSourceCode", "name": "Do drug-response model rankings hold across studies?", "url": "https://pkr2180.github.io/projects/drug-response-rank-transfer/", "codeRepository": "https://github.com/Pkr2180/drug-response-rank-transfer"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Pradeep Kumar Yadalam</a><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/guides/">Guides</a><a href="/projects/" aria-current=true>Projects</a><a href="/questions/">Questions</a><a href="/research/">Research</a><a href="/topics/">Topics</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<h1>Projects</h1>
+<p class="lede">10 open projects in dental AI, imaging and bioinformatics, with code and results on GitHub.</p>
+<ul class="cards">
+<li>How well can AI detect furcation lesions on panoramic dental radiographs?<br><a href="/projects/furcation-detection-benchmark/">Furcation detection benchmark on panoramic radiographs</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Do good segmentation scores mean that AI measures periodontal bone level correctly?<br><a href="/projects/opengeotrust-periosam-denpar/">Bone-level measurement on periapical radiographs (DenPAR)</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Can deep learning grade gingivitis from intraoral photographs?<br><a href="/projects/gingtransnet-results/">GingTransNet: gingivitis grading from photographs</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Can AI find oral cancer and precancer lesions in mouth photographs from a new clinic?<br><a href="/projects/oral-lesion-swinb-layerwise/">Oral lesion detection from intraoral photographs</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Can a virtual periodontal tissue explain why one site healed by repair instead of regeneration?<br><a href="/projects/perio-virtual-cell/">Virtual periodontal tissue: identifiability test</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Can gene expression tell diseased from healthy gum tissue across independent studies?<br><a href="/projects/topoepi-ode-x-v2/">TopoEpi-ODE-X: histone-related gene programmes in periodontitis</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Can graph learning suggest links between drugs and host genes in apical periodontitis?<br><a href="/projects/endoperio-hgt-link-prediction/">Host-drug link prediction in apical periodontitis</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Which genes could a CRISPR screen test to understand cementum regeneration?<br><a href="/projects/cementum-crispr-screen/">CRISPR knockout library for cementum regeneration</a><br><span class="meta">Open code and results</span></li>
+<li>Does splitting data by donor make omics models safe to compare?<br><a href="/projects/donor-validation-missed-positives/">Donor-grouped validation and missed positives in omics</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Will the best drug-response model in one study also be best in another?<br><a href="/projects/drug-response-rank-transfer/">Do drug-response model rankings hold across studies?</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+</ul>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-30. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>
