@@ -190,10 +190,12 @@ def build(cfg):
         p["paper"] = next((r for r in good if p.get("doi") and r["doi"] == p["doi"]), None)
     pages = []
 
+    credentials = "MDS, PhD"
+    profile_name = f"Dr. {cfg['name']}, {credentials}"
     person = {
         "@context": "https://schema.org", "@type": "Person", "@id": base + "/#person",
         "name": cfg["name"], "alternateName": cfg["name_variants"],
-        "honorificPrefix": "Dr.", "identifier": f"https://orcid.org/{cfg['orcid']}",
+        "honorificPrefix": "Dr.", "honorificSuffix": credentials, "identifier": f"https://orcid.org/{cfg['orcid']}",
         "email": cfg["contact_email"], "url": base + "/", "description": cfg["bio_full"], "jobTitle": cfg["role_public"],
         "knowsAbout": ["Artificial intelligence", "Machine learning", "Computer vision", "Graph neural networks", "Language models", "Clinical prediction", "Bioinformatics", "Periodontics"] + [t["title"] for t in cfg["themes"]],
         "affiliation": {"@type": "Organization", "name": cfg["affiliation"],
@@ -451,7 +453,7 @@ def build(cfg):
         parts = []
         b = ['<p class="meta"><a href="/">Home</a> / <a href="/guides/">Guides</a></p>',
              f'<p class="eyebrow">{audience}</p><h1>{title}</h1>', f'<p class="lede">{desc}</p>',
-             f'<p>Selected work by <a href="/about/">Dr. {e(cfg["name"])}</a> and colleagues.</p>']
+             f'<p>Selected work by <a href="/about/">{e(profile_name)}</a> and colleagues.</p>']
         for question, answer, ids, repos in sections:
             records = [papers_by_slug[k] for k in ids if k in papers_by_slug]
             if not records and not repos:
@@ -530,7 +532,7 @@ def build(cfg):
     pinned = [r for d in cfg.get("featured_dois", []) for r in good if r["doi"] == d]
     top = sorted(good, key=cites, reverse=True)[:8]
     jr = len({r["journal"] for r in good if r["journal"]})
-    b = ['<section class="hero">', f'<p class="eyebrow">{e(cfg["role_public"])}</p>', f"<h1>Dr. {e(cfg['name'])}</h1>",
+    b = ['<section class="hero">', f'<p class="eyebrow">{e(cfg["role_public"])}</p>', f"<h1>{e(profile_name)}</h1>",
          f'<p class="lede">{e(cfg["bio_canonical"])}</p>',
          '<p class="btns"><a class="btn main" href="/guides/ai-research/">Explore AI research</a><a class="btn" href="/publications/">Browse publications</a>'
          '<a class="btn" href="/contact/">Contact</a></p></section>',
@@ -553,13 +555,13 @@ def build(cfg):
           '<h2>Research themes</h2><ul class="cards">' + "".join(
               f'<li><a href="/research/{t["slug"]}/">{e(t["title"])}</a><br><span class="meta">{e(t["question"])}</span></li>'
               for t in cfg["themes"]) + "</ul>"]
-    out("/", f"Dr. {cfg['name']} | AI Researcher and Periodontist", b, cfg["bio_canonical"], person,
+    out("/", f"{profile_name} | AI Researcher and Periodontist", b, cfg["bio_canonical"], person,
         f'<meta name="google-site-verification" content="{e(cfg["google_site_verification"])}">\n'
         if cfg.get("google_site_verification") else "", lastmod=max(asof, gd["updated"]))
 
     # ------------------------------------------------------------------- about
-    out("/about/", f"About | {cfg['name']}", [
-        f"<h1>About Dr. {e(cfg['name'])}</h1>", f"<p>{e(cfg['bio_full'])}</p>",
+    out("/about/", f"About | {profile_name}", [
+        f"<h1>About {e(profile_name)}</h1>", f"<p>{e(cfg['bio_full'])}</p>",
         "<table>", f"<tr><th>Name in publications</th><td>{e(cfg['name'])}; {e(cfg['name_initials_form'])}</td></tr>",
         f"<tr><th>Affiliation</th><td>{e(cfg['affiliation'])}</td></tr>",
         f'<tr><th>ORCID</th><td><a href="https://orcid.org/{cfg["orcid"]}">{cfg["orcid"]}</a></td></tr>',
@@ -591,8 +593,8 @@ def build(cfg):
 
     # ----------------------------------------------------------------- contact
     mail = cfg.get("contact_email")
-    out("/contact/", f"Contact | {cfg['name']}", [
-        "<h1>Contact</h1>", f"<p><strong>Dr. {e(cfg['name'])}</strong><br>{e(cfg['affiliation'])}</p>",
+    out("/contact/", f"Contact | {profile_name}", [
+        "<h1>Contact</h1>", f"<p><strong>{e(profile_name)}</strong><br>{e(cfg['affiliation'])}</p>",
         f'<p>Email: <a href="mailto:{e(mail)}">{e(mail)}</a></p>' if mail else
         f'<p>Researcher profile: <a href="https://orcid.org/{cfg["orcid"]}">orcid.org/{cfg["orcid"]}</a></p>',
         "<h2>Collaboration interests</h2><ul><li>Prediction of periodontal treatment outcomes</li>"
@@ -664,7 +666,7 @@ def build(cfg):
             "title": p["title"], "year": pj["updated"][:4], "journal": None, "doi": p.get("doi"), "retracted": False,
             "license": p["license"] or None, "url": f"{base}/projects/{p['repo']}/", "citation": p["cite"]}},
         ensure_ascii=False) for p in projects) + "\n")
-    head = [f"# {cfg['name']}", "", f"> {cfg['bio_full']}", "",
+    head = [f"# {profile_name}", "", f"> {cfg['bio_full']}", "",
             f"ORCID: https://orcid.org/{cfg['orcid']}", f"Email: {cfg['contact_email']}", f"Affiliation: {cfg['affiliation']}",
             f"Publications: {len(works)} (updated {asof})", ""]
     write(OUT / "llms-full.txt", "\n".join(head) + "\n" + "\n\n---\n\n".join([*map(passage, works), *map(proj_text, projects)]) + "\n")

@@ -1,4 +1,4 @@
-# Pradeep Kumar Yadalam
+# Dr. Pradeep Kumar Yadalam, MDS, PhD
 
 > Pradeep Kumar Yadalam is an AI researcher and periodontist in Chennai, India. He studies how machine learning models predict patient outcomes, interpret medical images and identify drug–gene relationships. At Saveetha Dental College and Hospitals, SIMATS, he studies questions ranging from how to detect pneumothorax on chest X-rays to how to predict treatment response in periodontitis. His work spans graph neural networks, language models, bioinformatics and digital twins. His open projects examine whether models generalize to new patients and whether rankings hold across independent studies.
 
