@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090a">
+<title>Machine learning benchmarks and open code | Pradeep Kumar Yadalam</title>
+<meta name="description" content="Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.">
+<link rel="canonical" href="https://pkr2180.github.io/guides/ai-engineering/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pradeep Kumar Yadalam">
+<meta property="og:title" content="Machine learning benchmarks and open code | Pradeep Kumar Yadalam">
+<meta property="og:description" content="Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.">
+<meta property="og:url" content="https://pkr2180.github.io/guides/ai-engineering/">
+<meta property="og:image" content="https://pkr2180.github.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pradeep Kumar Yadalam, AI researcher and periodontist">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Machine learning benchmarks and open code | Pradeep Kumar Yadalam">
+<meta name="twitter:description" content="Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.">
+<meta name="twitter:image" content="https://pkr2180.github.io/social-card.png">
+<style>:root{color-scheme:dark;--bg:#08090a;--panel:#0f1011;--hover:#16181b;--ink:#f7f8f8;--text:#d0d6e0;--mut:#8a8f98;
+--line:#23252a;--acc:#98a2f7;--brand:#5e6ad2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;
+font:16px/1.65 Inter,"Inter Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:3rem 1.5rem 5rem}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+pre,dd,td{overflow-wrap:anywhere}
+header.site{position:sticky;top:0;z-index:9;background:rgba(8,9,10,.85);backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line)}
+header.site .wrap{padding:.8rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 2rem}
+.brand{color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.15rem}
+nav a{color:var(--mut);font-size:.875rem;font-weight:500;padding:.3rem .7rem;border-radius:6px}
+nav a:hover,nav a[aria-current]{color:var(--ink);background:var(--hover);text-decoration:none}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(1.75rem,3.6vw,2.5rem);font-weight:600;line-height:1.18;letter-spacing:-.022em;margin:.75rem 0 1rem}
+h2{font-size:1.3rem;font-weight:600;letter-spacing:-.014em;margin:3.25rem 0 1rem}
+h3{font-size:1rem;font-weight:600;margin:1.6rem 0 .4rem}
+p,main>ul{max-width:48rem}
+.meta{color:var(--mut);font-size:.875rem}
+.lede{font-size:1.13rem;line-height:1.6;color:var(--mut);max-width:46rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#ff8b7b}
+.hero{padding:4rem 0 1rem}
+.hero h1{font-size:clamp(2.4rem,6.5vw,4rem);line-height:1.05;letter-spacing:-.035em;margin:1rem 0 1.25rem}
+.eyebrow{display:inline-block;color:var(--text);font-size:.82rem;font-weight:500;border:1px solid var(--line);
+background:var(--panel);border-radius:999px;padding:.25rem .85rem;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.75rem 0 0}
+.btn{font-size:.94rem;font-weight:500;padding:.55rem 1.1rem;border-radius:8px;border:1px solid var(--line);
+background:var(--panel);color:var(--ink)}
+.btn:hover{background:var(--hover);text-decoration:none}
+.btn.main{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.main:hover{background:#6b77de}
+ul.stats{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));
+margin:3.5rem 0 0;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+ul.stats li{color:var(--mut);font-size:.875rem;padding:1.3rem 1.5rem}
+ul.stats b{display:block;font-size:2rem;font-weight:600;line-height:1.2;letter-spacing:-.03em;color:var(--ink);
+font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0;max-width:none;border-top:1px solid var(--line)}
+ul.plain li{padding:.95rem .75rem;border-bottom:1px solid var(--line);transition:background .15s}
+ul.plain li:hover{background:var(--panel)}
+ul.plain a{color:var(--ink);font-weight:500}
+ul.cards{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+ul.cards li{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.4rem 1.5rem;transition:border-color .15s,background .15s}
+ul.cards li:hover{border-color:#3a3d45;background:var(--hover)}
+ul.cards a{display:inline-block;color:var(--ink);font-weight:600;line-height:1.45;margin-bottom:.4rem}
+table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);padding:.75rem .8rem;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;background:var(--panel);
+padding:.2rem .75rem;margin:.2rem .2rem .2rem 0;font-size:.84rem;color:var(--text)}
+.tag:hover{border-color:#3a3d45;background:var(--hover);color:var(--ink);text-decoration:none}
+.note,.warn{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;background:var(--panel);
+padding:.9rem 1.1rem;margin:1.25rem 0;font-size:.94rem}
+.warn{border-left-color:#e5a13b}
+.summary{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.5rem 1.75rem;margin:2.5rem 0}
+.summary h2{margin-top:0}
+dl.bib{display:grid;grid-template-columns:9rem 1fr;margin:2rem 0;border-top:1px solid var(--line);font-size:.94rem}
+dl.bib dt,dl.bib dd{margin:0;padding:.7rem 0;border-bottom:1px solid var(--line)}
+dl.bib dt{color:var(--mut)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+code{background:var(--panel);padding:.1rem .3rem;border-radius:4px;font-size:.9em}
+pre{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);padding:1.1rem 1.25rem;border-radius:10px;font-size:.84rem}
+footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:.875rem}
+footer.site .wrap{padding:2.25rem 1.5rem 3rem}
+footer.site a{color:var(--text)}
+@media(max-width:40rem){header.site{position:static}.wrap{padding-top:2rem}.hero{padding-top:1.5rem}dl.bib{grid-template-columns:1fr}
+dl.bib dt{border:0;padding-bottom:0}dl.bib dd{padding-top:.1rem}.summary{padding:1.25rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{:root{color-scheme:light;--bg:#fff;--panel:#fff;--ink:#000;--text:#111;--mut:#444;--line:#ccc;--acc:#000}
+header.site{position:static}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Machine learning benchmarks and open code", "url": "https://pkr2180.github.io/guides/ai-engineering/", "description": "Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.", "author": {"@id": "https://pkr2180.github.io/#person", "@type": "Person", "name": "Pradeep Kumar Yadalam"}, "hasPart": [{"@type": "SoftwareSourceCode", "name": "Do drug-response model rankings hold across studies?", "codeRepository": "https://github.com/Pkr2180/drug-response-rank-transfer", "url": "https://pkr2180.github.io/projects/drug-response-rank-transfer/"}, {"@type": "SoftwareSourceCode", "name": "Donor-grouped validation and missed positives in omics", "codeRepository": "https://github.com/Pkr2180/donor-validation-missed-positives", "url": "https://pkr2180.github.io/projects/donor-validation-missed-positives/"}, {"@type": "SoftwareSourceCode", "name": "Furcation detection benchmark on panoramic radiographs", "codeRepository": "https://github.com/Pkr2180/furcation-detection-benchmark", "url": "https://pkr2180.github.io/projects/furcation-detection-benchmark/"}, {"@type": "SoftwareSourceCode", "name": "Oral lesion detection from intraoral photographs", "codeRepository": "https://github.com/Pkr2180/oral-lesion-swinb-layerwise", "url": "https://pkr2180.github.io/projects/oral-lesion-swinb-layerwise/"}, {"@type": "ScholarlyArticle", "name": "Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images", "url": "https://pkr2180.github.io/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/"}, {"@type": "SoftwareSourceCode", "name": "Host-drug link prediction in apical periodontitis", "codeRepository": "https://github.com/Pkr2180/endoperio-hgt-link-prediction", "url": "https://pkr2180.github.io/projects/endoperio-hgt-link-prediction/"}, {"@type": "ScholarlyArticle", "name": "Comparing Graph Sample and Aggregation (SAGE) and Graph Attention Networks in the Prediction of Drug-Gene Associations of Extended-Spectrum Beta-Lactamases in Periodontal Infections and Resistance", "url": "https://pkr2180.github.io/publications/comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the/"}, {"@type": "ScholarlyArticle", "name": "Variational graph autoencoder for reconstructed transcriptomic data associated with NLRP3 mediated pyroptosis in periodontitis", "url": "https://pkr2180.github.io/publications/variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Pradeep Kumar Yadalam</a><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/guides/" aria-current=true>Guides</a><a href="/projects/">Projects</a><a href="/questions/">Questions</a><a href="/research/">Research</a><a href="/topics/">Topics</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<p class="meta"><a href="/">Home</a> / <a href="/guides/">Guides</a></p>
+<p class="eyebrow">For AI researchers and engineers</p><h1>Machine learning benchmarks and open code</h1>
+<p class="lede">Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.</p>
+<p>Selected work by <a href="/about/">Dr. Pradeep Kumar Yadalam</a> and colleagues.</p>
+<h2>Do model rankings transfer across datasets?</h2><p>In drug-response prediction, the definition of response affected how rankings transferred across studies. A separate project tests how missed labels affect rankings even when data are split by donor.</p>
+<ul class="cards">
+<li>Will the best drug-response model in one study also be best in another?<br><a href="/projects/drug-response-rank-transfer/">Do drug-response model rankings hold across studies?</a><br><span class="meta">Open code and results &middot; MIT</span><br><a href="https://github.com/Pkr2180/drug-response-rank-transfer">View repository on GitHub</a></li>
+<li>Does splitting data by donor make omics models safe to compare?<br><a href="/projects/donor-validation-missed-positives/">Donor-grouped validation and missed positives in omics</a><br><span class="meta">Open code and results &middot; MIT</span><br><a href="https://github.com/Pkr2180/donor-validation-missed-positives">View repository on GitHub</a></li>
+</ul>
+<h2>How well does computer vision transfer to a new clinic?</h2><p>Compare object detectors on panoramic radiographs, then examine a separate test of a Swin Transformer on oral photographs from an unseen clinic. The two projects evaluate different tasks and use different metrics.</p>
+<ul class="cards">
+<li>How well can AI detect furcation lesions on panoramic dental radiographs?<br><a href="/projects/furcation-detection-benchmark/">Furcation detection benchmark on panoramic radiographs</a><br><span class="meta">Open code and results &middot; MIT</span><br><a href="https://github.com/Pkr2180/furcation-detection-benchmark">View repository on GitHub</a></li>
+<li>Can AI find oral cancer and precancer lesions in mouth photographs from a new clinic?<br><a href="/projects/oral-lesion-swinb-layerwise/">Oral lesion detection from intraoral photographs</a><br><span class="meta">Open code and results &middot; MIT</span><br><a href="https://github.com/Pkr2180/oral-lesion-swinb-layerwise">View repository on GitHub</a></li>
+<li><a href="/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/">Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images</a><br><span class="meta">South Eastern European Journal of Public Health &middot; 2025 &middot; Open access</span><br>Export citation · <a href="/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/citation.ris">RIS</a> · <a href="/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/citation.bib">BibTeX</a></li>
+</ul>
+<h2>Can a graph model predict links for unseen genes?</h2><p>The host–drug project holds out entire genes and includes degree-matched negative examples. The accompanying papers explore GraphSAGE, graph attention and graph autoencoders.</p>
+<ul class="cards">
+<li>Can graph learning suggest links between drugs and host genes in apical periodontitis?<br><a href="/projects/endoperio-hgt-link-prediction/">Host-drug link prediction in apical periodontitis</a><br><span class="meta">Open code and results &middot; MIT</span><br><a href="https://github.com/Pkr2180/endoperio-hgt-link-prediction">View repository on GitHub</a></li>
+<li><a href="/publications/comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the/">Comparing Graph Sample and Aggregation (SAGE) and Graph Attention Networks in the Prediction of Drug-Gene Associations of Extended-Spectrum Beta-Lactamases in Periodontal Infections and Resistance</a><br><span class="meta">Cureus &middot; 2024 &middot; Open access &middot; Cited by 9</span><br>Export citation · <a href="/publications/comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the/citation.ris">RIS</a> · <a href="/publications/comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the/citation.bib">BibTeX</a></li>
+<li><a href="/publications/variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated/">Variational graph autoencoder for reconstructed transcriptomic data associated with NLRP3 mediated pyroptosis in periodontitis</a><br><span class="meta">Scientific reports &middot; 2025 &middot; Open access &middot; Cited by 31</span><br>Export citation · <a href="/publications/variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated/citation.ris">RIS</a> · <a href="/publications/variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated/citation.bib">BibTeX</a></li>
+</ul>
+<p><a href="/guides/ai-research/">Browse AI research in medicine and bioinformatics</a></p>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-30. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

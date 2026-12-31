@@ -7,6 +7,11 @@ Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
 Publications: 259 (updated 2026-12-30)
 
+## Research by audience
+
+- [For AI researchers and engineers — Machine learning benchmarks and open code](https://pkr2180.github.io/guides/ai-engineering/): Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.
+- [For medical professionals — Clinical AI in medicine and dentistry](https://pkr2180.github.io/guides/clinical-ai/): Explore studies of chest X-rays, kidney stones, oral cancer and periodontal treatment. Each section highlights a question to ask when judging the evidence.
+
 ## Full catalogue
 
 - [Plain text](https://pkr2180.github.io/llms-full.txt): every publication with open abstracts

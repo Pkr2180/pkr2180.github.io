@@ -412,6 +412,61 @@ def build(cfg):
              {"@type": "SoftwareSourceCode", "name": p["title"], "url": f"{base}/projects/{p['repo']}/",
               "codeRepository": p["url"]} for p in projects]}, lastmod=pj["updated"])
 
+    # Curated routes use the same publication and project records as the catalogue.
+    routes = [
+        ("ai-engineering", "For AI researchers and engineers", "Machine learning benchmarks and open code",
+         "Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.", [
+          ("Do model rankings transfer across datasets?",
+           "In drug-response prediction, the definition of response affected how rankings transferred across studies. A separate project tests how missed labels affect rankings even when data are split by donor.",
+           [], ["drug-response-rank-transfer", "donor-validation-missed-positives"]),
+          ("How well does computer vision transfer to a new clinic?",
+           "Compare object detectors on panoramic radiographs, then examine a separate test of a Swin Transformer on oral photographs from an unseen clinic. The two projects evaluate different tasks and use different metrics.",
+           ["integrating-graph-neural-networks-and-vision-transformers-for-oral-health"], ["furcation-detection-benchmark", "oral-lesion-swinb-layerwise"]),
+          ("Can a graph model predict links for unseen genes?",
+           "The host–drug project holds out entire genes and includes degree-matched negative examples. The accompanying papers explore GraphSAGE, graph attention and graph autoencoders.",
+           ["comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the", "variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated"], ["endoperio-hgt-link-prediction"])]),
+        ("clinical-ai", "For medical professionals", "Clinical AI in medicine and dentistry",
+         "Explore studies of chest X-rays, kidney stones, oral cancer and periodontal treatment. Each section highlights a question to ask when judging the evidence.", [
+          ("What can a model detect in an image?",
+           "These studies examine pneumothorax on chest X-rays and signs of anaemia in photographs of the gums. Check how the diagnosis was confirmed and whether the investigators tested images from another hospital.",
+           ["prediction-and-detection-of-pneumothorax-on-x-rays-using-neural-network", "artificial-intelligence-ai-based-detection-of-anaemia-using-the-clinical"], []),
+          ("Which outcomes matter to patients?",
+           "Predicting kidney stones from clinical records and estimating quality of life after oral cancer treatment are different tasks. Look for when each predictor was measured and how the researchers defined the outcome.",
+           ["neural-network-prediction-of-kidney-stones-using-clinical-data", "light-gradient-boosting-based-prediction-of-quality-of-life-among-oral-cancer"], []),
+          ("Does a more complex model improve prediction?",
+           "In the PerioTwin study, disease stage and baseline clinical attachment level alone performed about as well as the full model for identifying poor responders. The test patients came from the same institution. Performance in other settings remains an open question.",
+           ["periotwin-deltacred-a-validation-aware-physiological-digital-twin-for"], [])])]
+    route_cards = '<ul class="cards">' + "".join(
+        f'<li><a href="/guides/{slug}/">{audience}</a><br><span class="meta">{desc}</span></li>'
+        for slug, audience, _, desc, _ in routes) + '</ul>'
+    papers_by_slug = {r["slug"]: r for r in good if not r["retracted"]}
+    code_by_repo = {p["repo"]: p for p in projects}
+    for slug, audience, title, desc, sections in routes:
+        path = f"/guides/{slug}/"
+        parts = []
+        b = ['<p class="meta"><a href="/">Home</a> / <a href="/guides/">Guides</a></p>',
+             f'<p class="eyebrow">{audience}</p><h1>{title}</h1>', f'<p class="lede">{desc}</p>',
+             f'<p>Selected work by <a href="/about/">Dr. {e(cfg["name"])}</a> and colleagues.</p>']
+        for question, answer, ids, repos in sections:
+            records = [papers_by_slug[k] for k in ids if k in papers_by_slug]
+            if not records and not repos:
+                continue
+            b += [f"<h2>{question}</h2><p>{answer}</p>", '<ul class="cards">']
+            for key in repos:
+                p = code_by_repo[key]
+                b.append(project_item(p)[:-5] + f'<br><a href="{e(p["url"])}">View repository on GitHub</a></li>')
+                parts.append({"@type": "SoftwareSourceCode", "name": p["title"], "codeRepository": p["url"], "url": base + "/projects/" + key + "/"})
+            for r in records:
+                url = "/publications/" + r["slug"] + "/"
+                b.append(item(r, True)[:-5] + f'<br>Export citation · <a href="{url}citation.ris">RIS</a> · <a href="{url}citation.bib">BibTeX</a></li>')
+                parts.append({"@type": "ScholarlyArticle", "name": r["title"], "url": base + url})
+            b.append("</ul>")
+        b.append('<p><a href="/guides/ai-research/">Browse AI research in medicine and bioinformatics</a></p>')
+        out(path, f"{title} | {cfg['name']}", b, desc,
+            {"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
+             "url": base + path, "description": desc, "author": {"@id": base + "/#person", "@type": "Person", "name": cfg["name"]},
+             "hasPart": parts}, lastmod=max(asof, gd["updated"], pj["updated"]))
+
     # ------------------------------------------------------------------ guides
     for g in guides:
         path, secs = f"/guides/{g['slug']}/", guide_sections(g, good)
@@ -422,6 +477,7 @@ def build(cfg):
              "<p>" + " ".join(f'<a class="tag" href="#{slugify(n)}">{e(n)} ({len(L)})</a>' for n, L in secs)
              + ' <a class="tag" href="#open-projects">Open projects</a></p>']
         if g["slug"] == "ai-research":
+            b.insert(3, route_cards)
             b.append('<p>For citation details, open a paper below for its DOI and citation files. You can also <a href="/publications.bib">download the full BibTeX catalogue</a> or read <a href="/topics/large-language-models/">work on large language models</a>.</p>')
         for n, L in secs:
             b.append(f'<h2 id="{slugify(n)}">{e(n)}</h2><ul class="plain">')
@@ -440,7 +496,7 @@ def build(cfg):
                  for r in g["papers"]] + [{"@type": "SoftwareSourceCode", "name": p["title"],
                                            "url": f"{base}/projects/{p['repo']}/"} for p in mine]},
             lastmod=max([gd["updated"]] + [r["updated"] for r in g["papers"]]))
-    out("/guides/", f"AI research and dentistry guides | {cfg['name']}", ["<h1>Guides</h1>",
+    out("/guides/", f"AI research and dentistry guides | {cfg['name']}", ["<h1>Guides</h1>", route_cards,
         '<p class="lede">Papers and open projects grouped by subject.</p>', '<ul class="cards">', *(
             f'<li><a href="/guides/{g["slug"]}/">{e(g["title"])}</a><br><span class="meta">{e(g["question"])}</span></li>'
             for g in guides), "</ul>"], "Guides: " + "; ".join(g["title"] for g in guides) + ".", lastmod=gd["updated"])
@@ -473,6 +529,7 @@ def build(cfg):
          f'<p class="lede">{e(cfg["bio_canonical"])}</p>',
          '<p class="btns"><a class="btn main" href="/guides/ai-research/">Explore AI research</a><a class="btn" href="/publications/">Browse publications</a>'
          '<a class="btn" href="/contact/">Contact</a></p></section>',
+         route_cards,
          f'<ul class="stats"><li><b>{sum(r["kind"] != "Software" for r in good)}</b> publications</li><li><b>{n_oa}</b> open access</li>'
          f'<li><b>{jr}</b> journals and books</li>'
          f'<li><b>{sum(r["year"] == years[0] for r in good)}</b> in {years[0]}</li></ul>']
@@ -608,6 +665,7 @@ def build(cfg):
     write(OUT / "llms-full.txt", "\n".join(head) + "\n" + "\n\n---\n\n".join([*map(passage, works), *map(proj_text, projects)]) + "\n")
     line = lambda r: f"- [{r['title']}]({base}/publications/{r['slug']}/): {r['journal']} {r['year']}"
     write(OUT / "llms.txt", "\n".join(head + [
+        "## Research by audience", "", *(f"- [{audience} — {title}]({base}/guides/{slug}/): {desc}" for slug, audience, title, desc, _ in routes), "",
         "## Full catalogue", "", f"- [Plain text]({base}/llms-full.txt): every publication with open abstracts",
         f"- [JSON]({base}/api/publications.json): structured records",
         f"- [RAG passages]({base}/api/rag.jsonl): one passage per publication",
