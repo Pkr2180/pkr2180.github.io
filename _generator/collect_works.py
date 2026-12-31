@@ -410,12 +410,22 @@ def main() -> int:
 
     dois = sorted({d for d in [nd(r.get("doi")) for r in S["europepmc"] + S["openalex"] + extra]
                    + [r["doi"] for r in S["orcid"]] if d and "," not in d})
+    # Fetch featured records even before author indexes catch up.
+    profile = json.loads((ROOT / "config/profile.json").read_text(encoding="utf-8"))
+    featured = profile.get("featured_dois", [])
+    dois = sorted(set(dois).union(featured))
     _, det, st = load_source("crossref_details", lambda: crossref_details(dois))
     print(f"  {'details':10} {len(det):4} of {len(dois)} DOIs  {st}")
     cr = {i["DOI"].lower(): i for i in S["crossref"] + det}
 
     prev = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"works": []}
     works = merge(S["orcid"], list(cr.values()), S["europepmc"], S["openalex"], extra, prev["works"])
+    # Retain a verified featured record during temporary Crossref outages.
+    present = {w["doi"] for w in works}
+    works.extend(w for w in prev["works"] if w["doi"] in featured and w["doi"] not in present
+                 and w["doi"] not in profile.get("exclude_dois", [])
+                 and not any(tkey(v["title"]) == tkey(w["title"]) for v in works))
+    works.sort(key=lambda w: (w["year"], w["pub_date"], w["title"]), reverse=True)
     if len(works) < 0.95 * len(prev["works"]):
         sys.exit(f"refusing to shrink the catalogue from {len(prev['works'])} to {len(works)}")
 

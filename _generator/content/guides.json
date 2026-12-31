@@ -6,7 +6,7 @@
    "title": "AI research in medicine and bioinformatics",
    "question": "What does Dr. Pradeep Kumar Yadalam study in artificial intelligence?",
    "intro": "Dr. Yadalam studies how AI models make predictions from clinical records, images and molecular data. His papers cover tasks such as detecting pneumothorax on chest X-rays and predicting links between drugs and genes. His open projects test model validation across datasets. Does the best model on one dataset still perform well on another?",
-   "must": "kidney stones|periotwin|patient tangible outcomes|quality of life among oral cancer|neural ode|pneumothorax|dental cyst,? tumor|detection of anaemia|language models?|graph neural|graph attention|graph autoencoder|graph contrastive|graph convolutional|graph transformer",
+   "must": "kidney stones|periotwin|patient tangible outcomes|quality of life among oral cancer|neural ode|pneumothorax|dental cyst,? tumor|detection of anaemia|language models?|graph neural|graph attention|graph autoencoder|graph contrastive|graph convolutional|graph transformer|graph diffusion",
    "sections": [
     [
      "Clinical prediction and digital twins",
@@ -22,7 +22,7 @@
     ],
     [
      "Graph learning and bioinformatics",
-     "graph neural|graph attention|graph autoencoder|graph contrastive|graph convolutional|graph transformer"
+     "graph neural|graph attention|graph autoencoder|graph contrastive|graph convolutional|graph transformer|graph diffusion"
     ]
    ]
   },

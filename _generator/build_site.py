@@ -85,7 +85,9 @@ def load():
     skip = json.loads(CONFIG.read_text(encoding="utf-8")).get("exclude_dois", [])
     d["works"] = [r for r in d["works"] if r["doi"] not in skip]
     for r in d["works"]:
-        r["abstract_blocks"] = abstract_blocks(r["abstract_raw"]) if r["abstract_ok"] else []
+        # Some Crossref abstracts split the heading across small-cap tags.
+        raw = re.sub(r"^\s*<jats:title>\s*A\s*<jats:sc>BSTRACT</jats:sc>\s*</jats:title>", "", r["abstract_raw"] or "")
+        r["abstract_blocks"] = abstract_blocks(raw) if r["abstract_ok"] else []
         r["abstract"] = abstract_text(r["abstract_blocks"])
         r["author_string"] = ", ".join(r["authors"])
         r["summary"] = ""
@@ -422,6 +424,9 @@ def build(cfg):
           ("How well does computer vision transfer to a new clinic?",
            "Compare object detectors on panoramic radiographs, then examine a separate test of a Swin Transformer on oral photographs from an unseen clinic. The two projects evaluate different tasks and use different metrics.",
            ["integrating-graph-neural-networks-and-vision-transformers-for-oral-health"], ["furcation-detection-benchmark", "oral-lesion-swinb-layerwise"]),
+          ("How can a mixture of experts score genetic variants?",
+           "The graph diffusion model combines eight expert networks to estimate disruption of microRNA–gene interactions. It explained about 12% of the variation in held-out scores. The outcome was a computational score, not a patient’s response to treatment.",
+           ["predictive-modeling-of-periodontal-regenerative-snps-and-mirnas-with-a-graph"], []),
           ("Can a graph model predict links for unseen genes?",
            "The host–drug project holds out entire genes and includes degree-matched negative examples. The accompanying papers explore GraphSAGE, graph attention and graph autoencoders.",
            ["comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the", "variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated"], ["endoperio-hgt-link-prediction"])]),

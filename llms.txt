@@ -5,7 +5,7 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 259 (updated 2026-12-30)
+Publications: 260 (updated 2026-12-31)
 
 ## Research by audience
 
@@ -73,6 +73,7 @@ Publications: 259 (updated 2026-12-30)
 - [AI-based prediction and classification of root caries using radiographic images](https://pkr2180.github.io/publications/ai-based-prediction-and-classification-of-root-caries-using-radiographic-images/): Minerva Dental and Oral Science 2026
 - [PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction](https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/): Frontiers in physiology 2026
 - [Latent-space clustering and feature interpretation in GraphCROC-Encoded periodontal disease, focusing on anterior and posterior bone loss prediction](https://pkr2180.github.io/publications/latent-space-clustering-and-feature-interpretation-in-graphcroc-encoded/): Journal of oral biology and craniofacial research 2026
+- [Predictive Modeling of Periodontal Regenerative SNPs and miRNAs with a Graph Diffusion Mixture-of-Experts Framework](https://pkr2180.github.io/publications/predictive-modeling-of-periodontal-regenerative-snps-and-mirnas-with-a-graph/): Journal of Interdisciplinary Dentistry 2026
 - [DentalEdu-AI graph: mapping evidence-grounded and knowledge-structured AI for dental education, assessment, and accuracy](https://pkr2180.github.io/publications/dentaledu-ai-graph-mapping-evidence-grounded-and-knowledge-structured-ai-for/): The Saudi dental journal 2026
 - [Dynamic navigation versus conventional freehand technique for injectable gutta-percha removal in endodontic retreatment: A comparative in vitro study](https://pkr2180.github.io/publications/dynamic-navigation-versus-conventional-freehand-technique-for-injectable-gutta/): Journal of oral biology and craniofacial research 2026
 - [Federated Multi-Omics Learning Reveals a Conserved Epithelial Immune Commitment Axis Associated with Epithelial Immune Commitment in Periodontitis Across Distributed Cohorts](https://pkr2180.github.io/publications/federated-multi-omics-learning-reveals-a-conserved-epithelial-immune-commitment/): The Journal of Basic and Clinical Dentistry 2026
@@ -84,7 +85,6 @@ Publications: 259 (updated 2026-12-30)
 - [Agent-based Multimodal Periodontal Disease Simulator: An In-silico Study of Bone Loss Dynamics](https://pkr2180.github.io/publications/agent-based-multimodal-periodontal-disease-simulator-an-in-silico-study-of-bone/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
 - [Explainable Artificial Intelligence-based Graph Variational Autoencoders for Drug–Gene Association in the Wnt Pathway Related to Bone Formation](https://pkr2180.github.io/publications/explainable-artificial-intelligence-based-graph-variational-autoencoders-for/): Journal of Interdisciplinary Dentistry 2026
 - [Comparing polynomial regression and exponential growth model in predicting recession gain based on clinical gingival recession](https://pkr2180.github.io/publications/comparing-polynomial-regression-and-exponential-growth-model-in-predicting/): Minerva Dental and Oral Science 2026
-- [Enhanced Hierarchical Attention Network-Based Drug-Gene Association for Angiotensin Receptors in Periodontal Inflammation](https://pkr2180.github.io/publications/enhanced-hierarchical-attention-network-based-drug-gene-association-for/): Odovtos - International Journal of Dental Sciences 2026
 
 ## Most cited
 
