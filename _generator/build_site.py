@@ -193,7 +193,7 @@ def build(cfg):
         "name": cfg["name"], "alternateName": cfg["name_variants"],
         "honorificPrefix": "Dr.", "identifier": f"https://orcid.org/{cfg['orcid']}",
         "email": cfg["contact_email"], "url": base + "/", "description": cfg["bio_full"], "jobTitle": cfg["role_public"],
-        "knowsAbout": [t["title"] for t in cfg["themes"]],
+        "knowsAbout": ["Artificial intelligence", "Machine learning", "Computer vision", "Graph neural networks", "Language models", "Clinical prediction", "Bioinformatics", "Periodontics"] + [t["title"] for t in cfg["themes"]],
         "affiliation": {"@type": "Organization", "name": cfg["affiliation"],
                         "sameAs": cfg["affiliation_ror"]},
         "sameAs": [s["url"] for s in cfg["same_as"] if s.get("verified") and s.get("url")],
@@ -421,6 +421,8 @@ def build(cfg):
              f'<p class="lede">{e(g["question"])}</p>', f"<p>{e(g['intro'])}</p>",
              "<p>" + " ".join(f'<a class="tag" href="#{slugify(n)}">{e(n)} ({len(L)})</a>' for n, L in secs)
              + ' <a class="tag" href="#open-projects">Open projects</a></p>']
+        if g["slug"] == "ai-research":
+            b.append('<p>For citation details, open a paper below for its DOI and citation files. You can also <a href="/publications.bib">download the full BibTeX catalogue</a> or read <a href="/topics/large-language-models/">work on large language models</a>.</p>')
         for n, L in secs:
             b.append(f'<h2 id="{slugify(n)}">{e(n)}</h2><ul class="plain">')
             for r in L:
@@ -438,7 +440,7 @@ def build(cfg):
                  for r in g["papers"]] + [{"@type": "SoftwareSourceCode", "name": p["title"],
                                            "url": f"{base}/projects/{p['repo']}/"} for p in mine]},
             lastmod=max([gd["updated"]] + [r["updated"] for r in g["papers"]]))
-    out("/guides/", f"Guides: AI in dentistry | {cfg['name']}", ["<h1>Guides</h1>",
+    out("/guides/", f"AI research and dentistry guides | {cfg['name']}", ["<h1>Guides</h1>",
         '<p class="lede">Papers and open projects grouped by subject.</p>', '<ul class="cards">', *(
             f'<li><a href="/guides/{g["slug"]}/">{e(g["title"])}</a><br><span class="meta">{e(g["question"])}</span></li>'
             for g in guides), "</ul>"], "Guides: " + "; ".join(g["title"] for g in guides) + ".", lastmod=gd["updated"])
@@ -469,7 +471,7 @@ def build(cfg):
     jr = len({r["journal"] for r in good if r["journal"]})
     b = ['<section class="hero">', f'<p class="eyebrow">{e(cfg["role_public"])}</p>', f"<h1>Dr. {e(cfg['name'])}</h1>",
          f'<p class="lede">{e(cfg["bio_canonical"])}</p>',
-         '<p class="btns"><a class="btn main" href="/publications/">Browse publications</a>'
+         '<p class="btns"><a class="btn main" href="/guides/ai-research/">Explore AI research</a><a class="btn" href="/publications/">Browse publications</a>'
          '<a class="btn" href="/contact/">Contact</a></p></section>',
          f'<ul class="stats"><li><b>{sum(r["kind"] != "Software" for r in good)}</b> publications</li><li><b>{n_oa}</b> open access</li>'
          f'<li><b>{jr}</b> journals and books</li>'
@@ -489,9 +491,9 @@ def build(cfg):
           '<h2>Research themes</h2><ul class="cards">' + "".join(
               f'<li><a href="/research/{t["slug"]}/">{e(t["title"])}</a><br><span class="meta">{e(t["question"])}</span></li>'
               for t in cfg["themes"]) + "</ul>"]
-    out("/", f"Dr. {cfg['name']} | Periodontics and AI research", b, cfg["bio_canonical"], person,
+    out("/", f"Dr. {cfg['name']} | AI Researcher and Periodontist", b, cfg["bio_canonical"], person,
         f'<meta name="google-site-verification" content="{e(cfg["google_site_verification"])}">\n'
-        if cfg.get("google_site_verification") else "")
+        if cfg.get("google_site_verification") else "", lastmod=max(asof, gd["updated"]))
 
     # ------------------------------------------------------------------- about
     out("/about/", f"About | {cfg['name']}", [
@@ -507,7 +509,7 @@ def build(cfg):
         *(["<h2>Independent findings</h2>"] if cfg.get("recognition") else []),
         *(f'<p>{e(x["text"])}</p><p class="meta">Source: {e(x["citation"])} '
           f'<a href="https://doi.org/{e(x["doi"])}">https://doi.org/{e(x["doi"])}</a></p>'
-          for x in cfg.get("recognition", []))], cfg["bio_canonical"], person)
+          for x in cfg.get("recognition", []))], cfg["bio_canonical"], person, lastmod=max(asof, gd["updated"]))
 
     # --------------------------------------------------------------- resources
     out("/resources/", f"Data downloads | {cfg['name']}", [

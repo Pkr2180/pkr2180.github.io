@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090a">
+<title>AI research in medicine and bioinformatics | Pradeep Kumar Yadalam</title>
+<meta name="description" content="What does Dr. Pradeep Kumar Yadalam study in artificial intelligence? 33 papers and 4 open projects by Pradeep Kumar Yadalam, grouped by use.">
+<link rel="canonical" href="https://pkr2180.github.io/guides/ai-research/">
+<link rel="alternate" type="application/rss+xml" title="New publications" href="https://pkr2180.github.io/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pradeep Kumar Yadalam">
+<meta property="og:title" content="AI research in medicine and bioinformatics | Pradeep Kumar Yadalam">
+<meta property="og:description" content="What does Dr. Pradeep Kumar Yadalam study in artificial intelligence? 33 papers and 4 open projects by Pradeep Kumar Yadalam, grouped by use.">
+<meta property="og:url" content="https://pkr2180.github.io/guides/ai-research/">
+<meta property="og:image" content="https://pkr2180.github.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pradeep Kumar Yadalam, AI researcher and periodontist">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI research in medicine and bioinformatics | Pradeep Kumar Yadalam">
+<meta name="twitter:description" content="What does Dr. Pradeep Kumar Yadalam study in artificial intelligence? 33 papers and 4 open projects by Pradeep Kumar Yadalam, grouped by use.">
+<meta name="twitter:image" content="https://pkr2180.github.io/social-card.png">
+<style>:root{color-scheme:dark;--bg:#08090a;--panel:#0f1011;--hover:#16181b;--ink:#f7f8f8;--text:#d0d6e0;--mut:#8a8f98;
+--line:#23252a;--acc:#98a2f7;--brand:#5e6ad2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;
+font:16px/1.65 Inter,"Inter Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:3rem 1.5rem 5rem}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+pre,dd,td{overflow-wrap:anywhere}
+header.site{position:sticky;top:0;z-index:9;background:rgba(8,9,10,.85);backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line)}
+header.site .wrap{padding:.8rem 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 2rem}
+.brand{color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.15rem}
+nav a{color:var(--mut);font-size:.875rem;font-weight:500;padding:.3rem .7rem;border-radius:6px}
+nav a:hover,nav a[aria-current]{color:var(--ink);background:var(--hover);text-decoration:none}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(1.75rem,3.6vw,2.5rem);font-weight:600;line-height:1.18;letter-spacing:-.022em;margin:.75rem 0 1rem}
+h2{font-size:1.3rem;font-weight:600;letter-spacing:-.014em;margin:3.25rem 0 1rem}
+h3{font-size:1rem;font-weight:600;margin:1.6rem 0 .4rem}
+p,main>ul{max-width:48rem}
+.meta{color:var(--mut);font-size:.875rem}
+.lede{font-size:1.13rem;line-height:1.6;color:var(--mut);max-width:46rem}
+.role{color:var(--mut);margin:.2rem 0 1rem}
+.retr{color:#ff8b7b}
+.hero{padding:4rem 0 1rem}
+.hero h1{font-size:clamp(2.4rem,6.5vw,4rem);line-height:1.05;letter-spacing:-.035em;margin:1rem 0 1.25rem}
+.eyebrow{display:inline-block;color:var(--text);font-size:.82rem;font-weight:500;border:1px solid var(--line);
+background:var(--panel);border-radius:999px;padding:.25rem .85rem;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.75rem 0 0}
+.btn{font-size:.94rem;font-weight:500;padding:.55rem 1.1rem;border-radius:8px;border:1px solid var(--line);
+background:var(--panel);color:var(--ink)}
+.btn:hover{background:var(--hover);text-decoration:none}
+.btn.main{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.main:hover{background:#6b77de}
+ul.stats{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));
+margin:3.5rem 0 0;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+ul.stats li{color:var(--mut);font-size:.875rem;padding:1.3rem 1.5rem}
+ul.stats b{display:block;font-size:2rem;font-weight:600;line-height:1.2;letter-spacing:-.03em;color:var(--ink);
+font-variant-numeric:tabular-nums}
+ul.plain{list-style:none;padding:0;max-width:none;border-top:1px solid var(--line)}
+ul.plain li{padding:.95rem .75rem;border-bottom:1px solid var(--line);transition:background .15s}
+ul.plain li:hover{background:var(--panel)}
+ul.plain a{color:var(--ink);font-weight:500}
+ul.cards{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+ul.cards li{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.4rem 1.5rem;transition:border-color .15s,background .15s}
+ul.cards li:hover{border-color:#3a3d45;background:var(--hover)}
+ul.cards a{display:inline-block;color:var(--ink);font-weight:600;line-height:1.45;margin-bottom:.4rem}
+table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);padding:.75rem .8rem;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;background:var(--panel);
+padding:.2rem .75rem;margin:.2rem .2rem .2rem 0;font-size:.84rem;color:var(--text)}
+.tag:hover{border-color:#3a3d45;background:var(--hover);color:var(--ink);text-decoration:none}
+.note,.warn{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;background:var(--panel);
+padding:.9rem 1.1rem;margin:1.25rem 0;font-size:.94rem}
+.warn{border-left-color:#e5a13b}
+.summary{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:1.5rem 1.75rem;margin:2.5rem 0}
+.summary h2{margin-top:0}
+dl.bib{display:grid;grid-template-columns:9rem 1fr;margin:2rem 0;border-top:1px solid var(--line);font-size:.94rem}
+dl.bib dt,dl.bib dd{margin:0;padding:.7rem 0;border-bottom:1px solid var(--line)}
+dl.bib dt{color:var(--mut)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+code{background:var(--panel);padding:.1rem .3rem;border-radius:4px;font-size:.9em}
+pre{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);padding:1.1rem 1.25rem;border-radius:10px;font-size:.84rem}
+footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:.875rem}
+footer.site .wrap{padding:2.25rem 1.5rem 3rem}
+footer.site a{color:var(--text)}
+@media(max-width:40rem){header.site{position:static}.wrap{padding-top:2rem}.hero{padding-top:1.5rem}dl.bib{grid-template-columns:1fr}
+dl.bib dt{border:0;padding-bottom:0}dl.bib dd{padding-top:.1rem}.summary{padding:1.25rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{:root{color-scheme:light;--bg:#fff;--panel:#fff;--ink:#000;--text:#111;--mut:#444;--line:#ccc;--acc:#000}
+header.site{position:static}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "AI research in medicine and bioinformatics", "url": "https://pkr2180.github.io/guides/ai-research/", "description": "Dr. Yadalam studies how AI models make predictions from clinical records, images and molecular data. His papers cover tasks such as detecting pneumothorax on chest X-rays and predicting links between drugs and genes. His open projects test model validation across datasets. Does the best model on one dataset still perform well on another?", "about": "AI research in medicine and bioinformatics", "author": {"@id": "https://pkr2180.github.io/#person"}, "hasPart": [{"@type": "ScholarlyArticle", "name": "Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis", "url": "https://pkr2180.github.io/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/"}, {"@type": "ScholarlyArticle", "name": "PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction", "url": "https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/"}, {"@type": "ScholarlyArticle", "name": "Neural Network Prediction of Kidney Stones Using Clinical Data", "url": "https://pkr2180.github.io/publications/neural-network-prediction-of-kidney-stones-using-clinical-data/"}, {"@type": "ScholarlyArticle", "name": "Light gradient boosting-based prediction of quality of life among oral cancer-treated patients", "url": "https://pkr2180.github.io/publications/light-gradient-boosting-based-prediction-of-quality-of-life-among-oral-cancer/"}, {"@type": "ScholarlyArticle", "name": "Machine Learning Predicts Patient Tangible Outcomes After Dental Implant Surgery", "url": "https://pkr2180.github.io/publications/machine-learning-predicts-patient-tangible-outcomes-after-dental-implant-surgery/"}, {"@type": "ScholarlyArticle", "name": "Prediction and Detection of Pneumothorax on X-Rays Using Neural Network", "url": "https://pkr2180.github.io/publications/prediction-and-detection-of-pneumothorax-on-x-rays-using-neural-network/"}, {"@type": "ScholarlyArticle", "name": "Artificial Intelligence (AI)-Based Detection of Anaemia Using the Clinical Appearance of the Gingiva", "url": "https://pkr2180.github.io/publications/artificial-intelligence-ai-based-detection-of-anaemia-using-the-clinical/"}, {"@type": "ScholarlyArticle", "name": "Machine learning in the detection of dental cyst, tumor, and abscess lesions", "url": "https://pkr2180.github.io/publications/machine-learning-in-the-detection-of-dental-cyst-tumor-and-abscess-lesions/"}, {"@type": "ScholarlyArticle", "name": "Analyzing and exploring Graph Attention Networks and protein-based language models for predicting Porhyromonas gingivalis resistant efflux protein sequences", "url": "https://pkr2180.github.io/publications/analyzing-and-exploring-graph-attention-networks-and-protein-based-language/"}, {"@type": "ScholarlyArticle", "name": "Can Large Language Models Predicting Antimicrobial Resistance Genes Prevent the Spread of the Oral Resistome?", "url": "https://pkr2180.github.io/publications/can-large-language-models-predicting-antimicrobial-resistance-genes-prevent-the/"}, {"@type": "ScholarlyArticle", "name": "Pre-Trained Language Models Based Sequence Prediction of Wnt-Sclerostin Protein Sequences in Alveolar Bone Formation", "url": "https://pkr2180.github.io/publications/pre-trained-language-models-based-sequence-prediction-of-wnt-sclerostin-protein/"}, {"@type": "ScholarlyArticle", "name": "Comparative Analysis of Graph Attention and Graph Convolutional Networks for Predicting Candidate SNP-miRNA-DrugInteractions in Integrated Regulatory Datasets", "url": "https://pkr2180.github.io/publications/comparative-analysis-of-graph-attention-and-graph-convolutional-networks-for/"}, {"@type": "ScholarlyArticle", "name": "Graph attention network-based prediction of oral multi-drug resistance efflux protein sequence", "url": "https://pkr2180.github.io/publications/graph-attention-network-based-prediction-of-oral-multi-drug-resistance-efflux/"}, {"@type": "ScholarlyArticle", "name": "Modeling sRNA-mRNA regulatory interactions in Staphylococcus aureus from peri-implantitis using a graph attention autoencoder", "url": "https://pkr2180.github.io/publications/modeling-srna-mrna-regulatory-interactions-in-staphylococcus-aureus-from-peri/"}, {"@type": "ScholarlyArticle", "name": "Multiview clustering with graph autoencoder for reconstructing histopathological images in oral cancer", "url": "https://pkr2180.github.io/publications/multiview-clustering-with-graph-autoencoder-for-reconstructing/"}, {"@type": "ScholarlyArticle", "name": "GRAPH CONTRASTIVE LEARNING WITH AUTOENCODERS FOR RECONSTRUCTING CLUSTERS IN PERIODONTAL REGENERATION WITH PLURIPOTENT STEM CELLS", "url": "https://pkr2180.github.io/publications/graph-contrastive-learning-with-autoencoders-for-reconstructing-clusters-in/"}, {"@type": "ScholarlyArticle", "name": "Knowledge-Aware Graph Neural Networks for TRPV1 Drug-Gene Associations in Periodontal Pain", "url": "https://pkr2180.github.io/publications/knowledge-aware-graph-neural-networks-for-trpv1-drug-gene-associations-in/"}, {"@type": "ScholarlyArticle", "name": "Graph attention networks-based prediction of MicroRNA-disease causality in head and neck neoplasms", "url": "https://pkr2180.github.io/publications/graph-attention-networks-based-prediction-of-microrna-disease-causality-in-head/"}, {"@type": "ScholarlyArticle", "name": "Signed versus isomorphic graph autoencoders for microRNA–single–nucleotide polymorphisms network reconstruction in periodontal osteo-genomic landscapes", "url": "https://pkr2180.github.io/publications/signed-versus-isomorphic-graph-autoencoders-for-microrna-single-nucleotide/"}, {"@type": "ScholarlyArticle", "name": "Graph Convolutional Neural Networks for the Classification of Oral and Periodontal Pathogens Based on Protein Sequence Analysis", "url": "https://pkr2180.github.io/publications/graph-convolutional-neural-networks-for-the-classification-of-oral-and/"}, {"@type": "ScholarlyArticle", "name": "A Graph Contrastive Learning Analysis of Gene Expression Networks in Orthodontic Tooth Movement and Periodontal Inflammation", "url": "https://pkr2180.github.io/publications/a-graph-contrastive-learning-analysis-of-gene-expression-networks-in/"}, {"@type": "ScholarlyArticle", "name": "Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE", "url": "https://pkr2180.github.io/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/"}, {"@type": "ScholarlyArticle", "name": "Artificial intelligence-powered prediction of AIM-2 inflammasome sequences using transformers and graph attention networks in periodontal inflammation", "url": "https://pkr2180.github.io/publications/artificial-intelligence-powered-prediction-of-aim-2-inflammasome-sequences/"}, {"@type": "ScholarlyArticle", "name": "Graph attention network predicts drug-gene associations of matrix metalloproteinases 9-based host modulation in periodontitis", "url": "https://pkr2180.github.io/publications/graph-attention-network-predicts-drug-gene-associations-of-matrix/"}, {"@type": "ScholarlyArticle", "name": "Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images", "url": "https://pkr2180.github.io/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/"}, {"@type": "ScholarlyArticle", "name": "Role of Residual Graph Attention Networks in Predicting Gene-Drug Associations for Therapeutics in Vascularized Oral Cyst and Tumours", "url": "https://pkr2180.github.io/publications/role-of-residual-graph-attention-networks-in-predicting-gene-drug-associations/"}, {"@type": "ScholarlyArticle", "name": "Variational graph autoencoder for reconstructed transcriptomic data associated with NLRP3 mediated pyroptosis in periodontitis", "url": "https://pkr2180.github.io/publications/variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated/"}, {"@type": "ScholarlyArticle", "name": "Prediction of Alzheimer’s Micro Rna – Disease Causal Association Using Graph Neural Networks", "url": "https://pkr2180.github.io/publications/prediction-of-alzheimer-s-micro-rna-disease-causal-association-using-graph/"}, {"@type": "ScholarlyArticle", "name": "Graph Neural Networks-Based Prediction of Drug Gene Interactions of RTK-VEGF4 Receptor Family in Periodontal Regeneration", "url": "https://pkr2180.github.io/publications/graph-neural-networks-based-prediction-of-drug-gene-interactions-of-rtk-vegf4/"}, {"@type": "ScholarlyArticle", "name": "Graph Attention Network-Based Prediction of Drug-Gene Interactions of Signal Transducer and Activator of Transcription (STAT) Receptor in Periodontal Regeneration", "url": "https://pkr2180.github.io/publications/graph-attention-network-based-prediction-of-drug-gene-interactions-of-signal/"}, {"@type": "ScholarlyArticle", "name": "Graph Neural Network-Based Drug Gene Interactions of Wnt/β-Catenin Pathway in Bone Formation", "url": "https://pkr2180.github.io/publications/graph-neural-network-based-drug-gene-interactions-of-wnt-catenin-pathway-in/"}, {"@type": "ScholarlyArticle", "name": "Comparing Graph Sample and Aggregation (SAGE) and Graph Attention Networks in the Prediction of Drug-Gene Associations of Extended-Spectrum Beta-Lactamases in Periodontal Infections and Resistance", "url": "https://pkr2180.github.io/publications/comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the/"}, {"@type": "ScholarlyArticle", "name": "Graph neural networks-based prediction of drug gene association of P2X receptors in periodontal pain", "url": "https://pkr2180.github.io/publications/graph-neural-networks-based-prediction-of-drug-gene-association-of-p2x/"}, {"@type": "SoftwareSourceCode", "name": "Oral lesion detection from intraoral photographs", "url": "https://pkr2180.github.io/projects/oral-lesion-swinb-layerwise/"}, {"@type": "SoftwareSourceCode", "name": "Host-drug link prediction in apical periodontitis", "url": "https://pkr2180.github.io/projects/endoperio-hgt-link-prediction/"}, {"@type": "SoftwareSourceCode", "name": "Donor-grouped validation and missed positives in omics", "url": "https://pkr2180.github.io/projects/donor-validation-missed-positives/"}, {"@type": "SoftwareSourceCode", "name": "Do drug-response model rankings hold across studies?", "url": "https://pkr2180.github.io/projects/drug-response-rank-transfer/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Pradeep Kumar Yadalam</a><nav><a href="/">Home</a><a href="/publications/">Publications</a><a href="/guides/" aria-current=true>Guides</a><a href="/projects/">Projects</a><a href="/questions/">Questions</a><a href="/research/">Research</a><a href="/topics/">Topics</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main class="wrap">
+<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a></p>
+<h1>AI research in medicine and bioinformatics</h1>
+<p class="lede">What does Dr. Pradeep Kumar Yadalam study in artificial intelligence?</p>
+<p>Dr. Yadalam studies how AI models make predictions from clinical records, images and molecular data. His papers cover tasks such as detecting pneumothorax on chest X-rays and predicting links between drugs and genes. His open projects test model validation across datasets. Does the best model on one dataset still perform well on another?</p>
+<p><a class="tag" href="#clinical-prediction-and-digital-twins">Clinical prediction and digital twins (5)</a> <a class="tag" href="#computer-vision-and-medical-imaging">Computer vision and medical imaging (3)</a> <a class="tag" href="#language-models">Language models (3)</a> <a class="tag" href="#graph-learning-and-bioinformatics">Graph learning and bioinformatics (22)</a> <a class="tag" href="#open-projects">Open projects</a></p>
+<p>For citation details, open a paper below for its DOI and citation files. You can also <a href="/publications.bib">download the full BibTeX catalogue</a> or read <a href="/topics/large-language-models/">work on large language models</a>.</p>
+<h2 id="clinical-prediction-and-digital-twins">Clinical prediction and digital twins</h2><ul class="plain">
+<li><a href="/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/">Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis</a><br><span class="meta">Scientific Reports &middot; 2026 &middot; Open access</span><ul>
+<li>Twenty-four genes were altered in the same direction in all three datasets.</li>
+<li>Vulnerability to ferroptosis rose and fell closely with coronary coupling (r = 0.830), and the link held within each dataset analysed separately.</li>
+<li>The simulated interventions chosen most consistently were restoring antioxidants, improving mitochondrial quality and strengthening the resolution of inflammation.</li>
+</ul></li>
+<li><a href="/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/">PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction</a><br><span class="meta">Frontiers in physiology &middot; 2026 &middot; Open access</span><ul>
+<li>Logistic regression was the best model for identifying poor responders, with a test AUROC of 0.69 (95% CI 0.59-0.80).</li>
+<li>Random forest was best at predicting remaining deep pockets (AUROC 0.76).</li>
+<li>Disease stage and baseline clinical attachment level alone did as well as the full model (AUROC 0.71 versus 0.69).</li>
+<li>No quantum model beat the classical models. The best quantum model reached an AUROC of 0.63.</li>
+</ul></li>
+<li><a href="/publications/neural-network-prediction-of-kidney-stones-using-clinical-data/">Neural Network Prediction of Kidney Stones Using Clinical Data</a><br><span class="meta">Navigating Innovations and Challenges in Travel Medicine and Digital Health &middot; 2025 &middot; Book chapter</span></li>
+<li><a href="/publications/light-gradient-boosting-based-prediction-of-quality-of-life-among-oral-cancer/">Light gradient boosting-based prediction of quality of life among oral cancer-treated patients</a><br><span class="meta">BMC oral health &middot; 2024 &middot; Open access &middot; Cited by 87</span><ul>
+<li>The model predicted quality of life with 96% accuracy and a log loss of 0.20.</li>
+<li>The authors suggest such predictions could help surgeons and oncologists plan treatment.</li>
+</ul></li>
+<li><a href="/publications/machine-learning-predicts-patient-tangible-outcomes-after-dental-implant-surgery/">Machine Learning Predicts Patient Tangible Outcomes After Dental Implant Surgery</a><br><span class="meta">IEEE Access &middot; 2022 &middot; Open access &middot; Cited by 35</span><ul>
+<li>The model predicted pain after surgery with 89.6% accuracy.</li>
+<li>Its root mean squared error was 0.108 on normalised data.</li>
+</ul></li>
+</ul>
+<h2 id="computer-vision-and-medical-imaging">Computer vision and medical imaging</h2><ul class="plain">
+<li><a href="/publications/prediction-and-detection-of-pneumothorax-on-x-rays-using-neural-network/">Prediction and Detection of Pneumothorax on X-Rays Using Neural Network</a><br><span class="meta">Navigating Innovations and Challenges in Travel Medicine and Digital Health &middot; 2025 &middot; Book chapter</span></li>
+<li><a href="/publications/artificial-intelligence-ai-based-detection-of-anaemia-using-the-clinical/">Artificial Intelligence (AI)-Based Detection of Anaemia Using the Clinical Appearance of the Gingiva</a><br><span class="meta">Cureus &middot; 2024 &middot; Open access &middot; Cited by 19</span><ul>
+<li>Logistic regression performed best, with an AUC of 0.85.</li>
+<li>The other two models had AUC values of 0.78 and 0.77.</li>
+</ul></li>
+<li><a href="/publications/machine-learning-in-the-detection-of-dental-cyst-tumor-and-abscess-lesions/">Machine learning in the detection of dental cyst, tumor, and abscess lesions</a><br><span class="meta">BMC oral health &middot; 2023 &middot; Open access &middot; Cited by 55</span><ul>
+<li>GLCM was the most accurate method, at 98%.</li>
+<li>GLRLM reached 95% and wavelet analysis 91%.</li>
+</ul></li>
+</ul>
+<h2 id="language-models">Language models</h2><ul class="plain">
+<li><a href="/publications/analyzing-and-exploring-graph-attention-networks-and-protein-based-language/">Analyzing and exploring Graph Attention Networks and protein-based language models for predicting Porhyromonas gingivalis resistant efflux protein sequences</a><br><span class="meta">Dental and medical problems &middot; 2025 &middot; Open access &middot; Cited by 6</span></li>
+<li><a href="/publications/can-large-language-models-predicting-antimicrobial-resistance-genes-prevent-the/">Can Large Language Models Predicting Antimicrobial Resistance Genes Prevent the Spread of the Oral Resistome?</a><br><span class="meta">The Journal of Basic and Clinical Dentistry &middot; 2024 &middot; Open access &middot; Cited by 2</span></li>
+<li><a href="/publications/pre-trained-language-models-based-sequence-prediction-of-wnt-sclerostin-protein/">Pre-Trained Language Models Based Sequence Prediction of Wnt-Sclerostin Protein Sequences in Alveolar Bone Formation</a><br><span class="meta">Journal of Pioneering Medical Science &middot; 2023 &middot; Open access &middot; Cited by 4</span></li>
+</ul>
+<h2 id="graph-learning-and-bioinformatics">Graph learning and bioinformatics</h2><ul class="plain">
+<li><a href="/publications/comparative-analysis-of-graph-attention-and-graph-convolutional-networks-for/">Comparative Analysis of Graph Attention and Graph Convolutional Networks for Predicting Candidate SNP-miRNA-DrugInteractions in Integrated Regulatory Datasets</a><br><span class="meta">Acta odontologica latinoamericana : AOL &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/graph-attention-network-based-prediction-of-oral-multi-drug-resistance-efflux/">Graph attention network-based prediction of oral multi-drug resistance efflux protein sequence</a><br><span class="meta">Minerva dental and oral science &middot; 2026</span></li>
+<li><a href="/publications/modeling-srna-mrna-regulatory-interactions-in-staphylococcus-aureus-from-peri/">Modeling sRNA-mRNA regulatory interactions in Staphylococcus aureus from peri-implantitis using a graph attention autoencoder</a><br><span class="meta">Journal of Indian Society of Periodontology &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/multiview-clustering-with-graph-autoencoder-for-reconstructing/">Multiview clustering with graph autoencoder for reconstructing histopathological images in oral cancer</a><br><span class="meta">Brazilian Dental Science &middot; 2026 &middot; Open access</span></li>
+<li><a href="/publications/graph-contrastive-learning-with-autoencoders-for-reconstructing-clusters-in/">GRAPH CONTRASTIVE LEARNING WITH AUTOENCODERS FOR RECONSTRUCTING CLUSTERS IN PERIODONTAL REGENERATION WITH PLURIPOTENT STEM CELLS</a><br><span class="meta">ACTA BIOCLINICA &middot; 2026</span></li>
+<li><a href="/publications/knowledge-aware-graph-neural-networks-for-trpv1-drug-gene-associations-in/">Knowledge-Aware Graph Neural Networks for TRPV1 Drug-Gene Associations in Periodontal Pain</a><br><span class="meta">Odovtos - International Journal of Dental Sciences &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/graph-attention-networks-based-prediction-of-microrna-disease-causality-in-head/">Graph attention networks-based prediction of MicroRNA-disease causality in head and neck neoplasms</a><br><span class="meta">Scientific reports &middot; 2025 &middot; Open access &middot; Cited by 3</span></li>
+<li><a href="/publications/signed-versus-isomorphic-graph-autoencoders-for-microrna-single-nucleotide/">Signed versus isomorphic graph autoencoders for microRNA–single–nucleotide polymorphisms network reconstruction in periodontal osteo-genomic landscapes</a><br><span class="meta">Gaceta Médica de Caracas &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/graph-convolutional-neural-networks-for-the-classification-of-oral-and/">Graph Convolutional Neural Networks for the Classification of Oral and Periodontal Pathogens Based on Protein Sequence Analysis</a><br><span class="meta">Journal of Interdisciplinary Dentistry &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/a-graph-contrastive-learning-analysis-of-gene-expression-networks-in/">A Graph Contrastive Learning Analysis of Gene Expression Networks in Orthodontic Tooth Movement and Periodontal Inflammation</a><br><span class="meta">Journal of Interdisciplinary Dentistry &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/graph-attention-networks-for-predicting-drug-gene-association-of-glucocorticoid/">Graph attention networks for predicting drug-gene association of glucocorticoid in oral squamous cell carcinoma: A comparison with GraphSAGE</a><br><span class="meta">PloS one &middot; 2025 &middot; Open access &middot; Cited by 2</span></li>
+<li><a href="/publications/artificial-intelligence-powered-prediction-of-aim-2-inflammasome-sequences/">Artificial intelligence-powered prediction of AIM-2 inflammasome sequences using transformers and graph attention networks in periodontal inflammation</a><br><span class="meta">Scientific reports &middot; 2025 &middot; Open access &middot; Cited by 37</span><ul>
+<li>The graph attention network reached 86% accuracy and the transformer 84%. The RNN-CNN reached 64%.</li>
+<li>The transformer had the highest class accuracy (85%), followed by the graph attention network (80%).</li>
+</ul></li>
+<li><a href="/publications/graph-attention-network-predicts-drug-gene-associations-of-matrix/">Graph attention network predicts drug-gene associations of matrix metalloproteinases 9-based host modulation in periodontitis</a><br><span class="meta">Journal of Indian Society of Periodontology &middot; 2025 &middot; Open access &middot; Cited by 1</span></li>
+<li><a href="/publications/integrating-graph-neural-networks-and-vision-transformers-for-oral-health/">Integrating Graph Neural Networks and Vision Transformers for Oral Health Diagnostics in Predicting Overhanging Restoration Classification from IOPA Images</a><br><span class="meta">South Eastern European Journal of Public Health &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/role-of-residual-graph-attention-networks-in-predicting-gene-drug-associations/">Role of Residual Graph Attention Networks in Predicting Gene-Drug Associations for Therapeutics in Vascularized Oral Cyst and Tumours</a><br><span class="meta">South Eastern European Journal of Public Health &middot; 2025 &middot; Open access</span></li>
+<li><a href="/publications/variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated/">Variational graph autoencoder for reconstructed transcriptomic data associated with NLRP3 mediated pyroptosis in periodontitis</a><br><span class="meta">Scientific reports &middot; 2025 &middot; Open access &middot; Cited by 31</span><ul>
+<li>The model had a reported accuracy of 99.42% and perfect precision, meaning the links it predicted were correct.</li>
+<li>It was conservative. It found 4,080 of 9,900 true links and missed 5,820.</li>
+</ul></li>
+<li><a href="/publications/prediction-of-alzheimer-s-micro-rna-disease-causal-association-using-graph/">Prediction of Alzheimer’s Micro Rna – Disease Causal Association Using Graph Neural Networks</a><br><span class="meta">Acta Bioclínica &middot; 2025</span></li>
+<li><a href="/publications/graph-neural-networks-based-prediction-of-drug-gene-interactions-of-rtk-vegf4/">Graph Neural Networks-Based Prediction of Drug Gene Interactions of RTK-VEGF4 Receptor Family in Periodontal Regeneration</a><br><span class="meta">Journal of clinical and experimental dentistry &middot; 2024 &middot; Open access &middot; Cited by 8</span></li>
+<li><a href="/publications/graph-attention-network-based-prediction-of-drug-gene-interactions-of-signal/">Graph Attention Network-Based Prediction of Drug-Gene Interactions of Signal Transducer and Activator of Transcription (STAT) Receptor in Periodontal Regeneration</a><br><span class="meta">Cureus &middot; 2024 &middot; Open access &middot; Cited by 1</span></li>
+<li><a href="/publications/graph-neural-network-based-drug-gene-interactions-of-wnt-catenin-pathway-in/">Graph Neural Network-Based Drug Gene Interactions of Wnt/β-Catenin Pathway in Bone Formation</a><br><span class="meta">Cureus &middot; 2024 &middot; Open access &middot; Cited by 3</span></li>
+<li><a href="/publications/comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the/">Comparing Graph Sample and Aggregation (SAGE) and Graph Attention Networks in the Prediction of Drug-Gene Associations of Extended-Spectrum Beta-Lactamases in Periodontal Infections and Resistance</a><br><span class="meta">Cureus &middot; 2024 &middot; Open access &middot; Cited by 9</span></li>
+<li><a href="/publications/graph-neural-networks-based-prediction-of-drug-gene-association-of-p2x/">Graph neural networks-based prediction of drug gene association of P2X receptors in periodontal pain</a><br><span class="meta">Journal of oral biology and craniofacial research &middot; 2024 &middot; Open access &middot; Cited by 19</span><ul>
+<li>The central hub genes were SLC6A3, SLC6A2, FGF1, GRK2 and PLA2G2A.</li>
+<li>The model predicted drug-gene links with 65% accuracy.</li>
+</ul></li>
+</ul>
+<h2 id="open-projects">Open projects</h2><ul class="cards">
+<li>Can AI find oral cancer and precancer lesions in mouth photographs from a new clinic?<br><a href="/projects/oral-lesion-swinb-layerwise/">Oral lesion detection from intraoral photographs</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Can graph learning suggest links between drugs and host genes in apical periodontitis?<br><a href="/projects/endoperio-hgt-link-prediction/">Host-drug link prediction in apical periodontitis</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Does splitting data by donor make omics models safe to compare?<br><a href="/projects/donor-validation-missed-positives/">Donor-grouped validation and missed positives in omics</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+<li>Will the best drug-response model in one study also be best in another?<br><a href="/projects/drug-response-rank-transfer/">Do drug-response model rankings hold across studies?</a><br><span class="meta">Open code and results &middot; MIT</span></li>
+</ul>
+<h2>Other guides</h2><ul><li><a href="/guides/ai-in-periodontics/">Artificial intelligence in periodontics</a></li><li><a href="/guides/dental-imaging-ai/">AI for dental images and radiographs</a></li><li><a href="/guides/bioinformatics-in-periodontics/">Bioinformatics in periodontics and oral disease</a></li></ul>
+</main>
+<footer class="site"><div class="wrap">
+<p>Pradeep Kumar Yadalam &mdash; Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India.
+ORCID <a href="https://orcid.org/0000-0002-6653-4123">0000-0002-6653-4123</a>.</p>
+<p>Updated 2026-12-30. <a href="/api/publications.json">JSON</a> &middot;
+<a href="/api/publications.csv">CSV</a> &middot;
+<a href="/publications.bib">BibTeX</a> &middot;
+<a href="/sitemap.xml">Sitemap</a> &middot;
+<a href="/llms.txt">llms.txt</a></p>
+</div></footer>
+</body>
+</html>

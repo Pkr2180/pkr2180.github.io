@@ -1,16 +1,16 @@
 # Pradeep Kumar Yadalam: publications
 
-Pradeep Kumar Yadalam is a periodontist and artificial intelligence researcher in the Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India. His research applies machine learning, deep learning, graph neural networks and bioinformatics to periodontitis, peri-implantitis, oral cancer and antimicrobial resistance.
+Pradeep Kumar Yadalam is an AI researcher and periodontist in Chennai, India. He studies how machine learning models predict patient outcomes, interpret medical images and identify drug–gene relationships.
 
 **Website: <https://pkr2180.github.io>**
 
 - ORCID: [0000-0002-6653-4123](https://orcid.org/0000-0002-6653-4123)
 - Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
 
-259 publications, each with its own page, DOI, keywords and citation files.
+259 publications with individual pages, keywords, citation files and DOI links where available.
 The list is refreshed automatically from ORCID, Crossref, OpenAlex and Europe PMC.
 
-Subject guides: [AI in periodontics](https://pkr2180.github.io/guides/ai-in-periodontics/) · [AI for dental images](https://pkr2180.github.io/guides/dental-imaging-ai/) · [Bioinformatics in periodontics](https://pkr2180.github.io/guides/bioinformatics-in-periodontics/). Open code: [projects](https://pkr2180.github.io/projects/).
+Subject guides: [AI research in medicine and bioinformatics](https://pkr2180.github.io/guides/ai-research/) · [AI in periodontics](https://pkr2180.github.io/guides/ai-in-periodontics/) · [AI for dental images](https://pkr2180.github.io/guides/dental-imaging-ai/) · [Bioinformatics in periodontics](https://pkr2180.github.io/guides/bioinformatics-in-periodontics/). Open code: [projects](https://pkr2180.github.io/projects/).
 
 | File | Contents |
 | --- | --- |

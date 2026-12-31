@@ -28,7 +28,7 @@
    "result": "The fine-tuned Swin-B flagged 83 of 100 whole photographs at an unseen clinic. None of the five added layers did significantly better, and scores on public data did not predict which model worked best at the clinic.",
    "data": "Mendeley Oral Images Dataset, https://doi.org/10.17632/mhjyrn35p4.2; SMART-OM, https://doi.org/10.6084/m9.figshare.31341790", "license": "MIT", "language": "Python",
    "keywords": ["oral cancer", "oral potentially malignant disorders", "intraoral photographs", "Swin Transformer", "external validation", "dental AI"],
-   "guides": ["dental-imaging-ai"]},
+   "guides": ["ai-research", "dental-imaging-ai"]},
   {"repo": "perio-virtual-cell", "title": "Virtual periodontal tissue: identifiability test",
    "question": "Can a virtual periodontal tissue explain why one site healed by repair instead of regeneration?",
    "about": "A pre-registered simulation study. Three explanations for failed regeneration are planted in a virtual attachment apparatus, and a model must name the right one from a few interventions.",
@@ -49,7 +49,7 @@
    "result": "The splits include genes held out completely and degree-matched negatives, so that others can test methods on the same task. Results are computational and have not been tested in the laboratory.",
    "data": "STRING v12, Comparative Toxicogenomics Database, GEO GSE181688, ClinicalTrials.gov", "license": "MIT", "language": "Python",
    "keywords": ["apical periodontitis", "graph neural network", "link prediction", "drug repurposing", "protein-protein interaction", "bioinformatics", "endodontics"],
-   "guides": ["bioinformatics-in-periodontics"]},
+   "guides": ["ai-research", "bioinformatics-in-periodontics"]},
   {"repo": "cementum-crispr-screen", "title": "CRISPR knockout library for cementum regeneration",
    "question": "Which genes could a CRISPR screen test to understand cementum regeneration?",
    "about": "Design and genome-wide off-target check of a pooled CRISPR knockout library covering cementum-related genes and the human kinome.",
@@ -63,13 +63,13 @@
    "result": "Grouping by donor removed over-optimism, but did not remove the errors in model ranking caused by missed positives.",
    "data": "Simulated data", "license": "MIT", "language": "Python", "doi": "10.5281/zenodo.24099877",
    "keywords": ["omics", "cross-validation", "data leakage", "label noise", "model evaluation", "simulation", "bioinformatics"],
-   "guides": ["bioinformatics-in-periodontics"]},
+   "guides": ["ai-research", "bioinformatics-in-periodontics"]},
   {"repo": "drug-response-rank-transfer", "title": "Do drug-response model rankings hold across studies?",
    "question": "Will the best drug-response model in one study also be best in another?",
    "about": "A multi-cohort evaluation of whether the ranking of drug-response models carries over between public cell-line studies.",
    "result": "How the drug-response endpoint was defined shaped whether rankings carried over. How the data were held out did not.",
    "data": "Cross-study drug-response benchmark, https://doi.org/10.5281/zenodo.15258883", "license": "MIT", "language": "Python", "doi": "10.5281/zenodo.24099873",
    "keywords": ["drug response prediction", "model selection", "external validation", "GDSC", "CTRP", "pharmacogenomics", "bioinformatics"],
-   "guides": ["bioinformatics-in-periodontics"]}
+   "guides": ["ai-research", "bioinformatics-in-periodontics"]}
  ]
 }

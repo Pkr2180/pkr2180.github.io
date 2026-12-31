@@ -23,10 +23,10 @@ def readme(cfg, n):
 - ORCID: [{cfg['orcid']}](https://orcid.org/{cfg['orcid']})
 - Affiliation: {cfg['affiliation']}
 
-{n} publications, each with its own page, DOI, keywords and citation files.
+{n} publications with individual pages, keywords, citation files and DOI links where available.
 The list is refreshed automatically from ORCID, Crossref, OpenAlex and Europe PMC.
 
-Subject guides: [AI in periodontics]({u}/guides/ai-in-periodontics/) · [AI for dental images]({u}/guides/dental-imaging-ai/) · [Bioinformatics in periodontics]({u}/guides/bioinformatics-in-periodontics/). Open code: [projects]({u}/projects/).
+Subject guides: [AI research in medicine and bioinformatics]({u}/guides/ai-research/) · [AI in periodontics]({u}/guides/ai-in-periodontics/) · [AI for dental images]({u}/guides/dental-imaging-ai/) · [Bioinformatics in periodontics]({u}/guides/bioinformatics-in-periodontics/). Open code: [projects]({u}/projects/).
 
 | File | Contents |
 | --- | --- |

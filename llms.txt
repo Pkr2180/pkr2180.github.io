@@ -1,6 +1,6 @@
 # Pradeep Kumar Yadalam
 
-> Pradeep Kumar Yadalam is a periodontist and artificial intelligence researcher in the Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India. His research applies machine learning, deep learning, graph neural networks and bioinformatics to periodontitis, peri-implantitis, oral cancer and antimicrobial resistance. His published work includes digital twin models of periodontal treatment response, drug-gene interaction prediction, dental image analysis, molecular docking, dental biomaterials, and the use of large language models in dental education. He has authored more than 200 publications, including articles in Frontiers in Physiology, Scientific Reports, BMC Oral Health and the International Dental Journal. He welcomes collaboration on dental AI, external validation of clinical prediction models, and open, reproducible research.
+> Pradeep Kumar Yadalam is an AI researcher and periodontist in Chennai, India. He studies how machine learning models predict patient outcomes, interpret medical images and identify drug–gene relationships. At Saveetha Dental College and Hospitals, SIMATS, he studies questions ranging from how to detect pneumothorax on chest X-rays to how to predict treatment response in periodontitis. His work spans graph neural networks, language models, bioinformatics and digital twins. His open projects examine whether models generalize to new patients and whether rankings hold across independent studies.
 
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
@@ -17,6 +17,7 @@ Publications: 259 (updated 2026-12-30)
 
 ## Guides
 
+- [AI research in medicine and bioinformatics](https://pkr2180.github.io/guides/ai-research/): What does Dr. Pradeep Kumar Yadalam study in artificial intelligence?
 - [Artificial intelligence in periodontics](https://pkr2180.github.io/guides/ai-in-periodontics/): How is AI used to diagnose, predict and treat gum disease?
 - [AI for dental images and radiographs](https://pkr2180.github.io/guides/dental-imaging-ai/): What can deep learning detect in dental radiographs, photographs and tissue images?
 - [Bioinformatics in periodontics and oral disease](https://pkr2180.github.io/guides/bioinformatics-in-periodontics/): What do genes, proteins and networks reveal about periodontitis and oral disease?
