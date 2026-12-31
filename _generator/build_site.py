@@ -503,7 +503,11 @@ def build(cfg):
           for x in cfg["same_as"] if x["label"] == "Google Scholar"), "</table>",
         "<h2>Research areas</h2><ul>" + "".join(
             f'<li><a href="/research/{t["slug"]}/">{e(t["title"])}</a>: {e(t["question"])}</li>'
-            for t in cfg["themes"]) + "</ul>"], cfg["bio_canonical"], person)
+            for t in cfg["themes"]) + "</ul>",
+        *(["<h2>Independent findings</h2>"] if cfg.get("recognition") else []),
+        *(f'<p>{e(x["text"])}</p><p class="meta">Source: {e(x["citation"])} '
+          f'<a href="https://doi.org/{e(x["doi"])}">https://doi.org/{e(x["doi"])}</a></p>'
+          for x in cfg.get("recognition", []))], cfg["bio_canonical"], person)
 
     # --------------------------------------------------------------- resources
     out("/resources/", f"Data downloads | {cfg['name']}", [

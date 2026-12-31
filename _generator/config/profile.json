@@ -198,6 +198,13 @@
     {"doi": "10.1016/j.sjbs.2022.03.007", "question": "Which genes in Hertwig's epithelial root sheath could be targets for periodontal regeneration?"},
     {"doi": "10.7759/cureus.62792", "question": "Can AI detect anaemia from photographs of the gums?"}
   ],
+  "recognition": [
+   {
+    "text": "A 2026 bibliometric study of 496 papers on artificial intelligence and periodontal disease, indexed in Web of Science and published between January 2007 and July 2025, found Pradeep Kumar Yadalam to be the most productive author, with 15 papers.",
+    "citation": "Zhou W, Liu X, Yu J, Li Y, Cheng L, Wang G, Jiang F. Artificial intelligence in periodontal disease research: a bibliometric and visualized analysis of global research trends (2007–2025). The Saudi Dental Journal. 2026;38(5):63.",
+    "doi": "10.1007/s44445-026-00160-0"
+   }
+  ],
   "indexnow_key": "4d3bb70009336ca056c2a663949114d9",
   "exclude_dois": [
     "10.3233/thc-231994"
