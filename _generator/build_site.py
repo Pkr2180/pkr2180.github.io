@@ -532,7 +532,7 @@ def build(cfg):
     pinned = [r for d in cfg.get("featured_dois", []) for r in good if r["doi"] == d]
     top = sorted(good, key=cites, reverse=True)[:8]
     jr = len({r["journal"] for r in good if r["journal"]})
-    b = ['<section class="hero">', f'<p class="eyebrow">{e(cfg["role_public"])}</p>', f"<h1>{e(profile_name)}</h1>",
+    b = ['<section class="hero">', f'<p class="eyebrow">{e(cfg["role_public"])}</p>', f'<h1>Dr. {e(cfg["name"])}<span class="degrees"> {e(credentials)}</span></h1>',
          f'<p class="lede">{e(cfg["bio_canonical"])}</p>',
          '<p class="btns"><a class="btn main" href="/guides/ai-research/">Explore AI research</a><a class="btn" href="/publications/">Browse publications</a>'
          '<a class="btn" href="/contact/">Contact</a></p></section>',
@@ -556,8 +556,13 @@ def build(cfg):
               f'<li><a href="/research/{t["slug"]}/">{e(t["title"])}</a><br><span class="meta">{e(t["question"])}</span></li>'
               for t in cfg["themes"]) + "</ul>"]
     out("/", f"{profile_name} | AI Researcher and Periodontist", b, cfg["bio_canonical"], person,
-        f'<meta name="google-site-verification" content="{e(cfg["google_site_verification"])}">\n'
-        if cfg.get("google_site_verification") else "", lastmod=max(asof, gd["updated"]))
+        """<style>
+.hero h1{font-size:clamp(1.25rem,6.4vw,1.7rem);line-height:1.16;letter-spacing:-.028em;margin:.85rem 0 1rem}
+.hero .degrees{font-size:.57em;font-weight:500;letter-spacing:0;color:var(--text);white-space:nowrap}
+@media(min-width:44.01rem){.hero h1{font-size:min(5vw,2.75rem)}.hero .degrees::before{content:","}}
+@media(max-width:44rem){.hero .degrees{display:block;margin-top:.38rem;font-size:1.05rem}}
+</style>""" + (f'<meta name="google-site-verification" content="{e(cfg["google_site_verification"])}">\n'
+        if cfg.get("google_site_verification") else ""), lastmod=max(asof, gd["updated"]))
 
     # ------------------------------------------------------------------- about
     out("/about/", f"About | {profile_name}", [
