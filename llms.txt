@@ -111,7 +111,7 @@ Publications: 260 (updated 2026-12-31)
 
 - [Periodontitis](https://pkr2180.github.io/topics/periodontitis/): 74 publications
 - [Machine learning](https://pkr2180.github.io/topics/machine-learning/): 38 publications
-- [Periodontal disease](https://pkr2180.github.io/topics/periodontal-disease/): 36 publications
+- [Periodontal disease](https://pkr2180.github.io/topics/periodontal-disease/): 37 publications
 - [Artificial intelligence](https://pkr2180.github.io/topics/artificial-intelligence/): 30 publications
 - [Oral cancers](https://pkr2180.github.io/topics/oral-cancers/): 26 publications
 - [Hub genes](https://pkr2180.github.io/topics/hub-genes/): 24 publications
@@ -131,8 +131,8 @@ Publications: 260 (updated 2026-12-31)
 - [Periodontal inflammation](https://pkr2180.github.io/topics/periodontal-inflammation/): 14 publications
 - [Drug-gene interactions](https://pkr2180.github.io/topics/drug-gene-interactions/): 13 publications
 - [Molecular dynamics simulation](https://pkr2180.github.io/topics/molecular-dynamics-simulation/): 13 publications
+- [Periodontal regeneration](https://pkr2180.github.io/topics/periodontal-regeneration/): 13 publications
 - [Porphyromonas gingivalis](https://pkr2180.github.io/topics/porphyromonas-gingivalis/): 13 publications
-- [Periodontal regeneration](https://pkr2180.github.io/topics/periodontal-regeneration/): 12 publications
 - [Chronic periodontitis](https://pkr2180.github.io/topics/chronic-periodontitis/): 11 publications
 - [Oral squamous cell carcinoma](https://pkr2180.github.io/topics/oral-squamous-cell-carcinoma/): 11 publications
 - [Bone formation](https://pkr2180.github.io/topics/bone-formation/): 10 publications
@@ -140,6 +140,7 @@ Publications: 260 (updated 2026-12-31)
 - [Wnt signaling](https://pkr2180.github.io/topics/wnt-signaling/): 10 publications
 - [Antimicrobial resistance](https://pkr2180.github.io/topics/antimicrobial-resistance/): 9 publications
 - [Gradient boosting](https://pkr2180.github.io/topics/gradient-boosting/): 9 publications
+- [MicroRNA](https://pkr2180.github.io/topics/microrna/): 9 publications
 - [Protein-protein interaction network](https://pkr2180.github.io/topics/protein-protein-interaction-network/): 9 publications
 - [Scaling and root planing](https://pkr2180.github.io/topics/scaling-and-root-planing/): 9 publications
 - [Transcriptomics](https://pkr2180.github.io/topics/transcriptomics/): 9 publications
@@ -151,7 +152,6 @@ Publications: 260 (updated 2026-12-31)
 - [Gene expression profiling](https://pkr2180.github.io/topics/gene-expression-profiling/): 8 publications
 - [Gene regulatory networks](https://pkr2180.github.io/topics/gene-regulatory-networks/): 8 publications
 - [Graph convolutional networks](https://pkr2180.github.io/topics/graph-convolutional-networks/): 8 publications
-- [MicroRNA](https://pkr2180.github.io/topics/microrna/): 8 publications
 - [Biocompatibility](https://pkr2180.github.io/topics/biocompatibility/): 7 publications
 - [Differentially expressed genes](https://pkr2180.github.io/topics/differentially-expressed-genes/): 7 publications
 - [Graph autoencoder](https://pkr2180.github.io/topics/graph-autoencoder/): 7 publications
@@ -252,6 +252,7 @@ Publications: 260 (updated 2026-12-31)
 - [Renin-angiotensin system](https://pkr2180.github.io/topics/renin-angiotensin-system/): 3 publications
 - [Rheumatoid arthritis](https://pkr2180.github.io/topics/rheumatoid-arthritis/): 3 publications
 - [Sclerostin](https://pkr2180.github.io/topics/sclerostin/): 3 publications
+- [Single nucleotide polymorphisms](https://pkr2180.github.io/topics/single-nucleotide-polymorphisms/): 3 publications
 - [Smoking](https://pkr2180.github.io/topics/smoking/): 3 publications
 - [Tooth loss](https://pkr2180.github.io/topics/tooth-loss/): 3 publications
 - [Transformer models](https://pkr2180.github.io/topics/transformer-models/): 3 publications

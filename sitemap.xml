@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/publications/spatial-transcriptomic-analysis-identifying-immune-stromal-niches-associated/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/publications/diagnostic-accuracy-and-clinical-readiness-of-deep-learning-for-periodontal/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/</loc><lastmod>2026-12-24</lastmod></url>
@@ -262,15 +262,15 @@
 <url><loc>https://pkr2180.github.io/publications/evaluation-of-anticardiolipin-antibodies-in-tobacco-users-and-non-tobacco-users/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/publications/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/keywords/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/periodontitis/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/machine-learning/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/periodontal-disease/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/periodontitis/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/machine-learning/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/periodontal-disease/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/artificial-intelligence/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/oral-cancers/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/hub-genes/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/neural-networks/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/molecular-docking/</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/naive-bayes/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/naive-bayes/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/deep-learning/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/logistic-regression/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/autoencoders/</loc><lastmod>2026-12-26</lastmod></url>
@@ -278,14 +278,14 @@
 <url><loc>https://pkr2180.github.io/topics/probing-depth/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/random-forest/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/artificial-neural-networks/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/drug-repurposing/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/drug-repurposing/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/graph-attention-networks/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/graph-neural-networks/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/periodontal-inflammation/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/drug-gene-interactions/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/drug-gene-interactions/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/molecular-dynamics-simulation/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/periodontal-regeneration/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/porphyromonas-gingivalis/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/periodontal-regeneration/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/chronic-periodontitis/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/oral-squamous-cell-carcinoma/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/bone-formation/</loc><lastmod>2026-12-26</lastmod></url>
@@ -293,10 +293,11 @@
 <url><loc>https://pkr2180.github.io/topics/wnt-signaling/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/antimicrobial-resistance/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/gradient-boosting/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/microrna/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/protein-protein-interaction-network/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/scaling-and-root-planing/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/transcriptomics/</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/adaboost/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/adaboost/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/antibiotic-resistance/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/convolutional-neural-networks/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/dental-implants/</loc><lastmod>2026-12-26</lastmod></url>
@@ -304,7 +305,6 @@
 <url><loc>https://pkr2180.github.io/topics/gene-expression-profiling/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/gene-regulatory-networks/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/graph-convolutional-networks/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/microrna/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/biocompatibility/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/differentially-expressed-genes/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/graph-autoencoder/</loc><lastmod>2026-12-26</lastmod></url>
@@ -353,7 +353,7 @@
 <url><loc>https://pkr2180.github.io/topics/nf-b-signaling/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/non-surgical-periodontal-therapy/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/periodontal-ligament/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/personalized-medicine/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/personalized-medicine/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/plaque-index/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/protein-sequence-classification/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/protein-ligand-binding/</loc><lastmod>2026-12-26</lastmod></url>
@@ -370,7 +370,7 @@
 <url><loc>https://pkr2180.github.io/topics/b-cell-epitopes/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/bert/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/bone-loss/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://pkr2180.github.io/topics/cardiovascular-diseases/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/cardiovascular-diseases/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/clinical-decision-support/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/coronary-artery-disease/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/decision-tree/</loc><lastmod>2026-12-24</lastmod></url>
@@ -405,6 +405,7 @@
 <url><loc>https://pkr2180.github.io/topics/renin-angiotensin-system/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/rheumatoid-arthritis/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/sclerostin/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://pkr2180.github.io/topics/single-nucleotide-polymorphisms/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/smoking/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/tooth-loss/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://pkr2180.github.io/topics/transformer-models/</loc><lastmod>2026-12-26</lastmod></url>

@@ -47,8 +47,8 @@
    "cited_epmc": null,
    "full_text_urls": [
     {
-     "url": "https://doi.org/10.17219/dmp/189548",
-     "style": "html",
+     "url": "https://dmp.umw.edu.pl/pdf/2026/63/6/1473.pdf",
+     "style": "pdf",
      "availability": "Open access",
      "site": "Open-access copy"
     }
@@ -62,7 +62,7 @@
     "OpenAlex"
    ],
    "slug": "machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in",
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   {
    "doi": "10.7860/jcdr/2026/91719.24804",
@@ -664,19 +664,39 @@
    "abstract_raw": "<jats:title>\n                    A\n                    <jats:sc>BSTRACT</jats:sc>\n                  </jats:title>\n                  <jats:sec>\n                    <jats:title>Introduction:</jats:title>\n                    <jats:p>In periodontal regenerative medicine, identifying variants that disrupt key regenerative pathways is essential for precision therapies. Here, we present a Graph Diffusion Mixture-of-Experts (MoE) model to predict the disruption potential of genetic variants on miRNA-gene regulatory interactions.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods:</jats:title>\n                    <jats:p>We integrated over 1.98 million variants from merged ClinVar and COSMIC datasets, encompassing 18,129 genes and 2588 miRNAs, with comprehensive feature extraction (genomic context, miRNA-binding thermodynamics, structural UTR features, conservation scores, and functional annotations). The Graph Diffusion MoE architecture combines a graph convolutional encoder, a diffusion-based propagation layer, and eight expert networks with an attention-based gating mechanism, enabling specialization in various aspects of disruption prediction. The model was trained to regress a continuous disruption potential score (0–6 scale) indicating the likelihood that a variant perturbs regenerative regulatory networks.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results:</jats:title>\n                    <jats:p>\n                      The model achieved a mean squared error (MSE) of approximately 0.47 and an\n                      <jats:italic toggle=\"yes\">R</jats:italic>\n                      <jats:sup>2</jats:sup>\n                      of around 0.12 on the held-out data. Five-fold cross-validation confirmed low variance across folds (CV\n                      <jats:italic toggle=\"yes\">R</jats:italic>\n                      <jats:sup>2</jats:sup>\n                      approximately 0.120 ± 0.008), and bootstrapping (\n                      <jats:italic toggle=\"yes\">n</jats:italic>\n                      = 1000) provided tight confidence intervals (MSE 95% confidence interval [0.464, 0.479]) with high stability. Predicted 95% disruption potential intervals covered 99.0% of true values, indicating well-calibrated uncertainty. The model flagged approximately 14,218 variants in the high-disruption range (score ≥5.0), which strongly overlapped with known clinically significant variants.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusion:</jats:title>\n                    <jats:p>The Graph Diffusion MoE serves as a robust and intuitive tool for integrating multi-omic data in regenerative medicine, paving the way for precision dentistry in managing periodontal disease.</jats:p>\n                  </jats:sec>",
    "keywords": [],
    "mesh": [],
-   "topics": [],
+   "topics": [
+    "periodontal regeneration",
+    "single nucleotide polymorphisms",
+    "microRNA",
+    "genetic variants",
+    "graph diffusion",
+    "mixture of experts",
+    "precision dentistry",
+    "periodontal disease",
+    "ClinVar",
+    "COSMIC",
+    "multi-omics integration"
+   ],
    "is_open_access": true,
    "license": "CC BY-NC-ND 4.0",
    "abstract_ok": true,
    "in_pmc": false,
-   "cited_openalex": null,
+   "cited_openalex": 0,
    "cited_epmc": null,
-   "full_text_urls": [],
-   "openalex_id": "",
+   "full_text_urls": [
+    {
+     "url": "https://doi.org/10.4103/jid.jid_201_25",
+     "style": "html",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
+   "openalex_id": "https://openalex.org/W7255263259",
    "epmc_source": "",
    "epmc_id": "",
    "found_in": [
-    "Crossref"
+    "Crossref",
+    "OpenAlex"
    ],
    "slug": "predictive-modeling-of-periodontal-regenerative-snps-and-mirnas-with-a-graph",
    "updated": "2026-12-31"
@@ -5307,7 +5327,7 @@
    "license": "CC BY",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 4,
+   "cited_openalex": 5,
    "cited_epmc": 1,
    "full_text_urls": [
     {
@@ -6201,7 +6221,7 @@
    "license": "CC BY-NC-ND",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 11,
+   "cited_openalex": 12,
    "cited_epmc": 2,
    "full_text_urls": [
     {
@@ -15431,7 +15451,7 @@
    "license": "CC BY",
    "abstract_ok": true,
    "in_pmc": true,
-   "cited_openalex": 55,
+   "cited_openalex": 56,
    "cited_epmc": 15,
    "full_text_urls": [
     {
@@ -17766,7 +17786,7 @@
    "license": "CC BY 4.0",
    "abstract_ok": true,
    "in_pmc": false,
-   "cited_openalex": 35,
+   "cited_openalex": 36,
    "cited_epmc": null,
    "full_text_urls": [
     {

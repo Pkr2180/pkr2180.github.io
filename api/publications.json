@@ -61,8 +61,8 @@
    "plain_language_summary": null,
    "full_text_urls": [
     {
-     "url": "https://doi.org/10.17219/dmp/189548",
-     "style": "html",
+     "url": "https://dmp.umw.edu.pl/pdf/2026/63/6/1473.pdf",
+     "style": "pdf",
      "availability": "Open access",
      "site": "Open-access copy"
     }
@@ -77,7 +77,7 @@
     "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/",
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   {
    "title": "Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis",
@@ -680,22 +680,42 @@
    "pages": "364-375",
    "keywords": [],
    "mesh_terms": [],
-   "openalex_topics": [],
+   "openalex_topics": [
+    "periodontal regeneration",
+    "single nucleotide polymorphisms",
+    "microRNA",
+    "genetic variants",
+    "graph diffusion",
+    "mixture of experts",
+    "precision dentistry",
+    "periodontal disease",
+    "ClinVar",
+    "COSMIC",
+    "multi-omics integration"
+   ],
    "open_access": true,
    "license": "CC BY-NC-ND 4.0",
    "cited_by": {
-    "openalex": null,
+    "openalex": 0,
     "europe_pmc": null
    },
    "abstract": "Introduction: In periodontal regenerative medicine, identifying variants that disrupt key regenerative pathways is essential for precision therapies. Here, we present a Graph Diffusion Mixture-of-Experts (MoE) model to predict the disruption potential of genetic variants on miRNA-gene regulatory interactions. Materials and Methods: We integrated over 1.98 million variants from merged ClinVar and COSMIC datasets, encompassing 18,129 genes and 2588 miRNAs, with comprehensive feature extraction (genomic context, miRNA-binding thermodynamics, structural UTR features, conservation scores, and functional annotations). The Graph Diffusion MoE architecture combines a graph convolutional encoder, a diffusion-based propagation layer, and eight expert networks with an attention-based gating mechanism, enabling specialization in various aspects of disruption prediction. The model was trained to regress a continuous disruption potential score (0–6 scale) indicating the likelihood that a variant perturbs regenerative regulatory networks. Results: The model achieved a mean squared error (MSE) of approximately 0.47 and an R 2 of around 0.12 on the held-out data. Five-fold cross-validation confirmed low variance across folds (CV R 2 approximately 0.120 ± 0.008), and bootstrapping ( n = 1000) provided tight confidence intervals (MSE 95% confidence interval [0.464, 0.479]) with high stability. Predicted 95% disruption potential intervals covered 99.0% of true values, indicating well-calibrated uncertainty. The model flagged approximately 14,218 variants in the high-disruption range (score ≥5.0), which strongly overlapped with known clinically significant variants. Conclusion: The Graph Diffusion MoE serves as a robust and intuitive tool for integrating multi-omic data in regenerative medicine, paving the way for precision dentistry in managing periodontal disease.",
    "plain_language_summary": "What question did this study address? Can a model estimate which genetic variants might disrupt the way microRNAs regulate genes involved in periodontal regeneration? How was it done? The researchers combined more than 1.98 million variants from ClinVar and COSMIC. The model used a graph to represent relationships and combined predictions from eight specialised networks to estimate a disruption score from 0 to 6. What did it find? The model explained about 12% of the variation in held-out scores (R² ≈ 0.12). It assigned scores of at least 5 to about 14,218 variants. What are the limitations? The outcome was a computational disruption score. The study does not establish which variants affect healing in patients.",
-   "full_text_urls": [],
+   "full_text_urls": [
+    {
+     "url": "https://doi.org/10.4103/jid.jid_201_25",
+     "style": "html",
+     "availability": "Open access",
+     "site": "Open-access copy"
+    }
+   ],
    "themes": [
     "periodontal-ai",
     "graph-learning"
    ],
    "indexed_in": [
-    "Crossref"
+    "Crossref",
+    "OpenAlex"
    ],
    "page_url": "https://pkr2180.github.io/publications/predictive-modeling-of-periodontal-regenerative-snps-and-mirnas-with-a-graph/",
    "updated": "2026-12-31"
@@ -5389,7 +5409,7 @@
    "open_access": true,
    "license": "CC BY",
    "cited_by": {
-    "openalex": 4,
+    "openalex": 5,
     "europe_pmc": 1
    },
    "abstract": "Introduction: and aim: Due to its excellent mechanical strength and biocompatibility, Polyetherketoneketone (PEKK) is emerging as a potential substitute for titanium in dental implant applications. The aim of the study was to evaluate its cytotoxicity, pro-inflammatory responses, and molecular interactions to assess its potential in implant applications. Methods: This study evaluated the cytotoxicity, pro-inflammatory cytokine responses, and molecular interactions of PEKK compared to titanium. Disc-shaped samples (10 mm × 2 mm) were fabricated for each material following ISO standards. Human periodontal fibroblast cells were cultured and treated with the samples for cytotoxicity assessment using the MTT assay, while pro-inflammatory cytokine gene expression (IL-1β, TNF-α) was analyzed via real-time PCR. Molecular docking was conducted using AutoDock to investigate PEKK's binding interactions with cytokines, and data was analyzed with one-way ANOVA and post hoc test (P < 0.05). Results: PEKK showed comparable cytocompatibility to titanium, yielding similar outcomes in cell viability (P > 0.05) or pro-inflammatory cytokine expression (P > 0.05). Molecular docking revealed strong interactions with IL-1β (-8.9 kcal/mol) and TNF-α (-7.3 kcal/mol). Conclusion: This study demonstrates that PEKK exhibits comparable cytocompatibility and pro-inflammatory responses to titanium, with a potential to modulate inflammatory pathways. Further in vivo studies are needed to confirm its clinical viability as an implant material. Clinical relevance: This study gives the clue of PEKK as an aesthetic implant biomaterial and it can be useful as an alternative to Titanium dental implant.",
@@ -6293,7 +6313,7 @@
    "open_access": true,
    "license": "CC BY-NC-ND",
    "cited_by": {
-    "openalex": 11,
+    "openalex": 12,
     "europe_pmc": 2
    },
    "abstract": "Online videos are vital for health education and medical decision-making, but their comment sections often spread misinformation, causing anxiety and confusion. This study identifies stress-inducing comments in oral health education content, aiming to improve mental health outcomes, educational effectiveness, user experience, and scalability. This study uses RoBERTa, a state-of-the-art language model, to advance Natural Language Processing (NLP) research and enable real-time feedback in social media environments. The RoBERTa-base configuration, with 12 transformer blocks, attention heads, and a 50,265-token vocabulary, was fine-tuned using optimized hyperparameters. The workflow includes data ingestion, token normalization, special character handling, embedding generation, transformer encoding, classification head processing, output generation, and evaluation metrics. This framework aims to enhance online health education discourse and establish automated comment moderation systems. The RoBERTa model achieved 75.00% overall accuracy in classifying panic and anxiety-inducing comments, with 74.76% precision and 0.800 recall for positive cases. While the model performed well in identifying relevant comments, its accuracy in panic and informative categories requires improvement. This study demonstrates the potential of RoBERTa-based deep learning for classifying dental-related comments, providing clinical insights and identifying areas for refinement. Although the model shows promise in detecting anxiety-inducing content, further optimization is needed.",
@@ -15592,7 +15612,7 @@
    "open_access": true,
    "license": "CC BY",
    "cited_by": {
-    "openalex": 55,
+    "openalex": 56,
     "europe_pmc": 15
    },
    "abstract": "Background and objective: Dental panoramic radiographs are utilized in computer-aided image analysis, which detects abnormal tissue masses by analyzing the produced image capacity to recognize patterns of intensity fluctuations. This is done to reduce the need for invasive biopsies for arriving to a diagnosis. The aim of the current study was to examine and compare the accuracy of several texture analysis techniques, such as Grey Level Run Length Matrix (GLRLM), Grey Level Co-occurrence Matrix (GLCM), and wavelet analysis in recognizing dental cyst, tumor, and abscess lesions. Materials & methods: The current retrospective study retrieved a total of 172 dental panoramic radiographs with lesion including dental cysts, tumors, or abscess. Radiographs that failed to meet technical criteria for diagnostic quality (such as significant overlap of teeth, a diffuse image, or distortion) were excluded from the sample. The methodology adopted in the study comprised of five stages. At first, the radiographs are improved, and the area of interest was segmented manually. A variety of feature extraction techniques, such GLCM, GLRLM, and the wavelet analysis were used to gather information from the area of interest. Later, the lesions were classified as a cyst, tumor, abscess, or using a support vector machine (SVM) classifier. Eventually, the data was transferred into a Microsoft Excel spreadsheet and statistical package for social sciences (SPSS) (version 21) was used to conduct the statistical analysis. Initially descriptive statistics were computed. For inferential analysis, statistical significance was determined by a p value < 0.05. The sensitivity, specificity, and accuracy were used to find the significant difference between assessed and actual diagnosis. Results: The findings demonstrate that 98% accuracy was achieved using GLCM, 91% accuracy using Wavelet analysis & 95% accuracy using GLRLM in distinguishing between dental cyst, tumor, and abscess lesions. The area under curve (AUC) number indicates that GLCM achieves a high degree of accuracy. The results achieved excellent accuracy (98%) using GLCM. Conclusion: The GLCM features can be used for further research. After improving the performance and training, it can support routine histological diagnosis and can assist the clinicians in arriving at accurate and spontaneous treatment plans.",
@@ -17933,7 +17953,7 @@
    "open_access": true,
    "license": "CC BY 4.0",
    "cited_by": {
-    "openalex": 35,
+    "openalex": 36,
     "europe_pmc": null
    },
    "abstract": "Dental implants have become increasingly important in daily dental offices. The degree of pain and discomfort experienced during a surgical procedure varies from one patient to another. Using advanced machine learning algorithms to predict pain, the dentist and the patient would make more informed decisions about the treatment. This study aims at Predicting postoperative discomfort using an AI-based multi-linear regression model. The functional parametric association between the eight parameters (age, sex, and operating technique) and the patient’s postoperative pain was established following implant surgery. The output was normalized information regarding both incidence and severity of immediate discomfort post-implant surgery. To enhance the generalization ability of the multiple linear regression (MLR) model and avoid overfitting, 825 cases were provided as the training set, while 207 cases were given for data authentication. In addition, 45 samples were used as controls to determine the model’s prediction accuracy. Evaluation of the given model reveals a Root Mean Squared Error of 0.108477788. This prototype predicted AI model postoperative pain following implant surgery with 89.6 % accuracy. Finally, this AI model exhibited clinical viability and utility in predicting postoperative pain after surgery.",
