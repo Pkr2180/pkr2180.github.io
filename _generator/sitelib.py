@@ -203,6 +203,14 @@ def page(cfg, *, path, title, body, description="", head_extra="", jsonld=None,
     base = cfg["site_url"].rstrip("/")
     here = "/" + path.strip("/").split("/")[0] + "/" if path != "/" else "/"
     nav = "".join(f'<a href="{u}"{" aria-current=true" if u == here else ""}>{t}</a>' for u, t in NAV)
+    if path == "/":
+        website = {"@context": "https://schema.org", "@type": "WebSite",
+                   "@id": base + "/#website", "url": base + "/",
+                   "name": cfg["name"] + " — AI Researcher and Periodontist",
+                   "inLanguage": "en", "publisher": {"@id": base + "/#person"}}
+        jsonld = (jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else []) + [website]
+    robots = ("noindex, follow" if path == "/404.html" else
+              "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1")
     ld = ""
     if jsonld:
         ld = ('<script type="application/ld+json">'
@@ -213,6 +221,7 @@ def page(cfg, *, path, title, body, description="", head_extra="", jsonld=None,
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#08090a">
+<meta name="robots" content="{robots}">
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
 <link rel="canonical" href="{e(base + path)}">

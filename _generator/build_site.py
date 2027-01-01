@@ -762,7 +762,12 @@ def check(cfg, works, pages) -> int:
     blob = "\n".join(text.values())
     pub = {r["slug"]: text[OUT / "publications" / r["slug"] / "index.html"] for r in works}
     chk(blob.count("<script") == blob.count('<script type="application/ld+json">'), "no script is needed to read any page")
-    chk("noindex" not in blob, "no noindex directive")
+    chk(all("noindex" not in t for f, t in text.items() if f.name != "404.html"),
+        "all content pages remain indexable")
+    chk('content="noindex, follow"' in text[OUT / "404.html"], "error page is excluded from indexing")
+    chk(all('max-image-preview:large' in t for f, t in text.items()
+            if f.name != "404.html" and f.parent.name != "corrections"),
+        "large image previews are enabled on content pages")
     sq = re.sub(r"\s", "", blob).lower()
     chk(not any(x in sq for x in ("display:none", "visibility:hidden", "font-size:0", "text-indent:-")), "no hidden text")
     chk(not re.search(r"config/profile|content/summaries|contact_email|not written yet|Not linked here", blob),
