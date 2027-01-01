@@ -2689,8 +2689,20 @@ Page: https://pkr2180.github.io/publications/evaluation-of-anticardiolipin-antib
 
 ---
 
+PerioMV-Bench v1.0 for 3D periodontal bone-defect mapping
+Open research project by Pradeep Kumar Yadalam (research code)
+Question addressed: How does the number of simulated X-ray views affect bone-loss mapping?
+About: PerioMV-Bench contains 800 synthetic three-tooth segments. Each has five simulated intraoral radiographs, a reference bone-loss map, defect labels and a simulated six-site chart. The split includes 480 training cases, 80 validation cases and two test sets of 120 cases each. The same standard test cases appear under six additional imaging conditions.
+Result: On the standard simulated test set under the original imaging conditions, mean absolute error in the bone-loss map was 0.531 mm with one view, 0.444 mm with three and 0.308 mm with five. These averages cover three training seeds per model. The benchmark contains no patient data and cannot establish accuracy on clinical radiographs.
+Data: Synthetic images, labels and model weights (CC BY 4.0) at https://doi.org/10.5281/zenodo.25825347
+Keywords: PerioMV-Bench, multi-view reconstruction, synthetic radiographs, periodontal bone loss, computer vision, benchmark
+Code: https://github.com/Pkr2180/PerioMV-Bench
+Page: https://pkr2180.github.io/projects/PerioMV-Bench/
+
+---
+
 Furcation detection benchmark on panoramic radiographs
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: How well can AI detect furcation lesions on panoramic dental radiographs?
 About: A pre-registered benchmark of object detectors for furcation lesions. Near-duplicate images are kept in the same fold, so that test images do not leak into training. Code, fold assignment, per-image predictions and results are included.
 Result: On 1,628 images with 309 furcation boxes, average precision at 50% overlap was 0.220 for RT-DETR-L, 0.207 for YOLO11m, 0.160 for YOLOv8m and 0.100 for the proposed BiFurca-DINO. The proposed model failed all four pre-registered criteria, so its claim was withdrawn.
@@ -2702,7 +2714,7 @@ Page: https://pkr2180.github.io/projects/furcation-detection-benchmark/
 ---
 
 Bone-level measurement on periapical radiographs (DenPAR)
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: Do good segmentation scores mean that AI measures periodontal bone level correctly?
 About: Code and results for measuring crestal bone level on intraoral periapical radiographs with multi-task and single-task U-Net models. It looks at how many sites can be measured and how well boundaries are calibrated, not only at overlap scores.
 Result: Use the v3_rerun folder. The earlier analysis in this repository had a biased measurement procedure and should not be cited. No claim is made about periodontal diagnosis, staging or clinical use.
@@ -2714,7 +2726,7 @@ Page: https://pkr2180.github.io/projects/opengeotrust-periosam-denpar/
 ---
 
 GingTransNet: gingivitis grading from photographs
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: Can deep learning grade gingivitis from intraoral photographs?
 About: Code, saved predictions and audit notes comparing a hybrid transformer, a frozen DINOv2 probe and a fine-tuned ConvNeXt-Tiny for grading gingivitis tooth by tooth.
 Result: Over five seeds, tooth-level agreement (quadratic weighted kappa) was 0.577 for ConvNeXt-Tiny, 0.485 for the DINOv2 probe and 0.470 for the hybrid transformer. The standard network did best, so the new architecture is not credited with the result.
@@ -2726,7 +2738,7 @@ Page: https://pkr2180.github.io/projects/gingtransnet-results/
 ---
 
 Oral lesion detection from intraoral photographs
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: Can AI find oral cancer and precancer lesions in mouth photographs from a new clinic?
 About: A fine-tuned Swin-B model and five added lesion-finding layers, each tested under a protocol dated before its round, on biopsy-proven oral lesions. Patient photographs are not included.
 Result: The fine-tuned Swin-B flagged 83 of 100 whole photographs at an unseen clinic. None of the five added layers did significantly better, and scores on public data did not predict which model worked best at the clinic.
@@ -2738,7 +2750,7 @@ Page: https://pkr2180.github.io/projects/oral-lesion-swinb-layerwise/
 ---
 
 Virtual periodontal tissue: identifiability test
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: Can a virtual periodontal tissue explain why one site healed by repair instead of regeneration?
 About: A pre-registered simulation study. Three explanations for failed regeneration are planted in a virtual attachment apparatus, and a model must name the right one from a few interventions.
 Result: No. The model named the planted cause at 31.1% of sites, against a pre-registered target of 80%, and was confidently wrong at 26.7%. Its uncertainty intervals were well calibrated, covering 91.9% of held-out outcomes at a nominal 90%.
@@ -2750,7 +2762,7 @@ Page: https://pkr2180.github.io/projects/perio-virtual-cell/
 ---
 
 TopoEpi-ODE-X: histone-related gene programmes in periodontitis
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: Can gene expression tell diseased from healthy gum tissue across independent studies?
 About: A neural ODE and topology model for gingival gene expression, with patient-grouped cross-validation. External testing uses four further cohorts, after removing biopsies that two public datasets share.
 Result: In cross-validation the area under the curve was 0.925, against 0.923 for logistic regression. The difference was not significant, so the simple model performed as well.
@@ -2762,7 +2774,7 @@ Page: https://pkr2180.github.io/projects/topoepi-ode-x-v2/
 ---
 
 Host-drug link prediction in apical periodontitis
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: Can graph learning suggest links between drugs and host genes in apical periodontitis?
 About: Heterogeneous graph learning on a network of proteins, genes and drugs. The derived graph, the split files and the scripts behind every table are included.
 Result: The splits include genes held out completely and degree-matched negatives, so that others can test methods on the same task. Results are computational and have not been tested in the laboratory.
@@ -2774,7 +2786,7 @@ Page: https://pkr2180.github.io/projects/endoperio-hgt-link-prediction/
 ---
 
 CRISPR knockout library for cementum regeneration
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: Which genes could a CRISPR screen test to understand cementum regeneration?
 About: Design and genome-wide off-target check of a pooled CRISPR knockout library covering cementum-related genes and the human kinome.
 Result: The library has 9,631 oligonucleotides, with 8,127 targeting guides over 861 genes. The screen itself has not been run, so there are no hits or validated genes.
@@ -2786,7 +2798,7 @@ Page: https://pkr2180.github.io/projects/cementum-crispr-screen/
 ---
 
 Donor-grouped validation and missed positives in omics
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: Does splitting data by donor make omics models safe to compare?
 About: A simulation with known truth that tests how model evaluation behaves when some positive samples are wrongly labelled negative.
 Result: Grouping by donor removed over-optimism, but did not remove the errors in model ranking caused by missed positives.
@@ -2798,7 +2810,7 @@ Page: https://pkr2180.github.io/projects/donor-validation-missed-positives/
 ---
 
 Do drug-response model rankings hold across studies?
-Open research project by Pradeep Kumar Yadalam (code; accompanying manuscript not yet published)
+Open research project by Pradeep Kumar Yadalam (research code)
 Question addressed: Will the best drug-response model in one study also be best in another?
 About: A multi-cohort evaluation of whether the ranking of drug-response models carries over between public cell-line studies.
 Result: How the drug-response endpoint was defined shaped whether rankings carried over. How the data were held out did not.

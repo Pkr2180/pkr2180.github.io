@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-31",
- "count": 10,
+ "updated": "2027-01-01",
+ "count": 11,
  "projects": [
+  {
+   "title": "PerioMV-Bench v1.0 for 3D periodontal bone-defect mapping",
+   "question": "How does the number of simulated X-ray views affect bone-loss mapping?",
+   "about": "PerioMV-Bench contains 800 synthetic three-tooth segments. Each has five simulated intraoral radiographs, a reference bone-loss map, defect labels and a simulated six-site chart. The split includes 480 training cases, 80 validation cases and two test sets of 120 cases each. The same standard test cases appear under six additional imaging conditions.",
+   "result": "On the standard simulated test set under the original imaging conditions, mean absolute error in the bone-loss map was 0.531 mm with one view, 0.444 mm with three and 0.308 mm with five. These averages cover three training seeds per model. The benchmark contains no patient data and cannot establish accuracy on clinical radiographs.",
+   "data": "Synthetic images, labels and model weights (CC BY 4.0) at https://doi.org/10.5281/zenodo.25825347",
+   "language": "Python",
+   "keywords": [
+    "PerioMV-Bench",
+    "multi-view reconstruction",
+    "synthetic radiographs",
+    "periodontal bone loss",
+    "computer vision",
+    "benchmark"
+   ],
+   "dataset": {
+    "title": "PerioMV-Bench v1.0: a physics-simulated multi-angle intraoral radiograph benchmark for 3D periodontal bone-defect mapping",
+    "doi": "10.5281/zenodo.25825347",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "license": "MIT",
+   "doi": null,
+   "code_url": "https://github.com/Pkr2180/PerioMV-Bench",
+   "citation": "Yadalam PK. PerioMV-Bench v1.0: a physics-simulated multi-angle intraoral radiograph benchmark for 3D periodontal bone-defect mapping [dataset]. Zenodo, 2026. https://doi.org/10.5281/zenodo.25825347",
+   "page_url": "https://pkr2180.github.io/projects/PerioMV-Bench/"
+  },
   {
    "title": "Furcation detection benchmark on panoramic radiographs",
    "question": "How well can AI detect furcation lesions on panoramic dental radiographs?",

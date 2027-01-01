@@ -29,6 +29,7 @@ Publications: 260 (updated 2026-12-31)
 
 ## Open projects
 
+- [PerioMV-Bench v1.0 for 3D periodontal bone-defect mapping](https://pkr2180.github.io/projects/PerioMV-Bench/): How does the number of simulated X-ray views affect bone-loss mapping? Code: https://github.com/Pkr2180/PerioMV-Bench
 - [Furcation detection benchmark on panoramic radiographs](https://pkr2180.github.io/projects/furcation-detection-benchmark/): How well can AI detect furcation lesions on panoramic dental radiographs? Code: https://github.com/Pkr2180/furcation-detection-benchmark
 - [Bone-level measurement on periapical radiographs (DenPAR)](https://pkr2180.github.io/projects/opengeotrust-periosam-denpar/): Do good segmentation scores mean that AI measures periodontal bone level correctly? Code: https://github.com/Pkr2180/opengeotrust-periosam-denpar
 - [GingTransNet: gingivitis grading from photographs](https://pkr2180.github.io/projects/gingtransnet-results/): Can deep learning grade gingivitis from intraoral photographs? Code: https://github.com/Pkr2180/gingtransnet-results

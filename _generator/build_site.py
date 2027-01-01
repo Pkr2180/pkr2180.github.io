@@ -186,6 +186,8 @@ def build(cfg):
     gd = json.loads(GUIDES.read_text(encoding="utf-8"))
     projects, guides = pj["projects"], gd["guides"]
     for p in projects:
+        p.setdefault("updated", pj["updated"])
+        p.setdefault("year", p["updated"][:4])
         p["url"] = f"https://github.com/Pkr2180/{p['repo']}"
         p["paper"] = next((r for r in good if p.get("doi") and r["doi"] == p["doi"]), None)
     pages = []
@@ -206,7 +208,7 @@ def build(cfg):
     def out(path, title, body, desc, ld=None, head="", lastmod=asof, **social):
         write(OUT / path.strip("/") / "index.html",
               page(cfg, path=path, title=title, body="\n".join(body), description=desc,
-                   jsonld=ld, head_extra=head, asof=asof, **social))
+                   jsonld=ld, head_extra=head, asof=max(asof, lastmod), **social))
         pages.append((path, lastmod))
 
     # ------------------------------------------------------- one page per paper
@@ -379,8 +381,22 @@ def build(cfg):
     for p in projects:
         path = f"/projects/{p['repo']}/"
         who = " and co-authors" if p.get("coauthors") else ""
-        cite = (f"{cfg['name_initials_form']}{who}. {p['title']} [code]. GitHub; {pj['updated'][:4]}. "
+        cite = (f"{cfg['name_initials_form']}{who}. {p['title']} [code]. GitHub; {p['year']}. "
                 + (f"https://doi.org/{p['doi']}" if p.get("doi") else p["url"]))
+        ds = p.get("dataset")
+        dataset_ld = []
+        if ds:
+            link = "https://doi.org/" + ds["doi"]
+            cite = f"{cfg['name_initials_form']}. {ds['title']} [dataset]. Zenodo, {p['year']}. {link}"
+            dataset_ld.append({"@context": "https://schema.org", "@type": "Dataset", "name": ds["title"],
+                "description": p["about"] + " " + p["result"], "identifier": link, "url": link,
+                "creator": {"@type": "Person", "@id": base + "/#person", "name": cfg["name"]},
+                "license": ds["license_url"], "version": ds["version"], "isAccessibleForFree": True})
+            write(OUT / path.strip("/") / "citation.ris", "\n".join(["TY  - DATA", "AU  - Yadalam, Pradeep Kumar",
+                "TI  - " + ds["title"], "PY  - " + p["year"], "PB  - Zenodo", "DO  - " + ds["doi"], "UR  - " + link, "ER  - ", ""]))
+            write(OUT / path.strip("/") / "citation.bib", "@misc{YadalamPerioMV2026,\n" +
+                "  author = {Yadalam, Pradeep Kumar},\n  title = {{" + ds["title"] + "}},\n  publisher = {Zenodo},\n" +
+                "  year = {" + p["year"] + "},\n  doi = {" + ds["doi"] + "},\n  url = {" + link + "}\n}\n")
         p["cite"] = cite
         b = ['<p class="meta"><a href="/">Home</a> &rsaquo; <a href="/projects/">Projects</a></p>',
              f"<h1>{e(p['title'])}</h1>", f'<p class="lede">{e(p["question"])}</p>',
@@ -390,9 +406,11 @@ def build(cfg):
              f"<dt>Language</dt><dd>{e(p['language'])}</dd>",
              f"<dt>Licence</dt><dd>{e(p['license'])} (code)</dd>" if p["license"] else "",
              f'<dt>DOI</dt><dd><a href="https://doi.org/{p["doi"]}">https://doi.org/{p["doi"]}</a></dd>' if p.get("doi") else "",
-             "<dt>Status</dt><dd>Research code. The accompanying manuscript is not yet published.</dd>", "</dl>",
+             "<dt>Status</dt><dd>Published synthetic dataset and research code. For research and teaching only.</dd>" if ds else "<dt>Status</dt><dd>Research code.</dd>", "</dl>",
              "<h2>Keywords</h2><p>" + " ".join(f'<span class="tag">{e(k)}</span>' for k in p["keywords"]) + "</p>",
-             "<h2>Cite this project</h2>", f"<p>{e(cite)}</p>",
+             "<h2>Cite the dataset</h2>" if ds else "<h2>Cite this project</h2>", f"<p>{linked(cite)}</p>" if ds else f"<p>{e(cite)}</p>",
+             *([f'<p><a href="{path}citation.ris">Download RIS</a> · <a href="{path}citation.bib">Download BibTeX</a></p>',
+                f'<p><a href="{p["url"]}/blob/main/results/leaderboard.csv">Compare model scores</a> · <a href="{p["url"]}/blob/main/docs/GUIDE_FOR_DENTAL_RESEARCHERS.md">Guide for dental researchers</a></p>'] if ds else []),
              "<h2>Related guides</h2><ul>" + "".join(
                  f'<li><a href="/guides/{x}/">{e(gtitle[x])}</a></li>' for x in p["guides"]) + "</ul>"]
         if p["paper"]:
@@ -406,7 +424,7 @@ def build(cfg):
             "sameAs": f"https://doi.org/{p['doi']}" if p.get("doi") else None}.items() if v is not None},
             {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": i, "name": n, "item": base + u} for i, (n, u) in enumerate(
-                    (("Home", "/"), ("Projects", "/projects/"), (p["title"], path)), 1)]}], lastmod=pj["updated"])
+                    (("Home", "/"), ("Projects", "/projects/"), (p["title"], path)), 1)]}] + dataset_ld, lastmod=p["updated"])
     out("/projects/", f"Open research projects: dental AI and bioinformatics | {cfg['name']}",
         ["<h1>Projects</h1>", f'<p class="lede">{len(projects)} open projects in dental AI, imaging and bioinformatics, '
          "with code and results on GitHub.</p>", '<ul class="cards">', *map(project_item, projects), "</ul>"],
@@ -420,6 +438,9 @@ def build(cfg):
     routes = [
         ("ai-engineering", "For AI researchers and engineers", "Machine learning benchmarks and open code",
          "Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.", [
+          ("How much do additional viewing angles help?",
+           "PerioMV-Bench lets engineers compare one, three and five views of the same simulated anatomy. Check map error separately from the proportion of defects at least 3 mm deep that the model scores below 3 mm.",
+           [], ["PerioMV-Bench"]),
           ("Do model rankings transfer across datasets?",
            "In drug-response prediction, the definition of response affected how rankings transferred across studies. A separate project tests how missed labels affect rankings even when data are split by donor.",
            [], ["drug-response-rank-transfer", "donor-validation-missed-positives"]),
@@ -437,6 +458,9 @@ def build(cfg):
           ("What can a model detect in an image?",
            "These studies examine pneumothorax on chest X-rays and signs of anaemia in photographs of the gums. Check how the diagnosis was confirmed and whether the investigators tested images from another hospital.",
            ["prediction-and-detection-of-pneumothorax-on-x-rays-using-neural-network", "artificial-intelligence-ai-based-detection-of-anaemia-using-the-clinical"], []),
+          ("Can simulated X-rays show how well a model works in a clinic?",
+           "Simulation gives researchers a known defect depth for each case. A comparison with real patient images is still needed to judge clinical accuracy.",
+           [], ["PerioMV-Bench"]),
           ("Which outcomes matter to patients?",
            "Predicting kidney stones from clinical records and estimating quality of life after oral cancer treatment are different tasks. Look for when each predictor was measured and how the researchers defined the outcome.",
            ["neural-network-prediction-of-kidney-stones-using-clinical-data", "light-gradient-boosting-based-prediction-of-quality-of-life-among-oral-cancer"], []),
@@ -502,7 +526,7 @@ def build(cfg):
                  {"@type": "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/"}
                  for r in g["papers"]] + [{"@type": "SoftwareSourceCode", "name": p["title"],
                                            "url": f"{base}/projects/{p['repo']}/"} for p in mine]},
-            lastmod=max([gd["updated"]] + [r["updated"] for r in g["papers"]]))
+            lastmod=max([gd["updated"]] + [p["updated"] for p in mine] + [r["updated"] for r in g["papers"]]))
     out("/guides/", f"AI research and dentistry guides | {cfg['name']}", ["<h1>Guides</h1>", route_cards,
         '<p class="lede">Papers and open projects grouped by subject.</p>', '<ul class="cards">', *(
             f'<li><a href="/guides/{g["slug"]}/">{e(g["title"])}</a><br><span class="meta">{e(g["question"])}</span></li>'
@@ -562,7 +586,7 @@ def build(cfg):
 @media(min-width:44.01rem){.hero h1{font-size:min(5vw,2.75rem)}.hero .degrees::before{content:","}}
 @media(max-width:44rem){.hero .degrees{display:block;margin-top:.38rem;font-size:1.05rem}}
 </style>""" + (f'<meta name="google-site-verification" content="{e(cfg["google_site_verification"])}">\n'
-        if cfg.get("google_site_verification") else ""), lastmod=max(asof, gd["updated"]))
+        if cfg.get("google_site_verification") else ""), lastmod=max(asof, gd["updated"], pj["updated"]))
 
     # ------------------------------------------------------------------- about
     out("/about/", f"About | {profile_name}", [
@@ -634,6 +658,7 @@ def build(cfg):
             w.writerow(["; ".join(a[c]) if isinstance(a[c], list) else a[c] for c in cols])
     write(OUT / "api/projects.json", dump({"updated": pj["updated"], "count": len(projects), "projects": [
         {**{k: p[k] for k in ("title", "question", "about", "result", "data", "language", "keywords")},
+         **({"dataset": p["dataset"]} if "dataset" in p else {}),
          "license": p["license"] or None, "doi": p.get("doi"), "code_url": p["url"], "citation": p["cite"],
          "page_url": f"{base}/projects/{p['repo']}/"} for p in projects]}))
     write(OUT / "api/keywords.json", dump({k: [r["doi"] or r["title"] for r in kw[k]] for k in sorted(kw)}))
@@ -658,7 +683,7 @@ def build(cfg):
             L.append("Abstract: " + r["abstract"])
         return "\n".join(L + [f"Page: {base}/publications/{r['slug']}/"])
     proj_text = lambda p: "\n".join([
-        p["title"], f"Open research project by {cfg['name']} (code; accompanying manuscript not yet published)",
+        p["title"], f"Open research project by {cfg['name']} (research code)",
         f"Question addressed: {p['question']}", f"About: {p['about']}", f"Result: {p['result']}", f"Data: {p['data']}",
         "Keywords: " + ", ".join(p["keywords"]), f"Code: {p['url']}", f"Page: {base}/projects/{p['repo']}/"])
     write(OUT / "api/rag.jsonl", "\n".join(json.dumps(
@@ -668,7 +693,8 @@ def build(cfg):
             "url": f"{base}/publications/{r['slug']}/", "citation": citation_text(r)}},
         ensure_ascii=False) for r in works) + "\n" + "\n".join(json.dumps(
         {"id": p["url"], "text": proj_text(p), "metadata": {
-            "title": p["title"], "year": pj["updated"][:4], "journal": None, "doi": p.get("doi"), "retracted": False,
+            **({"dataset": p["dataset"]} if "dataset" in p else {}),
+            "title": p["title"], "year": p["year"], "journal": None, "doi": p.get("doi"), "retracted": False,
             "license": p["license"] or None, "url": f"{base}/projects/{p['repo']}/", "citation": p["cite"]}},
         ensure_ascii=False) for p in projects) + "\n")
     head = [f"# {profile_name}", "", f"> {cfg['bio_full']}", "",
