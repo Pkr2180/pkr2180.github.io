@@ -5,15 +5,15 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 260 (updated 2026-12-31)
+Publications: 261 (updated 2027-01-01)
 
-Machine learning prediction of drug–gene interactions of HMG-CoA reductase in periodontitis with cardiovascular disease
-Authors: Amit Pawar, Pradeep Kumar Yadalam, Maria Maddalena Marrapodi, Marco Cicciù, Giuseppe Minervini
-Published: Dental and Medical Problems 2026 (Journal article)
-DOI: https://doi.org/10.17219/dmp/189548
-Keywords: drug-gene interactions, HMG-CoA reductase, periodontitis, cardiovascular disease, drug-protein interactions, mechanism of action prediction, naive Bayes, AdaBoost, drug repurposing, personalized medicine
-Abstract: Background . Advanced periodontitis can cause tooth loss if left untreated. Periodontitis may increase the risk of cardiovascular disease (CVD), according to recent studies. An organism’s drug–gene interactions (DGIs) are represented by a complex DGI network. It sheds light on the effects, side effects and mechanisms of drugs. Understanding these interactions is important for therapeutic optimization, personalized medicine and drug discovery. Objectives. The aim of the present study was to use machine learning to predict drug–protein interactions (DPIs) involving 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase in the context of periodontitis associated with CVD. Material and methods. Following data annotation and outlier elimination, a mechanism of action (MOA) analysis was performed on DGIs involving HMG-CoA reductase, using data from the Probes & Drugs database. Data collection focused on ensuring relevance, accuracy and completeness. The data were meticulously cleaned, with outliers eliminated to ensure their suitability for machine learning. The model was trained using computationally demanding algorithms, such as Naive Bayes and AdaBoost, which required appropriate hyperparameter selection. The MOA prediction models were evaluated using receiver operating characteristic (ROC) curves and the area under the curve (AUC). Results . The machine learning results showed an AUC and class accuracy of respectively 0. 812 and 0. 947 for Naive Bayes, and 1. 000 and 1. 000 for AdaBoost , with F1-scores, precision and recall values close to 1. These results demonstrate the high predictive performance of Naive Bayes and AdaBoost, which could be further improved in future studies. The performance metrics of t he models are presented in the enclosed table. Conclusions. These predictions may help identify potential drug targets and improve our understanding of the pharmacological processes involved in periodontal disease (PD) associated with CVD.
-Page: https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/
+PerioMV-Bench v1.0: a physics-simulated multi-angle intraoral radiograph benchmark for 3D periodontal bone-defect mapping
+Authors: Pradeep Kumar Yadalam
+Published: Zenodo (CERN European Organization for Nuclear Research) 2026 (Journal article)
+DOI: https://doi.org/10.5281/zenodo.25825346
+Keywords: periodontal bone loss, intraoral radiography, synthetic benchmark, physics simulation, intrabony defects, dental image analysis, deep learning
+Abstract: Fully synthetic benchmark of 800 three-tooth segments, each with five simulated intraoral radiographs, an exact bone-loss map, intrabony defect labels and a simulated six-site chart. The standard test patients are re-imaged under six acquisition shifts. Includes the generator, official scorer, reference models and the weights of 69 trained models, and a guide for dental researchers. Contains no patient data. Not for diagnosis; scores do not establish clinical accuracy.
+Page: https://pkr2180.github.io/publications/periomv-bench-v1-0-a-physics-simulated-multi-angle-intraoral-radiograph/
 
 ---
 
@@ -64,6 +64,17 @@ Published: Zenodo (CERN European Organization for Nuclear Research) 2026 (Softwa
 DOI: https://doi.org/10.5281/zenodo.24099877
 Keywords: optimism bias, model evaluation, ranking errors, omics, cross-validation
 Page: https://pkr2180.github.io/publications/donor-grouped-validation-removes-optimism-but-not-the-ranking-errors-caused-by/
+
+---
+
+Machine learning prediction of drug-gene interactions of HMG-CoA reductase in periodontitis with cardiovascular disease
+Authors: Amit Pawar, Pradeep Kumar Yadalam, Maria Maddalena Marrapodi, Marco Cicciù, Giuseppe Minervini
+Published: Dental and medical problems 2026 (Journal article)
+DOI: https://doi.org/10.17219/dmp/189548
+PubMed: 43261629
+Keywords: Cardiovascular disease, periodontal disease, Machine Learning, Dental, Drug–gene Interaction, drug-gene interactions, HMG-CoA reductase, periodontitis, cardiovascular disease, drug-protein interactions, mechanism of action prediction, naive Bayes, AdaBoost, drug repurposing, personalized medicine, Humans, Periodontitis, Cardiovascular Diseases, Hydroxymethylglutaryl CoA Reductases, Hydroxymethylglutaryl-CoA Reductase Inhibitors, Bayes Theorem, Predictive Learning Models, Classification Algorithms, Prediction Algorithms
+Abstract: Background: Advanced periodontitis can cause tooth loss if left untreated. Periodontitis may increase the risk of cardiovascular disease (CVD), according to recent studies. An organism's drug-gene interactions (DGIs) are represented by a complex DGI network. It sheds light on the effects, side effects and mechanisms of drugs. Understanding these interactions is important for therapeutic optimization, personalized medicine and drug discovery. Objectives: The aim of the present study was to use machine learning to predict drug-protein interactions (DPIs) involving 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase in the context of periodontitis associated with CVD. Material and methods: Following data annotation and outlier elimination, a mechanism of action (MOA) analysis was performed on DGIs involving HMG-CoA reductase, using data from the Probes & Drugs database. Data collection focused on ensuring relevance, accuracy and completeness. The data were meticulously cleaned, with outliers eliminated to ensure their suitability for machine learning. The model was trained using computationally demanding algorithms, such as Naive Bayes and AdaBoost, which required appropriate hyperparameter selection. The MOA prediction models were evaluated using receiver operating characteristic (ROC) curves and the area under the curve (AUC). Results: The machine learning results showed an AUC and class accuracy of respectively 0.812 and 0.947 for Naive Bayes, and 1.000 and 1.000 for AdaBoost, with F1-scores, precision and recall values close to 1. These results demonstrate the high predictive performance of Naive Bayes and AdaBoost, which could be further improved in future studies. The performance metrics of the models are presented in the enclosed table. Conclusions: These predictions may help identify potential drug targets and improve our understanding of the pharmacological processes involved in periodontal disease (PD) associated with CVD.
+Page: https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/
 
 ---
 

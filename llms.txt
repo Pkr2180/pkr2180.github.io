@@ -5,7 +5,7 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 260 (updated 2026-12-31)
+Publications: 261 (updated 2027-01-01)
 
 ## Research by audience
 
@@ -66,10 +66,11 @@ Publications: 260 (updated 2026-12-31)
 
 ## Latest publications
 
-- [Machine learning prediction of drug–gene interactions of HMG-CoA reductase in periodontitis with cardiovascular disease](https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/): Dental and Medical Problems 2026
+- [PerioMV-Bench v1.0: a physics-simulated multi-angle intraoral radiograph benchmark for 3D periodontal bone-defect mapping](https://pkr2180.github.io/publications/periomv-bench-v1-0-a-physics-simulated-multi-angle-intraoral-radiograph/): Zenodo (CERN European Organization for Nuclear Research) 2026
 - [Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis](https://pkr2180.github.io/publications/spatial-transcriptomic-analysis-identifying-immune-stromal-niches-associated/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
 - [Diagnostic accuracy and clinical readiness of deep learning for periodontal bone-loss detection and staging on two-dimensional dental radiographs: A systematic review and meta-analysis](https://pkr2180.github.io/publications/diagnostic-accuracy-and-clinical-readiness-of-deep-learning-for-periodontal/): Journal of clinical and experimental dentistry 2026
 - [PerioFM-Calib: A multi-task deep learning framework for high-sensitivity detection of severe radiographic bone loss on periapical radiographs with preliminary uncertainty assessment](https://pkr2180.github.io/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/): Journal of clinical and experimental dentistry 2026
+- [Machine learning prediction of drug-gene interactions of HMG-CoA reductase in periodontitis with cardiovascular disease](https://pkr2180.github.io/publications/machine-learning-prediction-of-drug-gene-interactions-of-hmg-coa-reductase-in/): Dental and medical problems 2026
 - [Reinforcement learning–coupled neural ode modelling reveals ferroptotic resolution failure as a shared dynamical axis linking periodontitis and coronary atherogenesis](https://pkr2180.github.io/publications/reinforcement-learning-coupled-neural-ode-modelling-reveals-ferroptotic/): Scientific Reports 2026
 - [AI-based prediction and classification of root caries using radiographic images](https://pkr2180.github.io/publications/ai-based-prediction-and-classification-of-root-caries-using-radiographic-images/): Minerva Dental and Oral Science 2026
 - [PerioTwin-DeltaCRED: a validation-aware physiological digital twin for longitudinal periodontal treatment response prediction](https://pkr2180.github.io/publications/periotwin-deltacred-a-validation-aware-physiological-digital-twin-for/): Frontiers in physiology 2026
@@ -85,7 +86,6 @@ Publications: 260 (updated 2026-12-31)
 - [Graph attention network-based prediction of oral multi-drug resistance efflux protein sequence](https://pkr2180.github.io/publications/graph-attention-network-based-prediction-of-oral-multi-drug-resistance-efflux/): Minerva dental and oral science 2026
 - [Agent-based Multimodal Periodontal Disease Simulator: An In-silico Study of Bone Loss Dynamics](https://pkr2180.github.io/publications/agent-based-multimodal-periodontal-disease-simulator-an-in-silico-study-of-bone/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
 - [Explainable Artificial Intelligence-based Graph Variational Autoencoders for Drug–Gene Association in the Wnt Pathway Related to Bone Formation](https://pkr2180.github.io/publications/explainable-artificial-intelligence-based-graph-variational-autoencoders-for/): Journal of Interdisciplinary Dentistry 2026
-- [Comparing polynomial regression and exponential growth model in predicting recession gain based on clinical gingival recession](https://pkr2180.github.io/publications/comparing-polynomial-regression-and-exponential-growth-model-in-predicting/): Minerva Dental and Oral Science 2026
 
 ## Most cited
 
@@ -112,14 +112,14 @@ Publications: 260 (updated 2026-12-31)
 
 - [Periodontitis](https://pkr2180.github.io/topics/periodontitis/): 74 publications
 - [Machine learning](https://pkr2180.github.io/topics/machine-learning/): 38 publications
-- [Periodontal disease](https://pkr2180.github.io/topics/periodontal-disease/): 37 publications
+- [Periodontal disease](https://pkr2180.github.io/topics/periodontal-disease/): 38 publications
 - [Artificial intelligence](https://pkr2180.github.io/topics/artificial-intelligence/): 30 publications
 - [Oral cancers](https://pkr2180.github.io/topics/oral-cancers/): 26 publications
 - [Hub genes](https://pkr2180.github.io/topics/hub-genes/): 24 publications
 - [Neural networks](https://pkr2180.github.io/topics/neural-networks/): 21 publications
 - [Molecular docking](https://pkr2180.github.io/topics/molecular-docking/): 20 publications
+- [Deep learning](https://pkr2180.github.io/topics/deep-learning/): 18 publications
 - [Naive bayes](https://pkr2180.github.io/topics/naive-bayes/): 18 publications
-- [Deep learning](https://pkr2180.github.io/topics/deep-learning/): 17 publications
 - [Logistic regression](https://pkr2180.github.io/topics/logistic-regression/): 17 publications
 - [Autoencoders](https://pkr2180.github.io/topics/autoencoders/): 16 publications
 - [Clinical attachment level](https://pkr2180.github.io/topics/clinical-attachment-level/): 15 publications
@@ -200,6 +200,7 @@ Publications: 260 (updated 2026-12-31)
 - [LightGBM](https://pkr2180.github.io/topics/lightgbm/): 4 publications
 - [NF-κB signaling](https://pkr2180.github.io/topics/nf-b-signaling/): 4 publications
 - [Non-surgical periodontal therapy](https://pkr2180.github.io/topics/non-surgical-periodontal-therapy/): 4 publications
+- [Periodontal bone loss](https://pkr2180.github.io/topics/periodontal-bone-loss/): 4 publications
 - [Periodontal ligament](https://pkr2180.github.io/topics/periodontal-ligament/): 4 publications
 - [Personalized medicine](https://pkr2180.github.io/topics/personalized-medicine/): 4 publications
 - [Plaque index](https://pkr2180.github.io/topics/plaque-index/): 4 publications
@@ -216,6 +217,7 @@ Publications: 260 (updated 2026-12-31)
 - [Anti-inflammatory agents](https://pkr2180.github.io/topics/anti-inflammatory-agents/): 3 publications
 - [Antibacterial activity](https://pkr2180.github.io/topics/antibacterial-activity/): 3 publications
 - [B-cell epitopes](https://pkr2180.github.io/topics/b-cell-epitopes/): 3 publications
+- [Bayes theorem](https://pkr2180.github.io/topics/bayes-theorem/): 3 publications
 - [BERT](https://pkr2180.github.io/topics/bert/): 3 publications
 - [Bone loss](https://pkr2180.github.io/topics/bone-loss/): 3 publications
 - [Cardiovascular diseases](https://pkr2180.github.io/topics/cardiovascular-diseases/): 3 publications
@@ -244,7 +246,6 @@ Publications: 260 (updated 2026-12-31)
 - [Osteogenic differentiation](https://pkr2180.github.io/topics/osteogenic-differentiation/): 3 publications
 - [Oxidative stress](https://pkr2180.github.io/topics/oxidative-stress/): 3 publications
 - [Periodontal biomarkers](https://pkr2180.github.io/topics/periodontal-biomarkers/): 3 publications
-- [Periodontal bone loss](https://pkr2180.github.io/topics/periodontal-bone-loss/): 3 publications
 - [Periodontal diagnosis](https://pkr2180.github.io/topics/periodontal-diagnosis/): 3 publications
 - [Periodontal disease progression](https://pkr2180.github.io/topics/periodontal-disease-progression/): 3 publications
 - [Periodontal ligament stem cells](https://pkr2180.github.io/topics/periodontal-ligament-stem-cells/): 3 publications
