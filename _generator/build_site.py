@@ -643,9 +643,17 @@ def build(cfg):
         "<h1>Contact</h1>", f"<p><strong>{e(profile_name)}</strong><br>{e(cfg['affiliation'])}</p>",
         f'<p>Email: <a href="mailto:{e(mail)}">{e(mail)}</a></p>' if mail else
         f'<p>Researcher profile: <a href="https://orcid.org/{cfg["orcid"]}">orcid.org/{cfg["orcid"]}</a></p>',
-        "<h2>Collaboration interests</h2><ul><li>Prediction of periodontal treatment outcomes</li>"
-        "<li>Validation of dental AI models</li><li>Open datasets and reproducible methods in periodontics</li></ul>"],
-        f"Contact {cfg['name']}, {cfg['affiliation']}.")
+        "<h2>Research collaboration enquiries</h2><p>Researchers, engineers and medical professionals can use the email above to discuss:</p>"
+        "<ul><li>Machine learning benchmarks, external validation and reproducible AI</li>"
+        "<li>Computer vision for medical and dental imaging</li><li>Graph learning and bioinformatics</li>"
+        "<li>Language-model evaluation and evidence-based clinical AI</li>"
+        "<li>Prediction of periodontal treatment outcomes and open research datasets</li></ul>"
+        "<p>Please include your research question, available data, proposed role and relevant paper or code link. "
+        "Do not send identifiable patient records by email.</p>"
+        '<h2>Dental appointments in Chennai</h2><p>For clinical care and appointments, visit '
+        '<a href="https://aathityadental.netlify.app/">Aathitya Dental Clinic in T. Nagar, Chennai</a>. '
+        'The clinic website lists treatments, contact details and opening hours.</p>'],
+        f"Contact {cfg['name']} about AI research, medical imaging, graph learning and clinical prediction. Find Aathitya Dental Clinic appointments in Chennai.")
 
     # ------------------------------------------------------------- bulk files
     api = [{
