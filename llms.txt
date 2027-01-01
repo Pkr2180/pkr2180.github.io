@@ -9,8 +9,8 @@ Publications: 261 (updated 2027-01-01)
 
 ## Research by audience
 
-- [For AI researchers and engineers — Machine learning benchmarks and open code](https://pkr2180.github.io/guides/ai-engineering/): Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.
-- [For medical professionals — Clinical AI in medicine and dentistry](https://pkr2180.github.io/guides/clinical-ai/): Explore studies of chest X-rays, kidney stones, oral cancer and periodontal treatment. Each section highlights a question to ask when judging the evidence.
+- [For AI researchers and engineers — Machine learning benchmarks and open code](https://pkr2180.github.io/guides/ai-engineering/): Explore machine learning benchmarks, computer vision, graph neural networks and external validation, with related concepts in trustworthy AI and reproducible research.
+- [For medical professionals — Clinical AI in medicine and dentistry](https://pkr2180.github.io/guides/clinical-ai/): Explore clinical prediction, medical imaging AI and decision support, with questions about calibration, explainability and generalization to new patients.
 
 ## Full catalogue
 

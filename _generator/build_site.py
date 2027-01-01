@@ -437,7 +437,7 @@ def build(cfg):
     # Curated routes use the same publication and project records as the catalogue.
     routes = [
         ("ai-engineering", "For AI researchers and engineers", "Machine learning benchmarks and open code",
-         "Compare graph models, test computer vision on new images and examine how dataset choices affect model rankings.", [
+         "Explore machine learning benchmarks, computer vision, graph neural networks and external validation, with related concepts in trustworthy AI and reproducible research.", [
           ("How much do additional viewing angles help?",
            "PerioMV-Bench lets engineers compare one, three and five views of the same simulated anatomy. Check map error separately from the proportion of defects at least 3 mm deep that the model scores below 3 mm.",
            [], ["PerioMV-Bench"]),
@@ -454,7 +454,7 @@ def build(cfg):
            "The host–drug project holds out entire genes and includes degree-matched negative examples. The accompanying papers explore GraphSAGE, graph attention and graph autoencoders.",
            ["comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the", "variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated"], ["endoperio-hgt-link-prediction"])]),
         ("clinical-ai", "For medical professionals", "Clinical AI in medicine and dentistry",
-         "Explore studies of chest X-rays, kidney stones, oral cancer and periodontal treatment. Each section highlights a question to ask when judging the evidence.", [
+         "Explore clinical prediction, medical imaging AI and decision support, with questions about calibration, explainability and generalization to new patients.", [
           ("What can a model detect in an image?",
            "These studies examine pneumothorax on chest X-rays and signs of anaemia in photographs of the gums. Check how the diagnosis was confirmed and whether the investigators tested images from another hospital.",
            ["prediction-and-detection-of-pneumothorax-on-x-rays-using-neural-network", "artificial-intelligence-ai-based-detection-of-anaemia-using-the-clinical"], []),
@@ -492,6 +492,23 @@ def build(cfg):
                 b.append(item(r, True)[:-5] + f'<br>Export citation · <a href="{url}citation.ris">RIS</a> · <a href="{url}citation.bib">BibTeX</a></li>')
                 parts.append({"@type": "ScholarlyArticle", "name": r["title"], "url": base + url})
             b.append("</ul>")
+        adjacent = {
+            "ai-engineering": [
+                ("Trustworthy AI: robustness and distribution shift", "Distribution shift describes differences between development data and the setting where a model is used. Robustness asks how stable predictions remain when inputs or conditions change. External validation, subgroup analysis and error analysis help researchers investigate these questions. Use the linked benchmarks above to examine their specific validation designs."),
+                ("Foundation models, transfer learning and self-supervised learning", "Transfer learning reuses representations learned on another task or dataset. Self-supervised learning learns from structure in data without requiring a manual label for every example. Foundation models can provide reusable representations, but their performance on a narrow medical task still needs to be measured. These are related methodological concepts, not claims that every linked project implements them."),
+                ("Multimodal AI and vision-language models", "Multimodal learning combines information such as images, clinical measurements and text. Vision-language models connect image and language representations. A useful benchmark asks whether combining inputs improves performance over each input alone, and whether the comparison uses the same patients and data splits."),
+                ("Retrieval-augmented generation and LLM evaluation", "Retrieval-augmented generation (RAG) supplies retrieved material to a language model. Evaluation should examine retrieval relevance, source attribution and whether answers are supported by the retrieved evidence. A fluent answer is not itself a demonstration of factual accuracy. The site's publication records and citation exports provide routes to the underlying research; this guide does not claim a deployed clinical RAG system."),
+                ("Reproducible machine learning and MLOps", "Reproducibility depends on identifiable datasets, preprocessing, software versions, training settings and evaluation splits. MLOps extends attention to deployment, monitoring and version management. Dataset documentation, data provenance and leakage checks make benchmark comparisons easier to interpret. An open repository alone does not establish clinical readiness.")],
+            "clinical-ai": [
+                ("Clinical prediction models and risk stratification", "Risk stratification groups patients according to a defined outcome and time horizon. A model's predictors should be available at the time its prediction would be used. Look for clear outcome definitions, patient-level validation and comparisons with simpler clinical baselines."),
+                ("Calibration, uncertainty and clinical utility", "Discrimination describes how well a model separates outcomes; calibration asks whether predicted probabilities agree with observed frequencies. Uncertainty concerns how much confidence to place in an estimate. Clinical utility asks whether using the model improves decisions under the relevant benefits and harms. These are different questions, so one accuracy score cannot answer them all."),
+                ("Explainable AI and causal inference", "Explainable AI methods describe aspects of model behaviour. An explanation of a prediction does not establish that changing a predictor will change a patient's outcome. Causal inference addresses intervention questions and depends on the study design and its assumptions."),
+                ("Electronic health records and longitudinal prediction", "Longitudinal models use information collected over time. For periodontal clinical data, relevant measurements include probing pocket depth (PPD), clinical attachment level (CAL), bleeding on probing (BOP) and tooth loss. Missing visits, repeated measurements and treatment timing affect how a prediction study should be designed."),
+                ("Federated learning, privacy and model transportability", "Federated learning coordinates model training across sites while keeping training records at those sites. It does not by itself guarantee privacy or clinical performance. Transportability concerns performance in a different population or care setting. These are related research directions for readers, rather than claims of completed federated clinical deployments by the author.")]
+        }
+        b.append('<h2>Related concepts and research directions</h2><p>This section explains adjacent methods for readers exploring the field. Completed studies and their evidence are identified separately in the linked work above.</p>')
+        for heading, explanation in adjacent[slug]:
+            b.append(f'<h3>{e(heading)}</h3><p>{e(explanation)}</p>')
         b.append('<p><a href="/guides/ai-research/">Browse AI research in medicine and bioinformatics</a></p>')
         out(path, f"{title} | {cfg['name']}", b, desc,
             {"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
