@@ -1,5 +1,5 @@
 {
- "collected": "2027-01-01",
+ "collected": "2027-01-02",
  "works": [
   {
    "doi": "10.5281/zenodo.25825346",
@@ -15859,7 +15859,7 @@
    "abstract_ok": true,
    "in_pmc": true,
    "cited_openalex": 23,
-   "cited_epmc": 8,
+   "cited_epmc": 12,
    "full_text_urls": [
     {
      "url": "https://doi.org/10.3390/microorganisms11082060",
