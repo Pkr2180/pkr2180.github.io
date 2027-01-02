@@ -5,7 +5,7 @@
 ORCID: https://orcid.org/0000-0002-6653-4123
 Email: pradeepkumar.sdc@saveetha.com
 Affiliation: Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India
-Publications: 261 (updated 2027-01-01)
+Catalogue records: 261 (updated 2027-01-01)
 
 ## Research by audience
 
@@ -66,7 +66,6 @@ Publications: 261 (updated 2027-01-01)
 
 ## Latest publications
 
-- [PerioMV-Bench v1.0: a physics-simulated multi-angle intraoral radiograph benchmark for 3D periodontal bone-defect mapping](https://pkr2180.github.io/publications/periomv-bench-v1-0-a-physics-simulated-multi-angle-intraoral-radiograph/): Zenodo (CERN European Organization for Nuclear Research) 2026
 - [Spatial Transcriptomic Analysis Identifying Immune Stromal Niches Associated with Inflammatory and Fibrotic Signatures in Periodontitis: A Single-sample Proof-ofConcept Exploratory Analysis](https://pkr2180.github.io/publications/spatial-transcriptomic-analysis-identifying-immune-stromal-niches-associated/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
 - [Diagnostic accuracy and clinical readiness of deep learning for periodontal bone-loss detection and staging on two-dimensional dental radiographs: A systematic review and meta-analysis](https://pkr2180.github.io/publications/diagnostic-accuracy-and-clinical-readiness-of-deep-learning-for-periodontal/): Journal of clinical and experimental dentistry 2026
 - [PerioFM-Calib: A multi-task deep learning framework for high-sensitivity detection of severe radiographic bone loss on periapical radiographs with preliminary uncertainty assessment](https://pkr2180.github.io/publications/periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity/): Journal of clinical and experimental dentistry 2026
@@ -86,6 +85,7 @@ Publications: 261 (updated 2027-01-01)
 - [Graph attention network-based prediction of oral multi-drug resistance efflux protein sequence](https://pkr2180.github.io/publications/graph-attention-network-based-prediction-of-oral-multi-drug-resistance-efflux/): Minerva dental and oral science 2026
 - [Agent-based Multimodal Periodontal Disease Simulator: An In-silico Study of Bone Loss Dynamics](https://pkr2180.github.io/publications/agent-based-multimodal-periodontal-disease-simulator-an-in-silico-study-of-bone/): JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH 2026
 - [Explainable Artificial Intelligence-based Graph Variational Autoencoders for Drug–Gene Association in the Wnt Pathway Related to Bone Formation](https://pkr2180.github.io/publications/explainable-artificial-intelligence-based-graph-variational-autoencoders-for/): Journal of Interdisciplinary Dentistry 2026
+- [Comparing polynomial regression and exponential growth model in predicting recession gain based on clinical gingival recession](https://pkr2180.github.io/publications/comparing-polynomial-regression-and-exponential-growth-model-in-predicting/): Minerva Dental and Oral Science 2026
 
 ## Most cited
 

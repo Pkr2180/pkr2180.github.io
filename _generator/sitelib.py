@@ -253,7 +253,7 @@ def scholar_tags(cfg, r: dict, show_abstract: bool) -> str:
     t = [f'<meta name="citation_title" content="{e(r["title"])}">']
     for a in r["authors"]:
         t.append(f'<meta name="citation_author" content="{e(a)}">')
-    if r["journal"]:
+    if r["journal"] and r["kind"] != "Dataset":
         t.append(f'<meta name="citation_journal_title" content="{e(r["journal"])}">')
     if r["journal_iso"]:
         t.append(f'<meta name="citation_journal_abbrev" content="{e(r["journal_iso"])}">')
@@ -292,20 +292,20 @@ def bibtex(r: dict) -> str:
     first = (r["authors"][0].split()[-1] if r["authors"] else "anon").lower()
     key = re.sub(r"[^a-z0-9]", "", first) + (r["year"] or "")
     authors = " and ".join(r["authors"]) or r["author_string"]
-    fields = [("author", authors), ("title", r["title"]), ("journal", r["journal"]),
+    fields = [("author", authors), ("title", r["title"]), ("publisher" if r["kind"] == "Dataset" else "journal", r["journal"]),
               ("year", r["year"]), ("volume", r["volume"]), ("number", r["issue"]),
               ("pages", r["pages"]), ("doi", r["doi"]),
               ("pmid", r["pmid"] or ""), ("issn", r["issn"])]
     body = "".join(f"  {k} = {{{v}}},\n" for k, v in fields if v)
-    return "@article{" + key + "_" + (str(r["pmid"]) or r["slug"][:12]) + ",\n" + body + "}\n"
+    return ("@misc{" if r["kind"] == "Dataset" else "@article{") + key + "_" + (str(r["pmid"]) or r["slug"][:12]) + ",\n" + body + "}\n"
 
 
 def ris(r: dict) -> str:
-    L = ["TY  - JOUR"]
+    L = ["TY  - DATA" if r["kind"] == "Dataset" else "TY  - JOUR"]
     L += [f"AU  - {a}" for a in r["authors"]]
     L.append(f"TI  - {r['title']}")
     if r["journal"]:
-        L.append(f"JO  - {r['journal']}")
+        L.append(("PB" if r["kind"] == "Dataset" else "JO") + "  - " + r["journal"])
     for tag, val in (("PY", r["year"]), ("VL", r["volume"]), ("IS", r["issue"]),
                      ("SP", r["pages"]), ("SN", r["issn"]), ("DO", r["doi"])):
         if val:

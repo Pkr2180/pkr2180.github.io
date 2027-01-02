@@ -17,6 +17,7 @@ import json
 import re
 import shutil
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from sitelib import (abstract_blocks, abstract_html, abstract_text, bibtex, clip, e, page,
@@ -85,6 +86,10 @@ def load():
     skip = json.loads(CONFIG.read_text(encoding="utf-8")).get("exclude_dois", [])
     d["works"] = [r for r in d["works"] if r["doi"] not in skip]
     for r in d["works"]:
+        # DataCite identifies this concept DOI as a dataset, even if an index calls it an article.
+        if r["doi"] == "10.5281/zenodo.25825346":
+            r["kind"] = "Dataset"
+            r["updated"] = max(r["updated"], "2027-01-02")
         # Some Crossref abstracts split the heading across small-cap tags.
         raw = re.sub(r"^\s*<jats:title>\s*A\s*<jats:sc>BSTRACT</jats:sc>\s*</jats:title>", "", r["abstract_raw"] or "")
         r["abstract_blocks"] = abstract_blocks(raw) if r["abstract_ok"] else []
@@ -117,6 +122,8 @@ def cite_line(r) -> str:
 
 def citation_text(r) -> str:
     a = ", ".join(r["authors"][:6]) + (" et al" if len(r["authors"]) > 6 else "")
+    if r["kind"] == "Dataset":
+        return f"{a}. {r['title']} [dataset]. {r['journal']}, {r['year']}. https://doi.org/{r['doi']}"
     v = r["volume"] + (f"({r['issue']})" if r["issue"] else "") + (f":{r['pages']}" if r["pages"] else "")
     return (f"{a}. {r['title']}. {r['journal']}. {r['year']}" + (f";{v}" if v else "") + "."
             + (f" https://doi.org/{r['doi']}" if r["doi"] else ""))
@@ -140,7 +147,7 @@ def guide_sections(g, good):
     """Papers whose title fits the guide, each placed in the first section it matches."""
     rx = lambda p: re.compile(p, re.I)
     must, no = rx(r"\b(?:" + g["must"] + ")"), rx(g["not"]) if g.get("not") else None
-    L = [r for r in good if r["kind"] not in ("Letter or commentary", "Software") and must.search(r["title"])
+    L = [r for r in good if r["kind"] not in ("Letter or commentary", "Software", "Dataset") and must.search(r["title"])
          and not (no and no.search(r["title"])) and (not g.get("ai") or AI.search(r["title"]))]
     out, used = [], set()
     for name, pat in g["sections"]:
@@ -249,6 +256,11 @@ def build(cfg):
             b.append(f"<dt>Cited by</dt><dd>{e(cite_line(r))}</dd>")
         b.append("</dl>")
 
+        if r["doi"] == "10.5281/zenodo.25825346":
+            b.append('<h2>Which DOI should I cite?</h2><p>The DOI above covers all versions. '
+                     'If you used version 1.0, cite <a href="https://doi.org/10.5281/zenodo.25825347">the version 1.0 dataset</a>. '
+                     'The <a href="/projects/PerioMV-Bench/">benchmark page</a> includes version-specific citation files, code and results. '
+                     'All images in the benchmark are simulated. Performance on patient radiographs remains untested.</p>')
         if r["summary"]:
             b.append('<section class="summary">' + render_summary(r["summary"]) + "</section>")
         if r["abstract"]:
@@ -284,14 +296,14 @@ def build(cfg):
 
         ld = {k: v for k, v in {
             "@context": "https://schema.org",
-            "@type": {"Book chapter": "Chapter", "Software": "SoftwareSourceCode"}.get(r["kind"], "ScholarlyArticle"),
+            "@type": {"Dataset": "Dataset", "Book chapter": "Chapter", "Software": "SoftwareSourceCode"}.get(r["kind"], "ScholarlyArticle"),
             "headline": r["title"], "name": r["title"],
             "author": [{"@type": "Person", "name": a,
                         **({"@id": base + "/#person", "identifier": f"https://orcid.org/{cfg['orcid']}"}
                            if SELF.search(a) else {})} for a in r["authors"]],
             "datePublished": r["pub_date"] or r["year"],
             "isPartOf": {"@type": "Periodical", "name": r["journal"],
-                         **({"issn": r["issn"]} if r["issn"] else {})} if r["journal"] else None,
+                         **({"issn": r["issn"]} if r["issn"] else {})} if r["journal"] and r["kind"] != "Dataset" else None,
             "url": base + path, "sameAs": f"https://doi.org/{r['doi']}" if r["doi"] else None,
             "identifier": [{"@type": "PropertyValue", "propertyID": p, "value": v} for p, v in
                            (("DOI", r["doi"]), ("PMID", r["pmid"]), ("PMCID", r["pmcid"])) if v] or None,
@@ -300,10 +312,19 @@ def build(cfg):
             "abstract": r["abstract"] or None,
             "creativeWorkStatus": "Retracted" if r["retracted"] else None,
         }.items() if v is not None}
+        if r["kind"] == "Dataset":
+            ld["creator"] = ld.pop("author")
+            ld["name"] = r["title"]
+            ld["description"] = r["abstract"] or r["title"]
+            ld["publisher"] = {"@type": "Organization", "name": r["journal"]}
         crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": i, "name": n, "item": base + u} for i, (n, u) in enumerate(
                 (("Home", "/"), ("Publications", "/publications/"), (r["title"], path)), 1)]}
-        desc = clip(r["abstract"], 280) or f"{r['title']}. {r['journal']} {r['year']}."
+        descriptions = {
+            "10.4317/jced.64735": "PerioFM-Calib detected 72 of 75 severe bone-loss images but flagged 71 of 75 below the threshold. See the test design and limits of this dental AI model.",
+            "10.4317/jced.64651": "Five studies with 832 observations contributed to pooled estimates for AI detection of periodontal bone loss. See why clinical readiness remains uncertain.",
+        }
+        desc = (descriptions.get(r["doi"]) if not r["retracted"] else None) or clip(r["abstract"], 280) or f"{r['title']}. {r['journal']} {r['year']}."
         out(path, ("Retracted: " if r["retracted"] else "") + f"{r['title']} | {cfg['name']}", b, desc, [ld, crumbs],
             scholar_tags(cfg, r, bool(r["abstract"])), r["updated"], kind="article",
             social_title=("Retracted: " if r["retracted"] else "") + r["title"])
@@ -314,7 +335,7 @@ def build(cfg):
     years = sorted({r["year"] for r in works}, reverse=True)
     n_oa = sum(r["is_open_access"] for r in good)
     b = ["<h1>Publications</h1>",
-         f'<p class="lede">{len(works)} publications, newest first. {n_oa} are open access.</p>',
+         f'<p class="lede">{len(works)} catalogue records, newest first. {n_oa} are open access.</p>',
          "<p>" + " ".join(f'<a class="tag" href="#y{y}">{y}</a>' for y in years) + "</p>",
          '<p><a href="/topics/">Browse by topic</a> &middot; <a href="/keywords/">Browse by keyword</a> &middot; <a href="/research/">Browse by theme</a> &middot; '
          '<a href="/resources/">Download the full list</a></p>']
@@ -323,7 +344,7 @@ def build(cfg):
         b += [f'<h2 id="y{y}">{y} <span class="meta">({len(L)})</span></h2>', '<ul class="plain">',
               *map(item, L), "</ul>"]
     out("/publications/", f"Publications | {cfg['name']}", b,
-        f"{len(works)} publications by {cfg['name']}, with DOIs, keywords and open-access links.",
+        f"{len(works)} catalogue records by {cfg['name']}, with DOIs, keywords and open-access links.",
         {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Publications",
          "url": base + "/publications/", "about": {"@id": base + "/#person"},
          "mainEntity": {"@type": "ItemList", "numberOfItems": len(works), "itemListElement": [
@@ -354,7 +375,7 @@ def build(cfg):
             f"{len(L)} publications by {cfg['name']} on {label(t)}, including: " + "; ".join(r["title"] for r in L[:3]),
             {"@context": "https://schema.org", "@type": "CollectionPage", "name": label(t), "url": base + path,
              "about": label(t), "author": {"@id": base + "/#person"}, "hasPart": [
-                 {"@type": "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/",
+                 {"@type": "Dataset" if r["kind"] == "Dataset" else "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/",
                   **({"sameAs": f"https://doi.org/{r['doi']}"} if r["doi"] else {})} for r in L]},
             lastmod=max(r["updated"] for r in L))
     out("/topics/", f"Topics | {cfg['name']}", ["<h1>Topics</h1>",
@@ -438,6 +459,9 @@ def build(cfg):
     routes = [
         ("ai-engineering", "For AI researchers and engineers", "Machine learning benchmarks and open code",
          "Explore machine learning benchmarks, computer vision, graph neural networks and external validation, with related concepts in trustworthy AI and reproducible research.", [
+          ("Which parts of a model did the test actually evaluate?",
+           "The PerioFM-Calib study selected its model at epoch 60. Graph attention began at epoch 61, so the test scores cannot show whether that component improved performance. When reproducing a study, check the training schedule against the saved model used for evaluation.",
+           ["periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity"], []),
           ("How much do additional viewing angles help?",
            "PerioMV-Bench lets engineers compare one, three and five views of the same simulated anatomy. Check map error separately from the proportion of defects at least 3 mm deep that the model scores below 3 mm.",
            [], ["PerioMV-Bench"]),
@@ -455,6 +479,9 @@ def build(cfg):
            ["comparing-graph-sample-and-aggregation-sage-and-graph-attention-networks-in-the", "variational-graph-autoencoder-for-reconstructed-transcriptomic-data-associated"], ["endoperio-hgt-link-prediction"])]),
         ("clinical-ai", "For medical professionals", "Clinical AI in medicine and dentistry",
          "Explore clinical prediction, medical imaging AI and decision support, with questions about calibration, explainability and generalization to new patients.", [
+          ("Does 96% sensitivity make a screening model useful?",
+           "Sensitivity alone cannot answer that question. PerioFM-Calib detected 72 of 75 images with severe bone loss but also flagged 71 of 75 below the threshold. A separate review pooled five studies. Those pooled estimates describe a different body of evidence and cannot establish how this model would perform in another clinic.",
+           ["periofm-calib-a-multi-task-deep-learning-framework-for-high-sensitivity", "diagnostic-accuracy-and-clinical-readiness-of-deep-learning-for-periodontal"], []),
           ("What can a model detect in an image?",
            "These studies examine pneumothorax on chest X-rays and signs of anaemia in photographs of the gums. Check how the diagnosis was confirmed and whether the investigators tested images from another hospital.",
            ["prediction-and-detection-of-pneumothorax-on-x-rays-using-neural-network", "artificial-intelligence-ai-based-detection-of-anaemia-using-the-clinical"], []),
@@ -490,7 +517,7 @@ def build(cfg):
             for r in records:
                 url = "/publications/" + r["slug"] + "/"
                 b.append(item(r, True)[:-5] + f'<br>Export citation · <a href="{url}citation.ris">RIS</a> · <a href="{url}citation.bib">BibTeX</a></li>')
-                parts.append({"@type": "ScholarlyArticle", "name": r["title"], "url": base + url})
+                parts.append({"@type": "Dataset" if r["kind"] == "Dataset" else "ScholarlyArticle", "name": r["title"], "url": base + url})
             b.append("</ul>")
         adjacent = {
             "ai-engineering": [
@@ -509,11 +536,13 @@ def build(cfg):
         b.append('<h2>Related concepts and research directions</h2><p>This section explains adjacent methods for readers exploring the field. Completed studies and their evidence are identified separately in the linked work above.</p>')
         for heading, explanation in adjacent[slug]:
             b.append(f'<h3>{e(heading)}</h3><p>{e(explanation)}</p>')
-        b.append('<p><a href="/guides/ai-research/">Browse AI research in medicine and bioinformatics</a></p>')
+        b.append('<p><a href="/guides/dental-imaging-ai/">Explore dental imaging studies</a> · '
+                 '<a href="/guides/ai-research/">Browse AI research</a> · '
+                 '<a href="/contact/">Discuss a validation study</a></p>')
         out(path, f"{title} | {cfg['name']}", b, desc,
             {"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
              "url": base + path, "description": desc, "author": {"@id": base + "/#person", "@type": "Person", "name": cfg["name"]},
-             "hasPart": parts}, lastmod=max(asof, gd["updated"], pj["updated"]))
+             "hasPart": parts}, lastmod=max("2027-01-02", gd["updated"], pj["updated"]))
 
     # ------------------------------------------------------------------ guides
     for g in guides:
@@ -540,7 +569,7 @@ def build(cfg):
             f"projects by {cfg['name']}, grouped by use.", 280),
             {"@context": "https://schema.org", "@type": "CollectionPage", "name": g["title"], "url": base + path,
              "description": g["intro"], "about": g["title"], "author": {"@id": base + "/#person"}, "hasPart": [
-                 {"@type": "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/"}
+                 {"@type": "Dataset" if r["kind"] == "Dataset" else "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/"}
                  for r in g["papers"]] + [{"@type": "SoftwareSourceCode", "name": p["title"],
                                            "url": f"{base}/projects/{p['repo']}/"} for p in mine]},
             lastmod=max([gd["updated"]] + [p["updated"] for p in mine] + [r["updated"] for r in g["papers"]]))
@@ -563,12 +592,12 @@ def build(cfg):
             + " ".join(r["question"] for r in focus[:3]),
             {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Research questions",
              "url": base + "/questions/", "author": {"@id": base + "/#person"}, "hasPart": [
-                 {"@type": "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/",
+                 {"@type": "Dataset" if r["kind"] == "Dataset" else "ScholarlyArticle", "name": r["title"], "url": f"{base}/publications/{r['slug']}/",
                   "sameAs": f"https://doi.org/{r['doi']}"} for r in focus]},
             lastmod=max(r["updated"] for r in focus))
 
     # -------------------------------------------------------------------- home
-    recent = sorted((r for r in good if r["kind"] not in ("Software", "Letter or commentary")),
+    recent = sorted((r for r in good if r["kind"] not in ("Software", "Dataset", "Letter or commentary")),
                     key=lambda r: (r["year"], r["pub_date"]), reverse=True)
     pinned = [r for d in cfg.get("featured_dois", []) for r in good if r["doi"] == d]
     top = sorted(good, key=cites, reverse=True)[:8]
@@ -578,8 +607,8 @@ def build(cfg):
          '<p class="btns"><a class="btn main" href="/guides/ai-research/">Explore AI research</a><a class="btn" href="/publications/">Browse publications</a>'
          '<a class="btn" href="/contact/">Contact</a></p></section>',
          route_cards,
-         f'<ul class="stats"><li><b>{sum(r["kind"] != "Software" for r in good)}</b> publications</li><li><b>{n_oa}</b> open access</li>'
-         f'<li><b>{jr}</b> journals and books</li>'
+         f'<ul class="stats"><li><b>{len(good)}</b> catalogue records</li><li><b>{n_oa}</b> open access</li>'
+         f'<li><b>{jr}</b> publication sources</li>'
          f'<li><b>{sum(r["year"] == years[0] for r in good)}</b> in {years[0]}</li></ul>']
     if pinned:
         b += ["<h2>Featured work</h2>", '<ul class="cards">', *(item(r, True) for r in pinned), "</ul>"]
@@ -671,7 +700,7 @@ def build(cfg):
     } for r in works]
     dump = lambda o: json.dumps(o, ensure_ascii=False, indent=1)
     write(OUT / "api/publications.json", dump({
-        "updated": asof, "author": {"name": cfg["name"], "orcid": cfg["orcid"], "affiliation": cfg["affiliation"]},
+        "updated": max([asof] + [r["updated"] for r in works]), "author": {"name": cfg["name"], "orcid": cfg["orcid"], "affiliation": cfg["affiliation"]},
         "sources": ["ORCID", "Crossref", "OpenAlex", "Europe PMC", "PubMed", "Web of Science (export)"],
         "count": len(api), "publications": api}))
     with (OUT / "api/publications.csv").open("w", newline="", encoding="utf-8") as fh:
@@ -724,7 +753,7 @@ def build(cfg):
         ensure_ascii=False) for p in projects) + "\n")
     head = [f"# {profile_name}", "", f"> {cfg['bio_full']}", "",
             f"ORCID: https://orcid.org/{cfg['orcid']}", f"Email: {cfg['contact_email']}", f"Affiliation: {cfg['affiliation']}",
-            f"Publications: {len(works)} (updated {asof})", ""]
+            f"Catalogue records: {len(works)} (updated {asof})", ""]
     write(OUT / "llms-full.txt", "\n".join(head) + "\n" + "\n\n---\n\n".join([*map(passage, works), *map(proj_text, projects)]) + "\n")
     line = lambda r: f"- [{r['title']}]({base}/publications/{r['slug']}/): {r['journal']} {r['year']}"
     write(OUT / "llms.txt", "\n".join(head + [
@@ -748,6 +777,28 @@ def build(cfg):
             "Applebot-Extended", "DuckDuckBot", "CCBot", "meta-externalagent", "Amazonbot"]
     write(OUT / "robots.txt", "\n".join([f"User-agent: {x}" for x in bots] + ["Allow: /", "", "User-agent: *",
                                         "Allow: /", "", f"Sitemap: {base}/sitemap.xml", ""]))
+    # A summary edit does not change every topic page listing the paper.
+    # Compare to the last deployed HTML, ignoring the generic footer date.
+    previous = ROOT.parent / "sitemap.xml"
+    if previous.exists():
+        old_dates = {u.findtext("{*}loc"): u.findtext("{*}lastmod") for u in ET.parse(previous).getroot()}
+        def significant(file):
+            return re.sub(rb"Updated [0-9]{4}-[0-9]{2}-[0-9]{2}[.] <a href=", b"Updated", file.read_bytes())
+        def page_date(path, proposed):
+            old = old_dates.get(base + path)
+            rel = Path(path.strip("/")) / "index.html"
+            if not old or not (ROOT.parent / rel).exists():
+                return proposed
+            if significant(ROOT.parent / rel) == significant(OUT / rel):
+                # Keep an otherwise identical page stable across catalogue refreshes.
+                (OUT / rel).write_bytes((ROOT.parent / rel).read_bytes())
+                return old
+            changed = max(old, proposed, asof, "2027-01-02")
+            page_file = OUT / rel
+            write(page_file, re.sub(r'Updated [0-9-]{10}\. <a href="/api/publications.json',
+                                    f'Updated {changed}. <a href="/api/publications.json', page_file.read_text(encoding="utf-8")))
+            return changed
+        pages = [(path, page_date(path, date)) for path, date in pages]
     write(OUT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(
               f"<url><loc>{base}{p}</loc><lastmod>{m}</lastmod></url>" for p, m in pages) + "\n</urlset>\n")
